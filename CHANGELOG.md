@@ -5,6 +5,12 @@ Conventional Commit messages by `scripts/changelog.sh`; do not edit it by hand.
 Features, fixes, performance changes, reverts and breaking changes are listed;
 docs, tests, CI and chores are not.
 
+## [0.74.1](https://github.com/Helms-AI/agentflow/compare/v0.74.0...v0.74.1) - 2026-12-12
+
+### Fixes
+
+- move release and workflow identities to Helms AI (#352) ([4383142](https://github.com/Helms-AI/agentflow/commit/4383142f3d19ab3b20f66183a644925feb9ef6c3))
+
 ## [0.74.0](https://github.com/ryanhelms/agentflow/compare/v0.73.0...v0.74.0) - 2026-12-09
 
 ### Features
