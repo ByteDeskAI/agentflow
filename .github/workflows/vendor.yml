@@ -7,6 +7,11 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  # The release job writes the version with GITHUB_TOKEN, which does not trigger push workflows.
+  workflow_run:
+    workflows: [release]
+    types: [completed]
+    branches: [main]
 
 permissions:
   contents: read
@@ -14,6 +19,18 @@ permissions:
 
 jobs:
   vendor:
+    # The shared checkout uses the default branch for workflow_run, never the upstream run's code or artifacts.
+    if: >-
+      github.repository == 'Helms-AI/agentflow' &&
+      github.ref == 'refs/heads/main' &&
+      (github.event_name != 'workflow_run' ||
+       (github.event.workflow_run.conclusion == 'success' &&
+        github.event.workflow_run.head_repository.full_name == github.repository &&
+        github.event.workflow_run.path == '.github/workflows/release.yml' &&
+        (github.event.workflow_run.event == 'push' || github.event.workflow_run.event == 'workflow_dispatch')))
+    concurrency:
+      group: agentflow-marketplace-vendor
+      cancel-in-progress: false
     uses: Helms-AI/marketplace/.github/workflows/vendor.yml@main
     with:
       plugin-path: adapters/claude-code
