@@ -121,7 +121,7 @@ func TestChecksumMismatch(t *testing.T) {
 }
 
 func TestRepoSlug(t *testing.T) {
-	if Repo != "ryanhelms/agentflow" {
+	if Repo != "Helms-AI/agentflow" {
 		t.Fatalf("Repo = %q", Repo)
 	}
 }

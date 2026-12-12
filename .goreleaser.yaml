@@ -79,11 +79,11 @@ release:
     - glob: install.sh
     - glob: install.ps1
   github:
-    owner: ryanhelms
+    owner: Helms-AI
     name: agentflow
   # The release workflow verifies provenance before publishing the draft.
   draft: true
   prerelease: "false"
   make_latest: "false"
   footer: |
-    Install or update: `agentflow update`. Verify: `gh attestation verify <archive> --repo ryanhelms/agentflow`.
+    Install or update: `agentflow update`. Verify: `gh attestation verify <archive> --repo Helms-AI/agentflow`.

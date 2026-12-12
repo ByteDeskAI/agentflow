@@ -35,7 +35,7 @@ import (
 )
 
 // Repo is where releases and the version policy live.
-const Repo = "ryanhelms/agentflow"
+const Repo = "Helms-AI/agentflow"
 
 // Options configures the updater from repo and user config.
 type Options struct {

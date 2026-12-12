@@ -3,7 +3,7 @@
     "agentflow": {
       "source": {
         "source": "github",
-        "repo": "ryanhelms/agentflow"
+        "repo": "Helms-AI/agentflow"
       }
     }
   },
