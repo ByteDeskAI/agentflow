@@ -62,7 +62,7 @@ jobs:
     timeout-minutes: 45
     permissions:
       contents: write # merge into main
-      actions: write # dispatch release.yml; also covers reading ci.yml runs
+      actions: write # dispatch release.yml and vendor.yml, read run status
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
@@ -206,25 +206,43 @@ jobs:
             echo "::notice::main already contained $REF; nothing merged"
           fi
 
-      - name: Dispatch the release
+      - name: Dispatch the release and vendor its published version
         if: steps.target.outputs.dry_run != 'true'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          started=$(date -u +%Y-%m-%dT%H:%M:%SZ)
-          gh workflow run release.yml --repo "$GITHUB_REPOSITORY" --ref main
-          for _ in $(seq 1 12); do
-            url=$(gh run list --repo "$GITHUB_REPOSITORY" --workflow release.yml --event workflow_dispatch \
-              --branch main --limit 5 --json url,createdAt \
-              --jq "[.[] | select(.createdAt >= \"$started\")][0].url // empty")
-            if [ -n "$url" ]; then
-              echo "::notice::release run: $url"
+          actions="repos/$GITHUB_REPOSITORY/actions"
+          dispatch_workflow() {
+            gh api --method POST -H 'X-GitHub-Api-Version: 2026-03-10' \
+              "$actions/workflows/$1/dispatches" -f ref=main
+          }
+
+          # Track this dispatch, even if another release starts on main.
+          release=$(dispatch_workflow release.yml)
+          run_id=$(jq -er '.workflow_run_id | numbers | select(. > 0)' <<<"$release")
+          url=$(jq -er '.html_url | strings | select(length > 0)' <<<"$release")
+          echo "::notice::release run: $url"
+
+          # Bot-dispatched releases do not trigger workflow_run. Dispatch on main
+          # after success so the vendor checks out the new version commit.
+          for _ in {1..120}; do
+            run=$(gh api "$actions/runs/$run_id")
+            if [[ $(jq -r '.status' <<<"$run") == completed ]]; then
+              conclusion=$(jq -r '.conclusion' <<<"$run")
+              if [[ "$conclusion" != success ]]; then
+                echo "::error::Release $run_id concluded $conclusion. Skipping marketplace publication."
+                exit 1
+              fi
+              vendor=$(dispatch_workflow vendor.yml)
+              url=$(jq -er '.html_url | strings | select(length > 0)' <<<"$vendor")
+              echo "::notice::vendor run: $url"
               exit 0
             fi
-            sleep 5
+            sleep 10
           done
-          echo "::warning::release.yml was dispatched; find the run in the Actions tab"
+          echo "::error::Release $run_id did not complete within 20 minutes. Skipping marketplace publication."
+          exit 1
 
       - name: Dry run summary
         if: steps.target.outputs.dry_run == 'true'
@@ -238,5 +256,5 @@ jobs:
           if [ "$MERGE" = true ]; then
             echo "::notice::Dry run: all guards passed. Would merge $REF ($SHA) into main and release v$VERSION."
           else
-            echo "::notice::Dry run: all guards passed. main already contains $REF; would only dispatch release.yml."
+            echo "::notice::Dry run: all guards passed. main already contains $REF; would dispatch release.yml and vendor after success."
           fi
