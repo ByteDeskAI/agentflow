@@ -202,7 +202,7 @@ type UserWorktree struct {
 // Defaults applied when fields are missing.
 var (
 	DefaultTypes   = []string{"feat", "fix", "perf", "refactor", "docs", "test", "build", "ci", "chore", "revert"}
-	DefaultFlowMap = "ryanhelms/agentflow@v0:flow-map.yml"
+	DefaultFlowMap = "Helms-AI/agentflow@v0:flow-map.yml"
 	// DefaultInitOrgs is empty: no GitHub owner is set up automatically until
 	// the person lists it in init.orgs.
 	DefaultInitOrgs   = []string{}

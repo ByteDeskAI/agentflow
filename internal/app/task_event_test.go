@@ -15,7 +15,7 @@ func TestApplyGitHubTaskEventReplay(t *testing.T) {
 	a, fake := issueApp(t)
 	t.Setenv("GH_TOKEN", "fixture")
 	t.Setenv("GITHUB_SERVER_URL", "https://github.com")
-	fake.task.Ref.Scope, fake.task.Ref.ID = "ryanhelms/agentflow", "25"
+	fake.task.Ref.Scope, fake.task.Ref.ID = "helms-ai/agentflow", "25"
 	*a.issueSettings().Repository = fake.task.Ref.Scope
 	a.Gate.Autonomy.Remote = config.Auto
 	metadata := event.GitHubActionsContext{
@@ -84,7 +84,7 @@ func TestConsumerTaskEventCannotApply(t *testing.T) {
 	if err = os.WriteFile(path, []byte(body), 0600); err != nil {
 		t.Fatal(err)
 	}
-	if _, err = a.ApplyGitHubTaskEvent(t.Context(), metadata, path, false); err == nil || !strings.Contains(err.Error(), "approved ryanhelms/agentflow") || len(f.writes) > 0 {
+	if _, err = a.ApplyGitHubTaskEvent(t.Context(), metadata, path, false); err == nil || !strings.Contains(err.Error(), "approved Helms-AI/agentflow") || len(f.writes) > 0 {
 		t.Fatalf("consumer apply: writes=%v, err=%v", f.writes, err)
 	}
 }

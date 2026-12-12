@@ -7,7 +7,7 @@ import (
 )
 
 func TestDefaultsPointAtRyanhelmsRepository(t *testing.T) {
-	if DefaultFlowMap != "ryanhelms/agentflow@v0:flow-map.yml" {
+	if DefaultFlowMap != "Helms-AI/agentflow@v0:flow-map.yml" {
 		t.Fatalf("DefaultFlowMap = %q", DefaultFlowMap)
 	}
 	if len(DefaultInitOrgs) != 0 {

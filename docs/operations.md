@@ -183,7 +183,7 @@ workflow passes each reusable workflow only the secrets it uses (no `secrets: in
 
 ## Actions access
 
-`ryanhelms/agentflow` is public, so other repos can call its reusable workflows and
+`Helms-AI/agentflow` is public, so other repos can call its reusable workflows and
 actions. An organisation that restricts which actions may run must allow it.
 
 Without org-level secrets and variables, a repo admin can set the same names on one
@@ -197,7 +197,7 @@ closes and reopens each Release PR so its checks run. To remove those two gaps, 
 
 - Repository permissions: Contents read & write, Pull requests read & write,
   Dependabot alerts read, Metadata read.
-- Install it on `ryanhelms/agentflow` and on repos that use `auto-issues`.
+- Install it on `Helms-AI/agentflow` and on repos that use `auto-issues`.
 - Store the app id in `AGENTFLOW_APP_ID` and a private key in `AGENTFLOW_APP_PRIVATE_KEY`.
 
 Consuming repos' `semver-release` workflow then opens their release-please Release PR
@@ -233,10 +233,15 @@ This is not implemented in the binary yet; `internal/auth` already supports bear
 
 ## Releases
 
-Releases are automatic and published as stable (see CONTRIBUTING.md). Each release also
+Run `release.yml` from `main` for the first release under Helms AI. Verify the
+`release-tags` environment, deploy key and tag ruleset before dispatching it.
+After verifying the release workflow's attestation, the owner can set the repository
+variable `AGENTFLOW_AUTO_RELEASE=true` to resume publishing on pushes to `main`.
+Phase promotions explicitly dispatch the workflow and can still release.
+Each stable release also
 moves the floating major tag that consuming repos use: `v0` while agentflow is 0.x, `v1`
-from 1.0.0 (`ryanhelms/agentflow/...@v0` for reusable workflows and actions, and
-`ryanhelms/agentflow@v0:flow-map.yml`).
+from 1.0.0 (`Helms-AI/agentflow/...@v0` for reusable workflows and actions, and
+`Helms-AI/agentflow@v0:flow-map.yml`).
 
 `v*` tags are protected by the repository ruleset **Protect release tags**: nobody can
 create, move or delete them except repository admins and the release workflow, which

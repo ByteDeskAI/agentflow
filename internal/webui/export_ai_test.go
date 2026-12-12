@@ -117,6 +117,11 @@ func NewAssistantConsoleForTest(t *testing.T, dir string) *AssistantConsoleForTe
 	aiLimits.seen = nil
 	aiLimits.mu.Unlock()
 	s := aiServer(dir)
+	// Cleanups run in reverse order. Dispatch can outlive its HTTP request,
+	// so keep the test harness until the console has drained and closed.
+	oldHarness := assistantHarness
+	assistantHarness = "demo"
+	t.Cleanup(func() { assistantHarness = oldHarness })
 	srv := httptest.NewServer(http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) { s.handler().ServeHTTP(w, r) }))
 	t.Cleanup(srv.Close)
 	// Registered after the test's directories exist, so it runs before they are removed (cleanups run
@@ -128,9 +133,6 @@ func NewAssistantConsoleForTest(t *testing.T, dir string) *AssistantConsoleForTe
 		}
 	})
 	s.origin = srv.URL
-	oldHarness := assistantHarness
-	assistantHarness = "demo"
-	t.Cleanup(func() { assistantHarness = oldHarness })
 	return &AssistantConsoleForTest{s: s, URL: srv.URL, client: srv.Client()}
 }
 

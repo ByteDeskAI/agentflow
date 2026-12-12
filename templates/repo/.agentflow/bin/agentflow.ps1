@@ -154,7 +154,7 @@ if (-not (Get-Command gh -ErrorAction SilentlyContinue)) {
 
 $arch = if ([Environment]::Is64BitOperatingSystem) { 'amd64' } else { throw 'agentflow: unsupported architecture' }
 if (!$tag) {
-  $tag = gh release view --repo ryanhelms/agentflow --json tagName -q .tagName
+  $tag = gh release view --repo Helms-AI/agentflow --json tagName -q .tagName
   if ($LASTEXITCODE -ne 0 -or @($tag).Count -ne 1 -or $tag -cnotmatch '^v\d+\.\d+\.\d+$') { throw 'agentflow: could not resolve the latest stable release' }
 }
 $ver = $tag.TrimStart('v')
@@ -165,7 +165,7 @@ try {
   [Console]::Error.WriteLine("agentflow: first run, installing $tag")
   # Windows PowerShell 5.1 turns a native command's stderr into errors, which 'Stop' would
   # make fatal before the exit code is checked, so these calls run under 'Continue'.
-  & { $ErrorActionPreference = 'Continue'; gh release download $tag --repo ryanhelms/agentflow --dir $tmp --pattern $pkg --pattern checksums.txt 2>&1 } | ForEach-Object { [Console]::Error.WriteLine($_) }
+  & { $ErrorActionPreference = 'Continue'; gh release download $tag --repo Helms-AI/agentflow --dir $tmp --pattern $pkg --pattern checksums.txt 2>&1 } | ForEach-Object { [Console]::Error.WriteLine($_) }
   if ($LASTEXITCODE -ne 0) { throw "agentflow: download of $tag failed" }
 
   $want = (Select-String -LiteralPath (Join-Path $tmp 'checksums.txt') -Pattern " $([regex]::Escape($pkg))$").Line.Split(' ')[0]
@@ -174,11 +174,11 @@ try {
 
   # GitHub has no attestations for private repositories owned by a user, so a private
   # release is installed on its checksum alone. A failed visibility lookup still verifies.
-  $visibility = & { $ErrorActionPreference = 'Continue'; gh repo view ryanhelms/agentflow --json visibility -q .visibility 2>$null }
+  $visibility = & { $ErrorActionPreference = 'Continue'; gh repo view Helms-AI/agentflow --json visibility -q .visibility 2>$null }
   if ($env:AGENTFLOW_INSECURE_SKIP_ATTESTATION -eq '1' -or ($LASTEXITCODE -eq 0 -and $visibility -eq 'PRIVATE')) {
     [Console]::Error.WriteLine('agentflow: private release, skipping build attestation (checksum verified)')
   } else {
-    & { $ErrorActionPreference = 'Continue'; gh attestation verify (Join-Path $tmp $pkg) --repo ryanhelms/agentflow --signer-workflow ryanhelms/agentflow/.github/workflows/release.yml 2>&1 } | ForEach-Object { [Console]::Error.WriteLine($_) }
+    & { $ErrorActionPreference = 'Continue'; gh attestation verify (Join-Path $tmp $pkg) --repo Helms-AI/agentflow --signer-workflow Helms-AI/agentflow/.github/workflows/release.yml 2>&1 } | ForEach-Object { [Console]::Error.WriteLine($_) }
     if ($LASTEXITCODE -ne 0) { throw 'agentflow: build attestation did not verify, not installing' }
   }
 
