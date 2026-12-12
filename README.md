@@ -1,7 +1,7 @@
 # agentflow
 
-[![ci](https://github.com/ryanhelms/agentflow/actions/workflows/ci.yml/badge.svg)](https://github.com/ryanhelms/agentflow/actions/workflows/ci.yml)
-[![release](https://github.com/ryanhelms/agentflow/actions/workflows/release.yml/badge.svg)](https://github.com/ryanhelms/agentflow/actions/workflows/release.yml)
+[![ci](https://github.com/Helms-AI/agentflow/actions/workflows/ci.yml/badge.svg)](https://github.com/Helms-AI/agentflow/actions/workflows/ci.yml)
+[![release](https://github.com/Helms-AI/agentflow/actions/workflows/release.yml/badge.svg)](https://github.com/Helms-AI/agentflow/actions/workflows/release.yml)
 
 **agentflow connects GitHub, Jira and Confluence into one delivery loop.** Engineers state
 intent once, in the commit message, and agentflow moves the ticket, publishes the release,
@@ -10,7 +10,7 @@ in a terminal or by an AI agent in Claude Code, Codex, Grok, Cursor, Copilot or 
 
 | | |
 | --- | --- |
-| **Status** | Public and MIT-licensed. The repository moved to `ryanhelms/agentflow` on 2026-11-25, and issue and PR numbers restarted at #1; repositories that still pin the previous location move with `agentflow pin`. The plugin marketplace is now `agentflow`: [reinstall plugins installed before the rename](#reinstall-plugins-after-the-marketplace-rename). agentflow uses a Git-backed OKF knowledge bundle. The ACP platform program's phases are delivered ([docs/plans/acp-platform/](docs/plans/acp-platform/)); changes still merge into the `develop` integration branch first. |
+| **Status** | Public and MIT-licensed. The repository moved to `Helms-AI/agentflow` on 2026-12-12. Existing issue numbers and PRs were preserved. Run `agentflow pin` with the first Helms AI release to migrate older workflow references. The plugin marketplace is now `agentflow`: [reinstall plugins installed before the rename](#reinstall-plugins-after-the-marketplace-rename). agentflow uses a Git-backed OKF knowledge bundle. The ACP platform program's phases are delivered ([docs/plans/acp-platform/](docs/plans/acp-platform/)); changes still merge into the `develop` integration branch first. |
 | **Owner** | Ryan Helms |
 | **Architecture** | [docs/artifact/agentflow-delivery-loop.html](docs/artifact/agentflow-delivery-loop.html): architecture and rollout plan |
 | **Support** | Open an issue in this repo · security issues: see [SECURITY.md](SECURITY.md) |
@@ -101,7 +101,7 @@ everything that starts in Jira. See [the blueprint](docs/artifact/agentflow-deli
 
 ### Enable agentflow in a repository (repo owners)
 
-Sign in to the GitHub CLI with access to `ryanhelms/agentflow`. Run the command for
+Sign in to the GitHub CLI with access to `Helms-AI/agentflow`. Run the command for
 your OS from the project or one of its subdirectories. If you start outside a
 Git worktree, the installer keeps asking for a checkout path until you supply
 one or cancel.
@@ -109,7 +109,7 @@ one or cancel.
 **macOS or Linux**
 
 ```bash
-s=$(gh release download -R ryanhelms/agentflow -p install.sh -O -) && bash -c "$s" agentflow
+s=$(gh release download -R Helms-AI/agentflow -p install.sh -O -) && bash -c "$s" agentflow
 ```
 
 Append `--repo '/path/to/my project'` to target a checkout.
@@ -117,7 +117,7 @@ Append `--repo '/path/to/my project'` to target a checkout.
 **Windows PowerShell**
 
 ```powershell
-$s = gh release download -R ryanhelms/agentflow -p install.ps1 -O -; if ($LASTEXITCODE -eq 0) { & ([scriptblock]::Create($s -join "`n")) }
+$s = gh release download -R Helms-AI/agentflow -p install.ps1 -O -; if ($LASTEXITCODE -eq 0) { & ([scriptblock]::Create($s -join "`n")) }
 ```
 
 Add `-Repo 'C:\src\my project'` before the closing brace to supply the path.
@@ -195,7 +195,7 @@ each repository's `.agentflow/`, and provider questions are still asked per repo
 so several repositories share one home without interfering.
 
 **Updating the pinned workflows.** `agentflow pin` (or `/agentflow:pin`) moves every
-`ryanhelms/agentflow` reference in `.github/workflows/agentflow.yml` to the release you have
+`Helms-AI/agentflow` or `ryanhelms/agentflow` reference in `.github/workflows/agentflow.yml` to the release you have
 installed; commit it in a PR. It also replaces `.agentflow/bin/agentflow`,
 `.agentflow/bin/agentflow.ps1`, `.githooks/commit-msg` and `.githooks/pre-push` with this
 release's files, but only where a file is byte-for-byte a stock file from an older agentflow
@@ -870,7 +870,7 @@ Each has a control on the **Settings** page. Repository keys go in
 | `commit.ai_trailer` | repository | `false` (default) strips known AI co-author trailers; `true` keeps them |
 | `commit.breaking_paths` | repository | Path patterns (`**` allowed) whose change makes agentflow suggest `!` and a `BREAKING CHANGE` footer |
 | `policy.test_cmd`, `policy.lint_cmd` | repository | Commands the readiness check runs with `sh` when you ask (`agentflow pr --run`), 15 minutes each |
-| `flow_map` | repository | The Jira flow map: a file in the repository, or `owner/repo@ref:path`. Default `ryanhelms/agentflow@v0:flow-map.yml` |
+| `flow_map` | repository | The Jira flow map: a file in the repository, or `owner/repo@ref:path`. Default `Helms-AI/agentflow@v0:flow-map.yml` |
 | `update.track`, `update.channel` | repository | The major version to follow, and `stable` (default) or `beta` |
 | `update.pin`, `update.check_every` | repository | A fixed version, for incidents only; how often to check (default `6h`) |
 | `update.auto` | personal | `false` turns automatic update checks off |
@@ -1501,7 +1501,7 @@ change the repo or your credentials (`init`, `remove`, `install`, `login`, `logo
 `update`) run only when you invoke them. Install directly from the Agentflow repository:
 
 ```sh
-claude plugin marketplace add ryanhelms/agentflow
+claude plugin marketplace add Helms-AI/agentflow
 claude plugin install agentflow@agentflow
 ```
 
@@ -1527,7 +1527,7 @@ Claude Code:
 ```sh
 claude plugin uninstall agentflow@nscale
 claude plugin marketplace remove nscale
-claude plugin marketplace add ryanhelms/agentflow
+claude plugin marketplace add Helms-AI/agentflow
 claude plugin install agentflow@agentflow
 ```
 
@@ -1536,7 +1536,7 @@ Codex:
 ```sh
 codex plugin remove agentflow@nscale
 codex plugin marketplace remove nscale
-codex plugin marketplace add ryanhelms/agentflow
+codex plugin marketplace add Helms-AI/agentflow
 codex plugin add agentflow@agentflow
 ```
 
@@ -1554,7 +1554,7 @@ In each repository set up for Claude Code, delete `extraKnownMarketplaces.nscale
   Wiki uses Git's configured credentials. CI uses a scoped service account.
 - **Release integrity.** agentflow installs only builds whose SHA-256 and GitHub build
   attestation both verify, and the attestation must come from agentflow's release workflow
-  (`gh attestation verify --repo ryanhelms/agentflow --signer-workflow ryanhelms/agentflow/.github/workflows/release.yml`).
+  (`gh attestation verify --repo Helms-AI/agentflow --signer-workflow Helms-AI/agentflow/.github/workflows/release.yml`).
   The caller workflow gives each job only the secrets and permissions it uses.
 - **Untrusted content.** Ticket, page and review text reaches agents as labelled reference
   data; remote writes derived from it always need confirmation.
@@ -1782,7 +1782,10 @@ agentflow offers other repos.
   release would get. To stop auto-promotion, disable the `auto-promote` workflow in the
   Actions tab, or stop pushing `develop-p*` tags. Nothing needs deleting.
 
-- **Single branch.** Every push to `main` derives the next version from the commit types
+- **Single branch.** Dispatch `release.yml` on `main` to publish. Phase promotions
+  dispatch it automatically. The repository variable `AGENTFLOW_AUTO_RELEASE=true`
+  also enables push releases after the owner checks [signing and tag access](docs/operations.md#releases).
+  Each run derives the next version from the commit types
   since the last `vX.Y.Z` tag (`bin/next-version.sh`). The release workflow generates the
   [CHANGELOG.md](CHANGELOG.md) section from those commits, commits it as
   `chore(release): vX.Y.Z`, tags it and publishes the GitHub Release with the same notes.

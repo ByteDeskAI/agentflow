@@ -1,6 +1,6 @@
 # agentflow's own releases: single branch, versioned straight from commit types.
 #
-# Every push to main computes the next version from the Conventional Commits since the
+# A dispatch on main or an opted-in push computes the next version from the Conventional Commits since the
 # last vX.Y.Z tag (fix/perf -> patch, feat -> minor, ! or BREAKING CHANGE -> major; before
 # 1.0.0 a breaking change bumps the minor). If there is a bump, the workflow generates the
 # CHANGELOG.md section (scripts/changelog.sh), commits it to main as
@@ -17,7 +17,7 @@
 #
 # Releases are published as normal, stable releases. The floating major tag (v0 while
 # agentflow is 0.x, v1 from 1.0.0) then moves to the release so consuming repos that use
-# ryanhelms/agentflow/...@v0 get it. A bad release is stopped with policy/versions.json
+# Helms-AI/agentflow/...@v0 get it. A bad release is stopped with policy/versions.json
 # (blocked/min_version) and agentflow update --rollback.
 name: release
 
@@ -35,8 +35,11 @@ concurrency:
 
 jobs:
   release:
-    # The rename can merge ahead of cutover without publishing under the old signer.
-    if: github.repository == 'ryanhelms/agentflow'
+    # Verify the new signing identity and tag permissions before enabling push releases.
+    if: >-
+      github.repository == 'Helms-AI/agentflow' &&
+      github.ref == 'refs/heads/main' &&
+      (github.event_name == 'workflow_dispatch' || vars.AGENTFLOW_AUTO_RELEASE == 'true')
     runs-on: ubuntu-latest
     permissions:
       contents: write

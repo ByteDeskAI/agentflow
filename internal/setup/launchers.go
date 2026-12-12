@@ -37,14 +37,16 @@ var stockLaunchers = map[string][]string{
 	".agentflow/bin/agentflow": {
 		"b58279dfd914ae7d1dfc132c29111d6d9f39fbf6c1aa508a557a7bb8139d1d3e", // v0.53.0
 		"928b00b9d2d9f7e67a56dce9d19e0db51fdb345356b3d1166986fc0d2375b4aa", // v0.54.0 - v0.60.0
-		"f7628e74eb73e0d3717413c00419c08e25e5b012044fe30a347b1b63a6f6d9ba", // v0.61.0 - v0.66.0
-		"917545806d5d375a12e76c66d1d5ef6f34ebd2020bbd29461dde67ff22bec0ce", // unreleased (#236): replace it, do not add one
+		"f7628e74eb73e0d3717413c00419c08e25e5b012044fe30a347b1b63a6f6d9ba", // v0.61.0 - v0.67.0
+		"917545806d5d375a12e76c66d1d5ef6f34ebd2020bbd29461dde67ff22bec0ce", // v0.68.0 - v0.74.0
+		"94b5ffe31fa915321ca103867f1f799461d6464661e35f4d870d8226558f35f1", // unreleased: replace it, do not add one
 	},
 	".agentflow/bin/agentflow.ps1": {
 		"c4b59ba292ee93cec33e68c6faed6d6c5ce54280623551cee387fa4e8d53a82b", // v0.53.0
 		"c58858ab02256499800722c6d3502cc59d568f1e1ba719673cbdb04effdaf041", // v0.54.0 - v0.60.0
-		"0cbc097cc4e5f293e8a17974d4f607c24c093abf47a1def4f2fc9254cacaa5d4", // v0.61.0 - v0.66.0
-		"773f65d5ebeba48b8886bd4855dd80c9f58193fab58f0db9ddb6aac7822ddf47", // unreleased (#236): replace it, do not add one
+		"0cbc097cc4e5f293e8a17974d4f607c24c093abf47a1def4f2fc9254cacaa5d4", // v0.61.0 - v0.67.0
+		"773f65d5ebeba48b8886bd4855dd80c9f58193fab58f0db9ddb6aac7822ddf47", // v0.68.0 - v0.74.0
+		"e46ae3a59c8c0c69b5c049a49964a7031106aab183ad6a15bd8189c9d5783b86", // unreleased: replace it, do not add one
 	},
 	".githooks/commit-msg": {
 		"7e8c1307c1b51da8e82582779a12ac78da429b843f3cb13735debc76994b2116", // v0.53.0 - v0.60.0
@@ -208,5 +210,5 @@ func replaceLauncher(root *os.Root, rel string, tmpl []byte) error {
 
 // templateURL is where this release's copy of a template file can be read.
 func templateURL(rel string) string {
-	return "https://github.com/ryanhelms/agentflow/blob/v" + strings.TrimPrefix(version.Version, "v") + "/templates/repo/" + rel
+	return "https://github.com/Helms-AI/agentflow/blob/v" + strings.TrimPrefix(version.Version, "v") + "/templates/repo/" + rel
 }

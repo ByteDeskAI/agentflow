@@ -11,7 +11,7 @@
 # creates it anyway.
 set -euo pipefail
 
-repo="ryanhelms/agentflow"
+repo="Helms-AI/agentflow"
 environment="release-tags"
 secret="RELEASE_DEPLOY_KEY"
 key_title="release workflow: tags (ruleset bypass)"

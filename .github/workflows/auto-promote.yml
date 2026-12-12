@@ -57,7 +57,7 @@ concurrency:
 
 jobs:
   promote:
-    if: github.repository == 'ryanhelms/agentflow'
+    if: github.repository == 'Helms-AI/agentflow'
     runs-on: ubuntu-latest
     timeout-minutes: 45
     permissions:
