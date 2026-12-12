@@ -5,6 +5,39 @@ Conventional Commit messages by `scripts/changelog.sh`; do not edit it by hand.
 Features, fixes, performance changes, reverts and breaking changes are listed;
 docs, tests, CI and chores are not.
 
+## [0.74.1](https://github.com/Helms-AI/agentflow/compare/v0.74.0...v0.74.1) - 2026-12-12
+
+### Fixes
+
+- move release and workflow identities to Helms AI (#352) ([4383142](https://github.com/Helms-AI/agentflow/commit/4383142f3d19ab3b20f66183a644925feb9ef6c3))
+
+## [0.74.0](https://github.com/ryanhelms/agentflow/compare/v0.73.0...v0.74.0) - 2026-12-09
+
+### Features
+
+- **plugin:** move launchers to scripts/ and add vendor config (#346) ([88bc1be](https://github.com/ryanhelms/agentflow/commit/88bc1bef6bcf948a6021e4b3be9e7915972eebaf))
+- add opt-in cross-repository allowances and commit identity (#347) ([48b2c05](https://github.com/ryanhelms/agentflow/commit/48b2c0567f1e691bfad4dbdfa0b60b661d76744d))
+
+## [0.73.0](https://github.com/ryanhelms/agentflow/compare/v0.72.0...v0.73.0) - 2026-12-09
+
+### Features
+
+- **console:** install a harness from the Harnesses page (#326) ([e04b0d5](https://github.com/ryanhelms/agentflow/commit/e04b0d5f67463a12e1b602203f19197527c977ee))
+- **console:** show each harness's own mark (#327) ([4b69422](https://github.com/ryanhelms/agentflow/commit/4b694227b100e5198106cb1fc7c08fcb8cebee53))
+- **console:** sign in to a harness from its card (#328) ([c043670](https://github.com/ryanhelms/agentflow/commit/c043670043495b07ec925f8375026eb7a9d93f1a))
+- **console:** add an assistant backed by a Claude Agent session (#331) ([4ce84b3](https://github.com/ryanhelms/agentflow/commit/4ce84b3580ddf80291d2219fd3aa9f6069001d2f))
+- **console:** run harness fixes from the page, say why when not (#334) ([2966dfc](https://github.com/ryanhelms/agentflow/commit/2966dfc807bd83f68309f01235559f7e89f4e9a8))
+- **console:** collapse unpinned docks to edge tabs (#336) ([74aa316](https://github.com/ryanhelms/agentflow/commit/74aa316f9018958b466222954051456b8aa7decb))
+- **console:** assistant needs no confirm and keeps memory (#340) ([d592198](https://github.com/ryanhelms/agentflow/commit/d59219809f57a5b623b43648ded050bfa95db4e4))
+- **console:** stream and draw assistant answers like a chat (#344) ([558b9e5](https://github.com/ryanhelms/agentflow/commit/558b9e54ead7e495a6b69496351229350b8223ec))
+
+### Fixes
+
+- **harness:** find installed harnesses when starting a session (#329) ([41add46](https://github.com/ryanhelms/agentflow/commit/41add46dc405eb14a7ef8e3239f09af604f9c301))
+- **assistant:** run from the primary checkout on any branch (#333) ([c693714](https://github.com/ryanhelms/agentflow/commit/c6937142e5f0b893e67229fcd2fdbcddcb14f448))
+- **console:** focus the receipt in the commit that draws it (#343) ([6426d25](https://github.com/ryanhelms/agentflow/commit/6426d25c8fb641fb20097f1ee4892012e8578bbe))
+- read hook policy from the command folder and fix init defaults (#349) ([b7d775a](https://github.com/ryanhelms/agentflow/commit/b7d775aa08e40356201ac66f9b04c9d33f7d3d13))
+
 ## [0.72.0](https://github.com/ryanhelms/agentflow/compare/v0.71.0...v0.72.0) - 2026-12-06
 
 ### Features
