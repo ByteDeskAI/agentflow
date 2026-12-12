@@ -1,4 +1,4 @@
-# Vendors the Claude Code plugin into ryanhelms/marketplace when its version
+# Vendors the Claude Code plugin into Helms-AI/marketplace when its version
 # changes, through the marketplace's shared workflow. Needs the APP_PRIVATE_KEY
 # secret (the marketplace-vendoring GitHub App key).
 name: vendor
@@ -14,7 +14,7 @@ permissions:
 
 jobs:
   vendor:
-    uses: ryanhelms/marketplace/.github/workflows/vendor.yml@main
+    uses: Helms-AI/marketplace/.github/workflows/vendor.yml@main
     with:
       plugin-path: adapters/claude-code
     secrets:
