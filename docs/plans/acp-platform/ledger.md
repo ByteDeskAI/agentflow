@@ -224,3 +224,10 @@ Deferred from the inventory, with the ADR's reasons: P5.8, P5.13, P5.15, CU.2, C
 Issues left open: #242 (partly fixed), #243, #244 and #251 (Windows failures); #238 (pull request #240) and #258 (pull request #259), which are other sessions' work and were not part of the program. #259 also has an unfixed review blocker: it reads its opt-in from the uncommitted working copy.
 
 Next, outside the program: the breaking change to provider defaults, which waited for this release.
+
+## Repository tooling · 2026-12-13
+
+Plugin Forge 0.14.0 adds a pinned read-only CI check and a standalone
+[pre-commit check](../../knowledge/engineering/guides/plugin-forge.md)
+for contributors using repository hooks. The hook requires Node with native
+TypeScript support. Release ownership and runtime dependencies stay unchanged.

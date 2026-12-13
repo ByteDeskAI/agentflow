@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "plugin": "agentflow",
+  "version": "0.74.1",
+  "forgeVersion": "0.14.0",
+  "templateRevision": null,
+  "capabilities": {
+    "harnesses": [
+      "codex",
+      "cursor"
+    ],
+    "site": false,
+    "docs": false,
+    "ci": true,
+    "deploy": false,
+    "vendor": true,
+    "rulebook": false,
+    "hooks": true,
+    "spi": false
+  }
+}
