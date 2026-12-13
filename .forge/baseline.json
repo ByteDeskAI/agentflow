@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "files": [
+    {
+      "path": ".codex-plugin/plugin.json",
+      "owner": "shared",
+      "sha256": "0db5393f3c9af0279bf98c0fc3aab5055f3e049a895194252e829c0f86814ca7"
+    },
+    {
+      "path": ".cursor-plugin/plugin.json",
+      "owner": "shared",
+      "sha256": "d6d3be4059d3ed40e56ef128cdac64054ca59f7d3b701bc8bb8d30d78f1aed03"
+    },
+    {
+      "path": "scripts/check-lifecycle.mts",
+      "owner": "shared",
+      "sha256": "90b67132692798b1a18e885f36c78a27dfbd3dbfb07818d83312705477e7f098"
+    },
+    {
+      "path": ".githooks/pre-commit",
+      "owner": "shared",
+      "sha256": "5b22d3dcdf27a528e3d9dbf90669e7aece55c52f6d1c72a81968ed8e93ba4d76"
+    },
+    {
+      "path": ".githooks/pre-push",
+      "owner": "shared",
+      "sha256": "53da313733658daccfdbf1a273ed5efd679a17b482cf7dedf0f817a61182d3e8"
+    },
+    {
+      "path": ".github/workflows/ci.yml",
+      "owner": "shared",
+      "sha256": "4a0d8a8d607d5c60f986de13ff1fd48150a440d8b0921c97e453b97ca95e2e16"
+    },
+    {
+      "path": ".github/workflows/vendor.yml",
+      "owner": "shared",
+      "sha256": "07835a3ee826846882089e20740f3bb9c2a6175baadf0032f87576763e52059a"
+    },
+    {
+      "path": ".github/workflows/release.yml",
+      "owner": "shared",
+      "sha256": "d9548bd439dde332419eba43f226f844d76cccb3eddffa31433c7c5380fb66a9"
+    },
+    {
+      "path": ".github/workflows/forge-check.yml",
+      "owner": "shared",
+      "sha256": "71555d4afd1fd18d6968d75b81999d6ceb7d5761928d2aef98c578e5bef0714b"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+name: Plugin Forge check
+
+on:
+  pull_request:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 8 * * 1'
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: Helms-AI/plugin-forge@5e2386306f3ebb3aa7769f4b42803f0b9eb6d650 # 0.14.0

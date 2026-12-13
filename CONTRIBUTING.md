@@ -20,6 +20,14 @@ fix(PLAT-130)!: rename commit_context output fields
 - Run `make install-hooks` once to check your commit messages locally.
 - No AI attribution trailers.
 
+## Plugin metadata
+
+With `make install-hooks` enabled, use Node 22.18+ or 24 LTS. Run
+`.githooks/pre-commit` to check staged plugin versions and Forge metadata.
+The existing commit message and push checks run at their usual Git stages.
+See [Plugin Forge checks](docs/knowledge/engineering/guides/plugin-forge.md)
+for CI coverage and how to review drift.
+
 ## AI agents
 
 Agents follow [AGENTS.md](AGENTS.md). `CLAUDE.md` contains only `@AGENTS.md`: never edit it.

@@ -1831,6 +1831,12 @@ daemon serves a placeholder page. Released binaries (GitHub Releases, `agentflow
 the console; a binary from `go install` or a plain `go build` needs `make console` first.
 [Console development](console/README.md)
 
+[Plugin Forge checks](docs/knowledge/engineering/guides/plugin-forge.md) cover the
+root Codex and Cursor manifests in this repository. Run `make install-hooks` with
+Node 22.18+ or 24 LTS to check staged metadata before committing. CI also checks
+the Forge baseline on pull requests. Agentflow's release workflow still versions
+all five host manifests.
+
 To view the launch and documentation website locally, run
 `docker compose up --build --wait website` from the repository root and open
 [the local website](http://127.0.0.1:5173). Edit `website/src/` to see changes
