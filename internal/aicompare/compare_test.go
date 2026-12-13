@@ -15,17 +15,17 @@ import (
 	"testing"
 	"time"
 
-	"github.com/ryanhelms/agentflow/internal/aisession"
-	"github.com/ryanhelms/agentflow/internal/bus"
-	"github.com/ryanhelms/agentflow/internal/gitx"
+	"github.com/Helms-AI/agentflow/internal/aisession"
+	"github.com/Helms-AI/agentflow/internal/bus"
+	"github.com/Helms-AI/agentflow/internal/gitx"
 )
 
 func TestAICompareImports(t *testing.T) {
 	allowed := map[string]bool{
-		"github.com/ryanhelms/agentflow/internal/aisession": true, "github.com/ryanhelms/agentflow/internal/gitx": true,
-		"github.com/ryanhelms/agentflow/internal/config": true, "github.com/ryanhelms/agentflow/internal/bus": true,
-		"github.com/ryanhelms/agentflow/internal/boundary": true, "github.com/ryanhelms/agentflow/internal/harness": true,
-		"github.com/ryanhelms/agentflow/internal/filelock": true,
+		"github.com/Helms-AI/agentflow/internal/aisession": true, "github.com/Helms-AI/agentflow/internal/gitx": true,
+		"github.com/Helms-AI/agentflow/internal/config": true, "github.com/Helms-AI/agentflow/internal/bus": true,
+		"github.com/Helms-AI/agentflow/internal/boundary": true, "github.com/Helms-AI/agentflow/internal/harness": true,
+		"github.com/Helms-AI/agentflow/internal/filelock": true,
 	}
 	files, err := filepath.Glob("*.go")
 	if err != nil {

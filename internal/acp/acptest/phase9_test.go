@@ -8,9 +8,9 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/ryanhelms/agentflow/internal/acp"
-	"github.com/ryanhelms/agentflow/internal/acp/acptest"
-	"github.com/ryanhelms/agentflow/internal/boundary"
+	"github.com/Helms-AI/agentflow/internal/acp"
+	"github.com/Helms-AI/agentflow/internal/acp/acptest"
+	"github.com/Helms-AI/agentflow/internal/boundary"
 )
 
 var severities = []string{"high", "medium", "low", "note"}

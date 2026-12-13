@@ -7,9 +7,9 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/ryanhelms/agentflow/internal/goldentest"
-	"github.com/ryanhelms/agentflow/internal/hooks"
-	"github.com/ryanhelms/agentflow/internal/version"
+	"github.com/Helms-AI/agentflow/internal/goldentest"
+	"github.com/Helms-AI/agentflow/internal/hooks"
+	"github.com/Helms-AI/agentflow/internal/version"
 )
 
 // TestGoldenPin pins what `agentflow pin` prints for the workflow and the launcher files.
@@ -37,7 +37,7 @@ func TestGoldenPin(t *testing.T) {
 	if err != nil {
 		t.Fatal(err)
 	}
-	workflow := []byte("jobs:\n  lint:\n    uses: ryanhelms/agentflow/.github/workflows/jira-key.yml@" +
+	workflow := []byte("jobs:\n  lint:\n    uses: Helms-AI/agentflow/.github/workflows/jira-key.yml@" +
 		strings.Repeat("0123456789", 4) + " # v0.60.0\n")
 	// Each scenario runs pin --check, pin and pin --check again.
 	// exit checks that pin --check exits 1 when something is behind, and 0 otherwise.

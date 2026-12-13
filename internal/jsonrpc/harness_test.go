@@ -15,8 +15,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/ryanhelms/agentflow/internal/jsonrpc"
-	"github.com/ryanhelms/agentflow/internal/jsonrpc/jsonrpctest"
+	"github.com/Helms-AI/agentflow/internal/jsonrpc"
+	"github.com/Helms-AI/agentflow/internal/jsonrpc/jsonrpctest"
 )
 
 // Child modes for Run. They run in the test binary (TestMain calls

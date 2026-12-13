@@ -7,7 +7,7 @@ import (
 	"os"
 	"path/filepath"
 
-	"github.com/ryanhelms/agentflow/internal/filelock"
+	"github.com/Helms-AI/agentflow/internal/filelock"
 )
 
 // The console daemon watches one agentflow home: the config.HomeDir() of its

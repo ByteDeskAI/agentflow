@@ -6,8 +6,8 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/ryanhelms/agentflow/internal/ai"
-	"github.com/ryanhelms/agentflow/internal/aisession"
+	"github.com/Helms-AI/agentflow/internal/ai"
+	"github.com/Helms-AI/agentflow/internal/aisession"
 )
 
 // FindingsTask is the fixed instruction of a review's findings sent to the

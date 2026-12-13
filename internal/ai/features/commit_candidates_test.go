@@ -6,8 +6,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/ryanhelms/agentflow/internal/ai"
-	"github.com/ryanhelms/agentflow/internal/config"
+	"github.com/Helms-AI/agentflow/internal/ai"
+	"github.com/Helms-AI/agentflow/internal/config"
 )
 
 // candidates decodes raw into the feature's answer and returns what

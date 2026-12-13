@@ -6,10 +6,10 @@ import (
 	"regexp"
 	"strings"
 
-	"github.com/ryanhelms/agentflow/internal/provider"
-	"github.com/ryanhelms/agentflow/internal/provider/asana"
-	"github.com/ryanhelms/agentflow/internal/provider/native"
-	"github.com/ryanhelms/agentflow/internal/provider/nativemap"
+	"github.com/Helms-AI/agentflow/internal/provider"
+	"github.com/Helms-AI/agentflow/internal/provider/asana"
+	"github.com/Helms-AI/agentflow/internal/provider/native"
+	"github.com/Helms-AI/agentflow/internal/provider/nativemap"
 )
 
 var gid = regexp.MustCompile("^[1-9][0-9]{0,31}$")

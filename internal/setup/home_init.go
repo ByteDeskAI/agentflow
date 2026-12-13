@@ -11,7 +11,7 @@ import (
 
 	"gopkg.in/yaml.v3"
 
-	"github.com/ryanhelms/agentflow/internal/config"
+	"github.com/Helms-AI/agentflow/internal/config"
 )
 
 // The agentflow home counts as initialised once <home>/config.yml exists. Until

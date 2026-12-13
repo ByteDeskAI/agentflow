@@ -10,9 +10,9 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/ryanhelms/agentflow/internal/aisession"
-	"github.com/ryanhelms/agentflow/internal/config"
-	"github.com/ryanhelms/agentflow/internal/provider"
+	"github.com/Helms-AI/agentflow/internal/aisession"
+	"github.com/Helms-AI/agentflow/internal/config"
+	"github.com/Helms-AI/agentflow/internal/provider"
 )
 
 // Whatever form git writes a file header in, the draft filter gets

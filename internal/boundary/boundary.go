@@ -16,7 +16,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/ryanhelms/agentflow/internal/gitx"
+	"github.com/Helms-AI/agentflow/internal/gitx"
 )
 
 // SessionEnv names the variable that carries the session's home repository (its

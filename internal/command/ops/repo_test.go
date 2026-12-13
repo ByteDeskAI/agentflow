@@ -11,11 +11,11 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/ryanhelms/agentflow/internal/app"
-	"github.com/ryanhelms/agentflow/internal/bus"
-	"github.com/ryanhelms/agentflow/internal/command"
-	"github.com/ryanhelms/agentflow/internal/command/commandtest"
-	"github.com/ryanhelms/agentflow/internal/goldentest"
+	"github.com/Helms-AI/agentflow/internal/app"
+	"github.com/Helms-AI/agentflow/internal/bus"
+	"github.com/Helms-AI/agentflow/internal/command"
+	"github.com/Helms-AI/agentflow/internal/command/commandtest"
+	"github.com/Helms-AI/agentflow/internal/goldentest"
 )
 
 // opsRepo is a git repository named app on branch task-1, opened as the CLI

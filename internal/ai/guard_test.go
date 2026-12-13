@@ -44,7 +44,7 @@ func sources(t *testing.T) map[string]*ast.File {
 	return out
 }
 
-const module = "github.com/ryanhelms/agentflow/"
+const module = "github.com/Helms-AI/agentflow/"
 
 // TestAIImports: internal/ai and internal/ai/features import only the
 // packages "Phase 8 package dependencies" allows, so they cannot reach the

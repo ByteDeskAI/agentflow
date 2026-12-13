@@ -9,7 +9,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/ryanhelms/agentflow/internal/bus"
+	"github.com/Helms-AI/agentflow/internal/bus"
 )
 
 var timelineNow = time.Date(2026, 11, 26, 12, 0, 0, 0, time.UTC)
@@ -96,7 +96,7 @@ const (
 func TestTimelineGroupsAGatedOperation(t *testing.T) {
 	f := &timelineFixture{t: t, repo: repoA}
 	expires := timelineNow.Add(time.Hour)
-	req := f.op(bus.TypeOpRequested, opA, "", -10*time.Minute, bus.OpPayload{Operation: "push", Action: "push", Class: "remote", Client: "claude-code", Subject: "Push issue-57", Task: "ryanhelms/agentflow#57", Branch: "issue-57"})
+	req := f.op(bus.TypeOpRequested, opA, "", -10*time.Minute, bus.OpPayload{Operation: "push", Action: "push", Class: "remote", Client: "claude-code", Subject: "Push issue-57", Task: "Helms-AI/agentflow#57", Branch: "issue-57"})
 	f.op(bus.TypeOpAwaitingApproval, opB, req.ID, -10*time.Minute+time.Second, bus.OpPayload{Operation: "push", Client: "claude-code", Status: "awaiting_approval", ApprovalID: opB, ExpiresAt: &expires})
 	f.approval(bus.TypeApprovalRequested, opB, -10*time.Minute+2*time.Second, "")
 
@@ -109,7 +109,7 @@ func TestTimelineGroupsAGatedOperation(t *testing.T) {
 		t.Fatalf("waiting operation = %+v", op)
 	}
 	if op.Operation != "push" || op.Action != "push" || op.Class != "remote" || op.Client != "claude-code" || op.Worktree != "main" ||
-		op.Subject != "Push issue-57" || op.Task != "ryanhelms/agentflow#57" || op.Branch != "issue-57" {
+		op.Subject != "Push issue-57" || op.Task != "Helms-AI/agentflow#57" || op.Branch != "issue-57" {
 		t.Fatalf("description = %+v", op)
 	}
 	if op.Approval == nil || op.Approval.State != "pending" || op.Approval.ExpiresAt == nil || !op.Approval.ExpiresAt.Equal(expires) {
@@ -133,8 +133,8 @@ func TestTimelineGroupsAGatedOperation(t *testing.T) {
 	}
 	f.op(bus.TypeOpApplied, opB, again.ID, -8*time.Minute+time.Second, bus.OpPayload{Operation: "push", Client: "claude-code", Links: []bus.OpLink{
 		{Kind: bus.OpLinkBranch, ID: "issue-57"},
-		{Kind: bus.OpLinkPull, ID: "61", URL: "https://github.com/ryanhelms/agentflow/pull/61"},
-		{Kind: bus.OpLinkPull, ID: "61", URL: "https://github.com/ryanhelms/agentflow/pull/61"},
+		{Kind: bus.OpLinkPull, ID: "61", URL: "https://github.com/Helms-AI/agentflow/pull/61"},
+		{Kind: bus.OpLinkPull, ID: "61", URL: "https://github.com/Helms-AI/agentflow/pull/61"},
 		{Kind: bus.OpLinkCommit, ID: "9f8e7d6", URL: "javascript:alert(1)"},
 		{Kind: bus.OpLinkDoc, ID: "docs/x", URL: "http://example.com/x"},
 		{Kind: "", ID: "nameless"},
@@ -150,7 +150,7 @@ func TestTimelineGroupsAGatedOperation(t *testing.T) {
 	if stepStates(op) != "requested awaiting_approval awaiting_approval approved requested applied consumed" {
 		t.Fatalf("steps = %s", stepStates(op))
 	}
-	want := []bus.OpLink{{Kind: "branch", ID: "issue-57"}, {Kind: "pr", ID: "61", URL: "https://github.com/ryanhelms/agentflow/pull/61"}, {Kind: "commit", ID: "9f8e7d6"}, {Kind: "doc", ID: "docs/x"}}
+	want := []bus.OpLink{{Kind: "branch", ID: "issue-57"}, {Kind: "pr", ID: "61", URL: "https://github.com/Helms-AI/agentflow/pull/61"}, {Kind: "commit", ID: "9f8e7d6"}, {Kind: "doc", ID: "docs/x"}}
 	if fmt.Sprint(op.Links) != fmt.Sprint(want) {
 		t.Fatalf("links = %+v", op.Links)
 	}

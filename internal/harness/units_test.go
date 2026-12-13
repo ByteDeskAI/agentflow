@@ -7,8 +7,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/ryanhelms/agentflow/internal/harness/acpregistry"
-	"github.com/ryanhelms/agentflow/internal/harness/harnessdef"
+	"github.com/Helms-AI/agentflow/internal/harness/acpregistry"
+	"github.com/Helms-AI/agentflow/internal/harness/harnessdef"
 )
 
 func TestParseAndCompareVersions(t *testing.T) {

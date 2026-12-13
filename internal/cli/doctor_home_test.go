@@ -8,7 +8,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/ryanhelms/agentflow/internal/watch"
+	"github.com/Helms-AI/agentflow/internal/watch"
 )
 
 func TestPrintDaemonHome(t *testing.T) {

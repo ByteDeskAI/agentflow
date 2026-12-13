@@ -5,7 +5,7 @@ import (
 	"encoding/json"
 	"errors"
 
-	"github.com/ryanhelms/agentflow/internal/jsonrpc"
+	"github.com/Helms-AI/agentflow/internal/jsonrpc"
 )
 
 // ErrNoDeadline is returned by Prompt and LoadSession when their context

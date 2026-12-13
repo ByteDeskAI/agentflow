@@ -11,13 +11,13 @@ import (
 	"sync"
 	"time"
 
-	"github.com/ryanhelms/agentflow/internal/app"
-	"github.com/ryanhelms/agentflow/internal/bus"
-	"github.com/ryanhelms/agentflow/internal/command"
-	"github.com/ryanhelms/agentflow/internal/config"
-	"github.com/ryanhelms/agentflow/internal/jsonrpc"
-	"github.com/ryanhelms/agentflow/internal/plugin/manifest"
-	"github.com/ryanhelms/agentflow/internal/policy"
+	"github.com/Helms-AI/agentflow/internal/app"
+	"github.com/Helms-AI/agentflow/internal/bus"
+	"github.com/Helms-AI/agentflow/internal/command"
+	"github.com/Helms-AI/agentflow/internal/config"
+	"github.com/Helms-AI/agentflow/internal/jsonrpc"
+	"github.com/Helms-AI/agentflow/internal/plugin/manifest"
+	"github.com/Helms-AI/agentflow/internal/policy"
 )
 
 // HostSource is the bus.Event Source of lifecycle and delivery events.

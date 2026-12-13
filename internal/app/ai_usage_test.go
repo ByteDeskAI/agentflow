@@ -10,7 +10,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/ryanhelms/agentflow/internal/aisession"
+	"github.com/Helms-AI/agentflow/internal/aisession"
 )
 
 // ai usage is scoped to the App's repository, looks 30 days back unless

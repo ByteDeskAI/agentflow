@@ -5,11 +5,11 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/ryanhelms/agentflow/internal/acp/acptest"
-	"github.com/ryanhelms/agentflow/internal/ai"
-	"github.com/ryanhelms/agentflow/internal/ai/aitest"
-	"github.com/ryanhelms/agentflow/internal/app"
-	"github.com/ryanhelms/agentflow/internal/config"
+	"github.com/Helms-AI/agentflow/internal/acp/acptest"
+	"github.com/Helms-AI/agentflow/internal/ai"
+	"github.com/Helms-AI/agentflow/internal/ai/aitest"
+	"github.com/Helms-AI/agentflow/internal/app"
+	"github.com/Helms-AI/agentflow/internal/config"
 )
 
 // An answer that is not JSON is shown without an assignment's value.

@@ -9,8 +9,8 @@ import (
 	"slices"
 	"strings"
 
-	"github.com/ryanhelms/agentflow/internal/aisession"
-	"github.com/ryanhelms/agentflow/internal/gitx"
+	"github.com/Helms-AI/agentflow/internal/aisession"
+	"github.com/Helms-AI/agentflow/internal/gitx"
 )
 
 // NestedNote marks an untracked folder holding .git in a run's files: its

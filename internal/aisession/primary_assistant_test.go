@@ -4,8 +4,8 @@ import (
 	"context"
 	"testing"
 
-	"github.com/ryanhelms/agentflow/internal/aisession"
-	"github.com/ryanhelms/agentflow/internal/aisession/aisessiontest"
+	"github.com/Helms-AI/agentflow/internal/aisession"
+	"github.com/Helms-AI/agentflow/internal/aisession/aisessiontest"
 )
 
 func consolePerson(ctx context.Context) context.Context {

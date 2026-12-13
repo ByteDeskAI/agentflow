@@ -15,8 +15,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/ryanhelms/agentflow/internal/gitx"
-	"github.com/ryanhelms/agentflow/internal/policy"
+	"github.com/Helms-AI/agentflow/internal/gitx"
+	"github.com/Helms-AI/agentflow/internal/policy"
 )
 
 // Worktree states reported by Finish and Sweep.

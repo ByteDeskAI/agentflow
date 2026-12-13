@@ -4,8 +4,8 @@ import (
 	"context"
 	"errors"
 
-	"github.com/ryanhelms/agentflow/internal/app"
-	"github.com/ryanhelms/agentflow/internal/gitx"
+	"github.com/Helms-AI/agentflow/internal/app"
+	"github.com/Helms-AI/agentflow/internal/gitx"
 )
 
 // Recovery is only for the configuration tools. Their write paths independently

@@ -4,9 +4,9 @@ import (
 	"context"
 	"io"
 
-	"github.com/ryanhelms/agentflow/internal/aicompare"
-	"github.com/ryanhelms/agentflow/internal/app"
-	"github.com/ryanhelms/agentflow/internal/command"
+	"github.com/Helms-AI/agentflow/internal/aicompare"
+	"github.com/Helms-AI/agentflow/internal/app"
+	"github.com/Helms-AI/agentflow/internal/command"
 )
 
 // Test seams of ai_compare.go for the external tests.

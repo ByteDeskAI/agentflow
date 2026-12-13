@@ -5,8 +5,8 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/ryanhelms/agentflow/internal/ai"
-	"github.com/ryanhelms/agentflow/internal/app"
+	"github.com/Helms-AI/agentflow/internal/ai"
+	"github.com/Helms-AI/agentflow/internal/app"
 )
 
 // The standup feature: a short summary of this repository's recent work.

@@ -10,7 +10,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/ryanhelms/agentflow/internal/aisession"
+	"github.com/Helms-AI/agentflow/internal/aisession"
 )
 
 // Phase 11 B.4: a named pipe, a link or a folder at a session's

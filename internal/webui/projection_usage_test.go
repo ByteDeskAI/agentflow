@@ -8,8 +8,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/ryanhelms/agentflow/internal/aisession"
-	"github.com/ryanhelms/agentflow/internal/bus"
+	"github.com/Helms-AI/agentflow/internal/aisession"
+	"github.com/Helms-AI/agentflow/internal/bus"
 )
 
 // recordUsage writes the ledger line of a session of the repository at

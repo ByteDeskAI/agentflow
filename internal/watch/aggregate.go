@@ -5,7 +5,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/ryanhelms/agentflow/internal/bus"
+	"github.com/Helms-AI/agentflow/internal/bus"
 )
 
 // Key names one aggregation group: a worktree, or a repository's

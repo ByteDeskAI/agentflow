@@ -5,7 +5,7 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/ryanhelms/agentflow/internal/gitx"
+	"github.com/Helms-AI/agentflow/internal/gitx"
 )
 
 // The console Assistant's chat (ADR "Assistant keeps its memory"): what the

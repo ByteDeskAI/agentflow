@@ -12,11 +12,11 @@ import (
 	"testing"
 	"time"
 
-	"github.com/ryanhelms/agentflow/internal/bus"
-	"github.com/ryanhelms/agentflow/internal/config"
-	"github.com/ryanhelms/agentflow/internal/policy"
-	"github.com/ryanhelms/agentflow/internal/watch"
-	"github.com/ryanhelms/agentflow/internal/watch/watchtest"
+	"github.com/Helms-AI/agentflow/internal/bus"
+	"github.com/Helms-AI/agentflow/internal/config"
+	"github.com/Helms-AI/agentflow/internal/policy"
+	"github.com/Helms-AI/agentflow/internal/watch"
+	"github.com/Helms-AI/agentflow/internal/watch/watchtest"
 )
 
 // userEnv is a user's home directory and agentflow home in a temporary

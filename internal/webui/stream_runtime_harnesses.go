@@ -11,11 +11,11 @@ import (
 	"testing"
 	"time"
 
-	"github.com/ryanhelms/agentflow/internal/bus"
-	"github.com/ryanhelms/agentflow/internal/config"
-	"github.com/ryanhelms/agentflow/internal/harness"
-	"github.com/ryanhelms/agentflow/internal/version"
-	"github.com/ryanhelms/agentflow/internal/watch"
+	"github.com/Helms-AI/agentflow/internal/bus"
+	"github.com/Helms-AI/agentflow/internal/config"
+	"github.com/Helms-AI/agentflow/internal/harness"
+	"github.com/Helms-AI/agentflow/internal/version"
+	"github.com/Helms-AI/agentflow/internal/watch"
 )
 
 // The harness source in the daemon (lane 6.2; ADR "Phase 6 daemon

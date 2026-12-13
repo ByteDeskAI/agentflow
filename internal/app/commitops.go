@@ -6,12 +6,12 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/ryanhelms/agentflow/internal/commit"
-	"github.com/ryanhelms/agentflow/internal/config"
-	"github.com/ryanhelms/agentflow/internal/flowmap"
-	"github.com/ryanhelms/agentflow/internal/policy"
-	"github.com/ryanhelms/agentflow/internal/provider"
-	"github.com/ryanhelms/agentflow/internal/worktree"
+	"github.com/Helms-AI/agentflow/internal/commit"
+	"github.com/Helms-AI/agentflow/internal/config"
+	"github.com/Helms-AI/agentflow/internal/flowmap"
+	"github.com/Helms-AI/agentflow/internal/policy"
+	"github.com/Helms-AI/agentflow/internal/provider"
+	"github.com/Helms-AI/agentflow/internal/worktree"
 )
 
 // CommitPlan groups the working tree into proposed commits.

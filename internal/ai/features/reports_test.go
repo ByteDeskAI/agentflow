@@ -10,9 +10,9 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/ryanhelms/agentflow/internal/acp/acptest"
-	"github.com/ryanhelms/agentflow/internal/ai"
-	"github.com/ryanhelms/agentflow/internal/app"
+	"github.com/Helms-AI/agentflow/internal/acp/acptest"
+	"github.com/Helms-AI/agentflow/internal/ai"
+	"github.com/Helms-AI/agentflow/internal/app"
 )
 
 const reportJira = "  provider: jira\n  settings: {site: https://tasks.example, projects: [PLAT]}\n"

@@ -5,11 +5,11 @@ import (
 	"errors"
 	"strings"
 
-	"github.com/ryanhelms/agentflow/internal/commit"
-	"github.com/ryanhelms/agentflow/internal/config"
-	"github.com/ryanhelms/agentflow/internal/consolecfg"
-	"github.com/ryanhelms/agentflow/internal/consolepublish"
-	"github.com/ryanhelms/agentflow/internal/gitx"
+	"github.com/Helms-AI/agentflow/internal/commit"
+	"github.com/Helms-AI/agentflow/internal/config"
+	"github.com/Helms-AI/agentflow/internal/consolecfg"
+	"github.com/Helms-AI/agentflow/internal/consolepublish"
+	"github.com/Helms-AI/agentflow/internal/gitx"
 )
 
 // PublicationPlan is what publishing one repository file through the console

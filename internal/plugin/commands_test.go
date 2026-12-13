@@ -5,9 +5,9 @@ import (
 	"encoding/json"
 	"testing"
 
-	"github.com/ryanhelms/agentflow/internal/command"
-	_ "github.com/ryanhelms/agentflow/internal/command/ops" // the real Specs
-	"github.com/ryanhelms/agentflow/internal/plugin/manifest"
+	"github.com/Helms-AI/agentflow/internal/command"
+	_ "github.com/Helms-AI/agentflow/internal/command/ops" // the real Specs
+	"github.com/Helms-AI/agentflow/internal/plugin/manifest"
 )
 
 // TestInvocableCommandsTakeJSONInput checks that every command a plugin

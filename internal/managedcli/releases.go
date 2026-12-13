@@ -11,9 +11,9 @@ import (
 	"strings"
 	"time"
 
-	"github.com/ryanhelms/agentflow/internal/provision"
-	"github.com/ryanhelms/agentflow/internal/provision/user"
-	"github.com/ryanhelms/agentflow/internal/update"
+	"github.com/Helms-AI/agentflow/internal/provision"
+	"github.com/Helms-AI/agentflow/internal/provision/user"
+	"github.com/Helms-AI/agentflow/internal/update"
 )
 
 type pinnedRelease struct {

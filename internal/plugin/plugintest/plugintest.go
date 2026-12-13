@@ -12,9 +12,9 @@ import (
 	"sort"
 	"sync"
 
-	"github.com/ryanhelms/agentflow/internal/jsonrpc"
-	"github.com/ryanhelms/agentflow/internal/plugin"
-	"github.com/ryanhelms/agentflow/internal/plugin/manifest"
+	"github.com/Helms-AI/agentflow/internal/jsonrpc"
+	"github.com/Helms-AI/agentflow/internal/plugin"
+	"github.com/Helms-AI/agentflow/internal/plugin/manifest"
 )
 
 // Source is a manifest.Source over a list. Set VerifyErr to fail Verify.

@@ -8,10 +8,10 @@ import (
 	"runtime"
 	"testing"
 
-	"github.com/ryanhelms/agentflow/internal/ai"
-	"github.com/ryanhelms/agentflow/internal/aisession"
-	"github.com/ryanhelms/agentflow/internal/aisession/aisessiontest"
-	"github.com/ryanhelms/agentflow/internal/aiwork"
+	"github.com/Helms-AI/agentflow/internal/ai"
+	"github.com/Helms-AI/agentflow/internal/aisession"
+	"github.com/Helms-AI/agentflow/internal/aisession/aisessiontest"
+	"github.com/Helms-AI/agentflow/internal/aiwork"
 )
 
 var (

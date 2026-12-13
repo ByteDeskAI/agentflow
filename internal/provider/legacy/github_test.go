@@ -6,8 +6,8 @@ import (
 	"slices"
 	"testing"
 
-	"github.com/ryanhelms/agentflow/internal/gh"
-	"github.com/ryanhelms/agentflow/internal/provider"
+	"github.com/Helms-AI/agentflow/internal/gh"
+	"github.com/Helms-AI/agentflow/internal/provider"
 )
 
 type githubMock struct {

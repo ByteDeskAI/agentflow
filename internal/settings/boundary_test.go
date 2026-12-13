@@ -4,7 +4,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/ryanhelms/agentflow/internal/settings"
+	"github.com/Helms-AI/agentflow/internal/settings"
 )
 
 // The boundary and commit identity keys loosen, and are checked, as

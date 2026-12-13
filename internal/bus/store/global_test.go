@@ -9,7 +9,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/ryanhelms/agentflow/internal/bus"
+	"github.com/Helms-AI/agentflow/internal/bus"
 )
 
 func globalEvent(now time.Time) bus.Event {

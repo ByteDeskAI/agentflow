@@ -27,15 +27,15 @@ func allowAll(c *Checker, classes ...string) *Checker {
 // the refusal names the setting that would allow it.
 func TestDefaultRefusesAndNamesTheSetting(t *testing.T) {
 	for cmd, class := range map[string]string{
-		"git -C /h/agentflow fetch -q":                           ClassLocal,
-		"git -C /h/agentflow worktree add /w/agentflow/x":        ClassLocal,
-		"git -C /w/agentflow/x commit -m 'feat: x'":              ClassLocal,
-		"git -C /w/agentflow/x push origin x":                    ClassRemote,
-		"git -C /w/agentflow/x push origin --tags":               ClassRelease,
-		"gh pr merge 5 -R ryanhelms/agentflow":                   ClassRemote,
-		"gh pr create -R ryanhelms/agentflow --title x":          ClassRemote,
-		"gh release create v1 -R ryanhelms/agentflow":            ClassRelease,
-		"gh api -X POST repos/ryanhelms/agentflow/issues -f t=x": ClassRemote,
+		"git -C /h/agentflow fetch -q":                          ClassLocal,
+		"git -C /h/agentflow worktree add /w/agentflow/x":       ClassLocal,
+		"git -C /w/agentflow/x commit -m 'feat: x'":             ClassLocal,
+		"git -C /w/agentflow/x push origin x":                   ClassRemote,
+		"git -C /w/agentflow/x push origin --tags":              ClassRelease,
+		"gh pr merge 5 -R helms-ai/agentflow":                   ClassRemote,
+		"gh pr create -R helms-ai/agentflow --title x":          ClassRemote,
+		"gh release create v1 -R helms-ai/agentflow":            ClassRelease,
+		"gh api -X POST repos/helms-ai/agentflow/issues -f t=x": ClassRemote,
 	} {
 		r := checker().Check(cmd)
 		if r == nil {
@@ -45,7 +45,7 @@ func TestDefaultRefusesAndNamesTheSetting(t *testing.T) {
 		if r.Class != class {
 			t.Errorf("%q: class %q, want %q", cmd, r.Class, class)
 		}
-		want := "boundary.allow entry with from: ryanhelms/agent-commander, to: ryanhelms/agentflow and actions: [" + class + "]"
+		want := "boundary.allow entry with from: helms-ai/agent-commander, to: helms-ai/agentflow and actions: [" + class + "]"
 		if !strings.Contains(r.Message(), want) {
 			t.Errorf("%q: message does not name the setting:\n%s", cmd, r.Message())
 		}
@@ -72,18 +72,18 @@ func TestAllowanceLetsItsClassesThrough(t *testing.T) {
 		{"git -C /w/agentflow/x push origin --tags", []string{ClassRemote}, false},
 		{"git -C /w/agentflow/x push origin refs/tags/v1", []string{ClassRemote}, false},
 		{"git -C /w/agentflow/x push origin --tags", []string{ClassRelease}, true},
-		{"gh pr merge 5 -R ryanhelms/agentflow --squash", []string{ClassRemote}, true},
-		{"gh pr merge 5 -R ryanhelms/agentflow --squash", []string{ClassLocal, ClassRelease}, false},
-		{"gh release create v1 -R ryanhelms/agentflow", []string{ClassRemote}, false},
-		{"gh release create v1 -R ryanhelms/agentflow", []string{ClassRelease}, true},
-		{"gh api -X POST repos/ryanhelms/agentflow/releases -f tag_name=v1", []string{ClassRelease}, true},
-		{"gh api -X POST repos/ryanhelms/agentflow/issues -f title=x", []string{ClassRemote}, true},
+		{"gh pr merge 5 -R helms-ai/agentflow --squash", []string{ClassRemote}, true},
+		{"gh pr merge 5 -R helms-ai/agentflow --squash", []string{ClassLocal, ClassRelease}, false},
+		{"gh release create v1 -R helms-ai/agentflow", []string{ClassRemote}, false},
+		{"gh release create v1 -R helms-ai/agentflow", []string{ClassRelease}, true},
+		{"gh api -X POST repos/helms-ai/agentflow/releases -f tag_name=v1", []string{ClassRelease}, true},
+		{"gh api -X POST repos/helms-ai/agentflow/issues -f title=x", []string{ClassRemote}, true},
 		// a remote command must be alone on its line
-		{"gh pr merge 5 -R ryanhelms/agentflow && echo done", []string{ClassRemote}, false},
+		{"gh pr merge 5 -R helms-ai/agentflow && echo done", []string{ClassRemote}, false},
 		{"git -C /w/agentflow/x push origin x; true", []string{ClassRemote}, false},
 		// administration is never allowed
-		{"gh pr merge 5 -R ryanhelms/agentflow --admin", allClasses, false},
-		{"gh pr merge 5 -R ryanhelms/agentflow --admin=true", allClasses, false},
+		{"gh pr merge 5 -R helms-ai/agentflow --admin", allClasses, false},
+		{"gh pr merge 5 -R helms-ai/agentflow --admin=true", allClasses, false},
 		{"git -C /w/agentflow/x fetch . HEAD:refs/remotes/origin/develop", allClasses, false},
 		{"git -C /w/agentflow/x fetch origin develop:refs/remotes/origin/develop", allClasses, false},
 		{"git -C /w/agentflow/x fetch ../evil main", allClasses, false},
@@ -91,22 +91,22 @@ func TestAllowanceLetsItsClassesThrough(t *testing.T) {
 		{"git -C /w/agentflow/x push origin HEAD:refs/notes/x", allClasses, false},
 		{"git -C /w/agentflow/x push origin HEAD:refs/heads/x", allClasses, true},
 		{"git -C /w/agentflow/x push -u origin x", allClasses, true},
-		{"gh api -X PUT repos/ryanhelms/agentflow/pulls/5/merge", allClasses, false},
-		{"gh api -X PATCH repos/ryanhelms/agentflow/git/refs/heads/main -f sha=abc", allClasses, false},
-		{"gh api -X PUT repos/ryanhelms/agentflow/contents/README.md -f message=x", allClasses, false},
-		{"gh api -X PUT repos/ryanhelms/agentflow/branches/main/protection --input p.json", allClasses, false},
-		{"gh api -X PATCH repos/ryanhelms/agentflow -f visibility=public", allClasses, false},
-		{"gh repo edit ryanhelms/agentflow --visibility public", allClasses, false},
-		{"gh secret set TOKEN -R ryanhelms/agentflow", allClasses, false},
-		{"gh variable set X -R ryanhelms/agentflow", allClasses, false},
-		{"gh workflow disable ci -R ryanhelms/agentflow", allClasses, false},
+		{"gh api -X PUT repos/helms-ai/agentflow/pulls/5/merge", allClasses, false},
+		{"gh api -X PATCH repos/helms-ai/agentflow/git/refs/heads/main -f sha=abc", allClasses, false},
+		{"gh api -X PUT repos/helms-ai/agentflow/contents/README.md -f message=x", allClasses, false},
+		{"gh api -X PUT repos/helms-ai/agentflow/branches/main/protection --input p.json", allClasses, false},
+		{"gh api -X PATCH repos/helms-ai/agentflow -f visibility=public", allClasses, false},
+		{"gh repo edit helms-ai/agentflow --visibility public", allClasses, false},
+		{"gh secret set TOKEN -R helms-ai/agentflow", allClasses, false},
+		{"gh variable set X -R helms-ai/agentflow", allClasses, false},
+		{"gh workflow disable ci -R helms-ai/agentflow", allClasses, false},
 		{"git -C /w/agentflow/x config core.hooksPath /dev/null", allClasses, false},
 		{"git -C /w/agentflow/x remote set-url origin https://example.com/x.git", allClasses, false},
 		{"git -C /w/agentflow/x update-ref refs/heads/main HEAD", allClasses, false},
 		{"git -C /w/agentflow/x push --mirror origin", allClasses, false},
-		{"git -C /w/agentflow/x push https://github.com/ryanhelms/agentflow.git x", allClasses, false},
+		{"git -C /w/agentflow/x push https://github.com/helms-ai/agentflow.git x", allClasses, false},
 		// a URL naming a third repository decides where gh acts
-		{"gh pr merge https://github.com/ryanhelms/third/pull/5 -R ryanhelms/agentflow", allClasses, false},
+		{"gh pr merge https://github.com/ryanhelms/third/pull/5 -R helms-ai/agentflow", allClasses, false},
 		// agentflow ai in another repository has no allowance
 		{"cd /h/agentflow && agentflow ai run review", allClasses, false},
 	} {
@@ -164,7 +164,7 @@ func TestAllowSeesTheCrossing(t *testing.T) {
 	c := checker()
 	c.Linked = func(string) bool { return true }
 	c.Allow = func(x Crossing) bool { seen = append(seen, x); return true }
-	crossings, r := c.CheckAll("GH_REPO=ryanhelms/agentflow gh pr merge 5 --squash")
+	crossings, r := c.CheckAll("GH_REPO=helms-ai/agentflow gh pr merge 5 --squash")
 	if r != nil {
 		t.Fatal(r.Message())
 	}

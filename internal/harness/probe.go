@@ -16,9 +16,9 @@ import (
 	"unicode"
 	"unicode/utf8"
 
-	"github.com/ryanhelms/agentflow/internal/acp"
-	"github.com/ryanhelms/agentflow/internal/harness/harnessdef"
-	"github.com/ryanhelms/agentflow/internal/jsonrpc"
+	"github.com/Helms-AI/agentflow/internal/acp"
+	"github.com/Helms-AI/agentflow/internal/harness/harnessdef"
+	"github.com/Helms-AI/agentflow/internal/jsonrpc"
 )
 
 // The initialize probe (lane 6.2): a Proxy over jsonrpc.Conn with

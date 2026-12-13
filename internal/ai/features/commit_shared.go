@@ -6,10 +6,10 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/ryanhelms/agentflow/internal/ai"
-	"github.com/ryanhelms/agentflow/internal/app"
-	"github.com/ryanhelms/agentflow/internal/commit"
-	"github.com/ryanhelms/agentflow/internal/contextx"
+	"github.com/Helms-AI/agentflow/internal/ai"
+	"github.com/Helms-AI/agentflow/internal/app"
+	"github.com/Helms-AI/agentflow/internal/commit"
+	"github.com/Helms-AI/agentflow/internal/contextx"
 )
 
 // What the commit, pr and ac features share. None of it writes prompt text

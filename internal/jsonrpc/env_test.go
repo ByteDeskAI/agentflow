@@ -7,7 +7,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/ryanhelms/agentflow/internal/jsonrpc"
+	"github.com/Helms-AI/agentflow/internal/jsonrpc"
 )
 
 // secrets are variables a daemon may hold that must never reach a child.

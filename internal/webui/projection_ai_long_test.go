@@ -5,8 +5,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/ryanhelms/agentflow/internal/acp"
-	"github.com/ryanhelms/agentflow/internal/aisession"
+	"github.com/Helms-AI/agentflow/internal/acp"
+	"github.com/Helms-AI/agentflow/internal/aisession"
 )
 
 // The console receives a request's values whole, however long or many:

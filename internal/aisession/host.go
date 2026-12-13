@@ -18,14 +18,14 @@ import (
 	"testing"
 	"time"
 
-	"github.com/ryanhelms/agentflow/internal/acp"
-	"github.com/ryanhelms/agentflow/internal/boundary"
-	"github.com/ryanhelms/agentflow/internal/bus"
-	"github.com/ryanhelms/agentflow/internal/config"
-	"github.com/ryanhelms/agentflow/internal/gitx"
-	"github.com/ryanhelms/agentflow/internal/harness"
-	"github.com/ryanhelms/agentflow/internal/jsonrpc"
-	"github.com/ryanhelms/agentflow/internal/policy"
+	"github.com/Helms-AI/agentflow/internal/acp"
+	"github.com/Helms-AI/agentflow/internal/boundary"
+	"github.com/Helms-AI/agentflow/internal/bus"
+	"github.com/Helms-AI/agentflow/internal/config"
+	"github.com/Helms-AI/agentflow/internal/gitx"
+	"github.com/Helms-AI/agentflow/internal/harness"
+	"github.com/Helms-AI/agentflow/internal/jsonrpc"
+	"github.com/Helms-AI/agentflow/internal/policy"
 )
 
 // maxUpdateBytes bounds what an agent may send in session/update text

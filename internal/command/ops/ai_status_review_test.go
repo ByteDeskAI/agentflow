@@ -5,7 +5,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/ryanhelms/agentflow/internal/ai"
+	"github.com/Helms-AI/agentflow/internal/ai"
 )
 
 // `ai status` prints a finished review's findings, and a draft's

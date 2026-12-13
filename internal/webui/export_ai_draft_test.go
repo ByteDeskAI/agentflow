@@ -3,8 +3,8 @@ package webui
 import (
 	"testing"
 
-	"github.com/ryanhelms/agentflow/internal/config"
-	"github.com/ryanhelms/agentflow/internal/harness"
+	"github.com/Helms-AI/agentflow/internal/config"
+	"github.com/Helms-AI/agentflow/internal/harness"
 )
 
 // SetAIFeatureStateForTest replaces what the projection reads to say

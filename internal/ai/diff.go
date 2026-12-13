@@ -5,7 +5,7 @@ import (
 	"errors"
 	"slices"
 
-	"github.com/ryanhelms/agentflow/internal/app"
+	"github.com/Helms-AI/agentflow/internal/app"
 )
 
 // DiffFlags are the flags GitDiff passes before the caller's: plain output

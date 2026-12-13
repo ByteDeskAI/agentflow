@@ -33,9 +33,9 @@ builds:
       - -trimpath
     ldflags:
       - -s -w
-      - -X github.com/ryanhelms/agentflow/internal/version.Version={{ .Version }}
-      - -X github.com/ryanhelms/agentflow/internal/version.Commit={{ .FullCommit }}
-      - -X github.com/ryanhelms/agentflow/internal/version.Date={{ .Date }}
+      - -X github.com/Helms-AI/agentflow/internal/version.Version={{ .Version }}
+      - -X github.com/Helms-AI/agentflow/internal/version.Commit={{ .FullCommit }}
+      - -X github.com/Helms-AI/agentflow/internal/version.Date={{ .Date }}
 
 archives:
   - id: agentflow

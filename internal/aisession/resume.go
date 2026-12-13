@@ -8,9 +8,9 @@ import (
 	"strings"
 	"time"
 
-	"github.com/ryanhelms/agentflow/internal/acp"
-	"github.com/ryanhelms/agentflow/internal/config"
-	"github.com/ryanhelms/agentflow/internal/jsonrpc"
+	"github.com/Helms-AI/agentflow/internal/acp"
+	"github.com/Helms-AI/agentflow/internal/config"
+	"github.com/Helms-AI/agentflow/internal/jsonrpc"
 )
 
 // Resume (ADR "Phase 10A resume", R17 to R20, and "Phase 10A amendments

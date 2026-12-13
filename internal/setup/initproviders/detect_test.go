@@ -7,7 +7,7 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/ryanhelms/agentflow/internal/gitx"
+	"github.com/Helms-AI/agentflow/internal/gitx"
 )
 
 func TestRepositoryEvidenceAndSavedChoices(t *testing.T) {

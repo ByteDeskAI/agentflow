@@ -16,9 +16,9 @@ import (
 
 	"github.com/modelcontextprotocol/go-sdk/mcp"
 
-	"github.com/ryanhelms/agentflow/internal/command"
-	"github.com/ryanhelms/agentflow/internal/mcpserver"
-	"github.com/ryanhelms/agentflow/internal/provider/native"
+	"github.com/Helms-AI/agentflow/internal/command"
+	"github.com/Helms-AI/agentflow/internal/mcpserver"
+	"github.com/Helms-AI/agentflow/internal/provider/native"
 )
 
 // legacyMCPToCLI maps every MCP tool not yet in the command registry to the

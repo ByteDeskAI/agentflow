@@ -5,7 +5,7 @@ import (
 	"sort"
 	"sync"
 
-	"github.com/ryanhelms/agentflow/internal/plugin/manifest"
+	"github.com/Helms-AI/agentflow/internal/plugin/manifest"
 )
 
 // The tier registry (Abstract Factory). Each tier's file registers a

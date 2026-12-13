@@ -8,14 +8,14 @@ import (
 	"slices"
 	"strings"
 
-	"github.com/ryanhelms/agentflow/internal/atlassian"
-	"github.com/ryanhelms/agentflow/internal/auth"
-	"github.com/ryanhelms/agentflow/internal/commit"
-	"github.com/ryanhelms/agentflow/internal/config"
-	"github.com/ryanhelms/agentflow/internal/event"
-	"github.com/ryanhelms/agentflow/internal/gitx"
-	"github.com/ryanhelms/agentflow/internal/provider"
-	"github.com/ryanhelms/agentflow/internal/provider/legacy"
+	"github.com/Helms-AI/agentflow/internal/atlassian"
+	"github.com/Helms-AI/agentflow/internal/auth"
+	"github.com/Helms-AI/agentflow/internal/commit"
+	"github.com/Helms-AI/agentflow/internal/config"
+	"github.com/Helms-AI/agentflow/internal/event"
+	"github.com/Helms-AI/agentflow/internal/gitx"
+	"github.com/Helms-AI/agentflow/internal/provider"
+	"github.com/Helms-AI/agentflow/internal/provider/legacy"
 )
 
 // prepareWorkflowTasks binds reads to the runner identity. The Jira endpoint

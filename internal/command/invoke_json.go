@@ -10,7 +10,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/ryanhelms/agentflow/internal/app"
+	"github.com/Helms-AI/agentflow/internal/app"
 )
 
 // JSONCommand is a registered command that takes its input as JSON: the

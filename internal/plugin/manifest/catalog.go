@@ -5,7 +5,7 @@ import (
 	"slices"
 	"strings"
 
-	"github.com/ryanhelms/agentflow/internal/config"
+	"github.com/Helms-AI/agentflow/internal/config"
 )
 
 // groupStep spaces the groups of installed plugins after the compiled

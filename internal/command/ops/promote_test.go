@@ -10,8 +10,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/ryanhelms/agentflow/internal/app"
-	"github.com/ryanhelms/agentflow/internal/gh"
+	"github.com/Helms-AI/agentflow/internal/app"
+	"github.com/Helms-AI/agentflow/internal/gh"
 )
 
 func TestAgentPromotionRequestsProtectedGitHubApproval(t *testing.T) {

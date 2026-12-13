@@ -10,7 +10,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/ryanhelms/agentflow/internal/aisession"
+	"github.com/Helms-AI/agentflow/internal/aisession"
 )
 
 // syncBuffer is a bytes.Buffer safe for the prompt goroutine and the test.

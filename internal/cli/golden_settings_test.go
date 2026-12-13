@@ -8,7 +8,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/ryanhelms/agentflow/internal/consolecfg"
+	"github.com/Helms-AI/agentflow/internal/consolecfg"
 )
 
 // TestGoldenConfigSettings pins the output of the settings commands: config

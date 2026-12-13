@@ -5,7 +5,7 @@ import (
 	"errors"
 	"net/http"
 
-	"github.com/ryanhelms/agentflow/internal/configconsole"
+	"github.com/Helms-AI/agentflow/internal/configconsole"
 )
 
 func (s *server) readiness(w http.ResponseWriter, r *http.Request) {

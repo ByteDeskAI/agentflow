@@ -4,7 +4,7 @@ import (
 	"errors"
 	"fmt"
 
-	"github.com/ryanhelms/agentflow/internal/harness/harnessdef"
+	"github.com/Helms-AI/agentflow/internal/harness/harnessdef"
 )
 
 // HarnessEntry is one ACP harness definition a declarative plugin adds

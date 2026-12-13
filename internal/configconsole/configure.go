@@ -6,9 +6,9 @@ import (
 	"errors"
 	"fmt"
 
-	"github.com/ryanhelms/agentflow/internal/app"
-	"github.com/ryanhelms/agentflow/internal/consolecfg"
-	"github.com/ryanhelms/agentflow/internal/setup"
+	"github.com/Helms-AI/agentflow/internal/app"
+	"github.com/Helms-AI/agentflow/internal/consolecfg"
+	"github.com/Helms-AI/agentflow/internal/setup"
 )
 
 // Candidate fields are shared so a caller can resubmit the exact preview.

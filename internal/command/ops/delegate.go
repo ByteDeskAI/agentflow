@@ -6,17 +6,17 @@ import (
 	"errors"
 	"time"
 
-	"github.com/ryanhelms/agentflow/internal/aisession"
-	"github.com/ryanhelms/agentflow/internal/app"
-	"github.com/ryanhelms/agentflow/internal/bus"
-	"github.com/ryanhelms/agentflow/internal/bus/store"
-	"github.com/ryanhelms/agentflow/internal/command"
-	"github.com/ryanhelms/agentflow/internal/config"
-	"github.com/ryanhelms/agentflow/internal/delegate"
-	"github.com/ryanhelms/agentflow/internal/gitx"
-	"github.com/ryanhelms/agentflow/internal/notifysock"
-	"github.com/ryanhelms/agentflow/internal/policy"
-	"github.com/ryanhelms/agentflow/internal/webui"
+	"github.com/Helms-AI/agentflow/internal/aisession"
+	"github.com/Helms-AI/agentflow/internal/app"
+	"github.com/Helms-AI/agentflow/internal/bus"
+	"github.com/Helms-AI/agentflow/internal/bus/store"
+	"github.com/Helms-AI/agentflow/internal/command"
+	"github.com/Helms-AI/agentflow/internal/config"
+	"github.com/Helms-AI/agentflow/internal/delegate"
+	"github.com/Helms-AI/agentflow/internal/gitx"
+	"github.com/Helms-AI/agentflow/internal/notifysock"
+	"github.com/Helms-AI/agentflow/internal/policy"
+	"github.com/Helms-AI/agentflow/internal/webui"
 )
 
 type delegateIn struct {

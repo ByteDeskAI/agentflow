@@ -7,9 +7,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/ryanhelms/agentflow/internal/bus"
-	"github.com/ryanhelms/agentflow/internal/bus/store/storetest"
-	"github.com/ryanhelms/agentflow/internal/plugin/manifest"
+	"github.com/Helms-AI/agentflow/internal/bus"
+	"github.com/Helms-AI/agentflow/internal/bus/store/storetest"
+	"github.com/Helms-AI/agentflow/internal/plugin/manifest"
 )
 
 const ciNotifyManifest = `schema: 1

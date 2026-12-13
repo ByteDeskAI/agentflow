@@ -9,7 +9,7 @@ import (
 	"sort"
 	"sync"
 
-	"github.com/ryanhelms/agentflow/internal/bus"
+	"github.com/Helms-AI/agentflow/internal/bus"
 )
 
 // ConfigTranslator translates changes under <root>/.agentflow into

@@ -10,7 +10,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/ryanhelms/agentflow/internal/bus"
+	"github.com/Helms-AI/agentflow/internal/bus"
 )
 
 // GitHubClock is the poller's source of time. Tests replace it with a fake

@@ -11,10 +11,10 @@ import (
 	"time"
 	"unicode"
 
-	"github.com/ryanhelms/agentflow/internal/config"
-	"github.com/ryanhelms/agentflow/internal/harness"
-	"github.com/ryanhelms/agentflow/internal/harness/acpregistry"
-	"github.com/ryanhelms/agentflow/internal/harness/harnessdef"
+	"github.com/Helms-AI/agentflow/internal/config"
+	"github.com/Helms-AI/agentflow/internal/harness"
+	"github.com/Helms-AI/agentflow/internal/harness/acpregistry"
+	"github.com/Helms-AI/agentflow/internal/harness/harnessdef"
 )
 
 // CodeAI: a session setting the code would refuse (ADR "Phase 7

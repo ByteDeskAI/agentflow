@@ -7,9 +7,9 @@ import (
 	"slices"
 	"testing"
 
-	"github.com/ryanhelms/agentflow/internal/goldentest"
-	"github.com/ryanhelms/agentflow/internal/settings"
-	"github.com/ryanhelms/agentflow/internal/webui"
+	"github.com/Helms-AI/agentflow/internal/goldentest"
+	"github.com/Helms-AI/agentflow/internal/settings"
+	"github.com/Helms-AI/agentflow/internal/webui"
 )
 
 // The Settings page filters by the unsaved selection, so the console must get

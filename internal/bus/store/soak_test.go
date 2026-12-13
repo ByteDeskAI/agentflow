@@ -13,7 +13,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/ryanhelms/agentflow/internal/bus"
+	"github.com/Helms-AI/agentflow/internal/bus"
 )
 
 // soakScale reads the soak scale (ADR, "Phase 11 soak tests"): smoke scale

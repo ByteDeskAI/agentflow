@@ -7,8 +7,8 @@ import (
 	"slices"
 	"strings"
 
-	"github.com/ryanhelms/agentflow/internal/config"
-	"github.com/ryanhelms/agentflow/internal/consolecfg"
+	"github.com/Helms-AI/agentflow/internal/config"
+	"github.com/Helms-AI/agentflow/internal/consolecfg"
 )
 
 // A provider switch takes the settings with it: the repository file must not

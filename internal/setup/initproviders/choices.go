@@ -6,9 +6,9 @@ import (
 	"fmt"
 	"slices"
 
-	"github.com/ryanhelms/agentflow/internal/config"
-	"github.com/ryanhelms/agentflow/internal/consolecfg"
-	"github.com/ryanhelms/agentflow/templates"
+	"github.com/Helms-AI/agentflow/internal/config"
+	"github.com/Helms-AI/agentflow/internal/consolecfg"
+	"github.com/Helms-AI/agentflow/templates"
 	"gopkg.in/yaml.v3"
 )
 

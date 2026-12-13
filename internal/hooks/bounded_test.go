@@ -11,8 +11,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/ryanhelms/agentflow/internal/boundary"
-	"github.com/ryanhelms/agentflow/internal/worktree"
+	"github.com/Helms-AI/agentflow/internal/boundary"
+	"github.com/Helms-AI/agentflow/internal/worktree"
 )
 
 // The whole pre-bash path reads the worst lines quickly, with and without a

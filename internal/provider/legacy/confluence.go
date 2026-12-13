@@ -7,9 +7,9 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/ryanhelms/agentflow/internal/atlassian"
-	"github.com/ryanhelms/agentflow/internal/provider"
-	"github.com/ryanhelms/agentflow/internal/provider/confluence"
+	"github.com/Helms-AI/agentflow/internal/atlassian"
+	"github.com/Helms-AI/agentflow/internal/provider"
+	"github.com/Helms-AI/agentflow/internal/provider/confluence"
 )
 
 // ConfluenceClient is the search API exposed by the legacy Atlassian client.

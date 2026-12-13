@@ -11,12 +11,12 @@ import (
 	"slices"
 	"strings"
 
-	"github.com/ryanhelms/agentflow/internal/app"
-	"github.com/ryanhelms/agentflow/internal/command"
-	"github.com/ryanhelms/agentflow/internal/harness"
-	"github.com/ryanhelms/agentflow/internal/harness/harnessdef"
-	"github.com/ryanhelms/agentflow/internal/policy"
-	"github.com/ryanhelms/agentflow/internal/settings"
+	"github.com/Helms-AI/agentflow/internal/app"
+	"github.com/Helms-AI/agentflow/internal/command"
+	"github.com/Helms-AI/agentflow/internal/harness"
+	"github.com/Helms-AI/agentflow/internal/harness/harnessdef"
+	"github.com/Helms-AI/agentflow/internal/policy"
+	"github.com/Helms-AI/agentflow/internal/settings"
 )
 
 // ai harnesses add and export (ADR "Phase 10B harness sharing"), with the

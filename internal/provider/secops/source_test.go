@@ -10,9 +10,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/ryanhelms/agentflow/internal/gh"
-	"github.com/ryanhelms/agentflow/internal/provider"
-	"github.com/ryanhelms/agentflow/internal/provider/secops"
+	"github.com/Helms-AI/agentflow/internal/gh"
+	"github.com/Helms-AI/agentflow/internal/provider"
+	"github.com/Helms-AI/agentflow/internal/provider/secops"
 )
 
 var _ secops.GitHubClient = (*gh.Client)(nil)

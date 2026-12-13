@@ -11,7 +11,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/ryanhelms/agentflow/internal/plugin/manifest"
+	"github.com/Helms-AI/agentflow/internal/plugin/manifest"
 )
 
 // TestHashFormat recomputes the hash of the ADR's definition by hand: one

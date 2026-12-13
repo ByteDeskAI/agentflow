@@ -12,9 +12,9 @@ import (
 	"sync"
 	"time"
 
-	"github.com/ryanhelms/agentflow/internal/config"
-	"github.com/ryanhelms/agentflow/internal/harness/harnessdef"
-	"github.com/ryanhelms/agentflow/internal/jsonrpc"
+	"github.com/Helms-AI/agentflow/internal/config"
+	"github.com/Helms-AI/agentflow/internal/harness/harnessdef"
+	"github.com/Helms-AI/agentflow/internal/jsonrpc"
 )
 
 // The sign-in check (lane 6.2; "Phase 6 sign-in check"). It is the only

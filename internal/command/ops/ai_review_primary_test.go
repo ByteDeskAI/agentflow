@@ -6,13 +6,13 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/ryanhelms/agentflow/internal/ai"
-	"github.com/ryanhelms/agentflow/internal/aicompare"
-	"github.com/ryanhelms/agentflow/internal/aisession"
-	"github.com/ryanhelms/agentflow/internal/app"
-	"github.com/ryanhelms/agentflow/internal/command/commandtest"
-	"github.com/ryanhelms/agentflow/internal/command/ops"
-	"github.com/ryanhelms/agentflow/internal/config"
+	"github.com/Helms-AI/agentflow/internal/ai"
+	"github.com/Helms-AI/agentflow/internal/aicompare"
+	"github.com/Helms-AI/agentflow/internal/aisession"
+	"github.com/Helms-AI/agentflow/internal/app"
+	"github.com/Helms-AI/agentflow/internal/command/commandtest"
+	"github.com/Helms-AI/agentflow/internal/command/ops"
+	"github.com/Helms-AI/agentflow/internal/config"
 )
 
 // Q1 (phase 11): in the primary checkout ai review, with --dry-run,

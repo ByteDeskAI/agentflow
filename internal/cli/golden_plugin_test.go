@@ -6,7 +6,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/ryanhelms/agentflow/internal/command/ops"
+	"github.com/Helms-AI/agentflow/internal/command/ops"
 )
 
 const goldenPluginManifest = `schema: 1

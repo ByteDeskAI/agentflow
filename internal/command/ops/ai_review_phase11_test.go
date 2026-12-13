@@ -5,11 +5,11 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/ryanhelms/agentflow/internal/ai"
-	"github.com/ryanhelms/agentflow/internal/aisession"
-	"github.com/ryanhelms/agentflow/internal/command/commandtest"
-	"github.com/ryanhelms/agentflow/internal/command/ops"
-	"github.com/ryanhelms/agentflow/internal/config"
+	"github.com/Helms-AI/agentflow/internal/ai"
+	"github.com/Helms-AI/agentflow/internal/aisession"
+	"github.com/Helms-AI/agentflow/internal/command/commandtest"
+	"github.com/Helms-AI/agentflow/internal/command/ops"
+	"github.com/Helms-AI/agentflow/internal/config"
 )
 
 // Phase 11 A.5: ai review --send with findings past 4 KiB sends what fits

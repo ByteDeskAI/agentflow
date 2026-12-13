@@ -12,12 +12,12 @@ import (
 	"strings"
 	"time"
 
-	"github.com/ryanhelms/agentflow/internal/aicompare"
-	"github.com/ryanhelms/agentflow/internal/aisession"
-	"github.com/ryanhelms/agentflow/internal/app"
-	"github.com/ryanhelms/agentflow/internal/command"
-	"github.com/ryanhelms/agentflow/internal/command/deliver"
-	"github.com/ryanhelms/agentflow/internal/policy"
+	"github.com/Helms-AI/agentflow/internal/aicompare"
+	"github.com/Helms-AI/agentflow/internal/aisession"
+	"github.com/Helms-AI/agentflow/internal/app"
+	"github.com/Helms-AI/agentflow/internal/command"
+	"github.com/Helms-AI/agentflow/internal/command/deliver"
+	"github.com/Helms-AI/agentflow/internal/policy"
 )
 
 // The compare commands (ADR "Phase 9 compare", "Phase 9 commands and

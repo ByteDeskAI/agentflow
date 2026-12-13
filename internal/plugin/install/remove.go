@@ -5,7 +5,7 @@ import (
 	"fmt"
 	"slices"
 
-	"github.com/ryanhelms/agentflow/internal/plugin/manifest"
+	"github.com/Helms-AI/agentflow/internal/plugin/manifest"
 )
 
 // Remove deletes the plugin: its registry entry first, so the console stops

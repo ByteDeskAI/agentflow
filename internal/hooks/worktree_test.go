@@ -11,7 +11,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/ryanhelms/agentflow/internal/worktree"
+	"github.com/Helms-AI/agentflow/internal/worktree"
 )
 
 func runGit(t *testing.T, dir string, args ...string) {

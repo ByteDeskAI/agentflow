@@ -1,6 +1,6 @@
 package policy
 
-import "github.com/ryanhelms/agentflow/internal/config"
+import "github.com/Helms-AI/agentflow/internal/config"
 
 // CeilingSource is the AutonomyDecision.Source of a level the ceiling
 // lowered.

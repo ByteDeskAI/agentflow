@@ -4,7 +4,7 @@ import (
 	"net/http"
 	"strings"
 
-	"github.com/ryanhelms/agentflow/internal/harness/acpregistry"
+	"github.com/Helms-AI/agentflow/internal/harness/acpregistry"
 )
 
 // harnessIconPolicy lets a harness icon do nothing but be drawn: it may

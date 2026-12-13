@@ -7,8 +7,8 @@ import (
 	"iter"
 	"sync"
 
-	"github.com/ryanhelms/agentflow/internal/bus"
-	"github.com/ryanhelms/agentflow/internal/bus/store"
+	"github.com/Helms-AI/agentflow/internal/bus"
+	"github.com/Helms-AI/agentflow/internal/bus/store"
 )
 
 // Store is an in-memory store.Store for one repository.

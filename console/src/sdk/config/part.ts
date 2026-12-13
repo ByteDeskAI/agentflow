@@ -30,7 +30,7 @@ export const conflictsResolved = event('draft.conflicts.resolved', { picks: t.ma
 export const dryStarted = event('ci.dryrun.started', { level: t.enum('static', 'local', 'branch'), jobs: t.number, text: TEXT }, { title: 'A pipeline dry run started', example: { level: 'static', jobs: 6 } });
 export const dryFinished = event('ci.dryrun.finished', { level: t.enum('static', 'local', 'branch'), warnings: t.number, results: t.map(t.object({ state: t.enum('ok', 'skip', 'warn'), text: t.string })), text: TEXT },
   { title: 'A pipeline dry run finished', example: { level: 'static', warnings: 0, results: { lint: { state: 'ok', text: 'valid' } } } });
-export const stepReported = event('ci.step.reported', { job: t.string, repository: t.string, text: TEXT }, { title: 'An unknown CI step was reported', desc: 'A job for the learning queue was sent with it.', example: { job: 'publish-legacy', repository: 'ryanhelms/agentflow' } });
+export const stepReported = event('ci.step.reported', { job: t.string, repository: t.string, text: TEXT }, { title: 'An unknown CI step was reported', desc: 'A job for the learning queue was sent with it.', example: { job: 'publish-legacy', repository: 'Helms-AI/agentflow' } });
 export const pipelineImported = event('ci.pipeline.imported', { jobs: t.number, understood: t.number, text: TEXT }, { title: 'The workflow files were read again', example: { jobs: 6, understood: 5 } });
 
 /* ── contract: seams ── */

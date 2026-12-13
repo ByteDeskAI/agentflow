@@ -1,8 +1,8 @@
 package plugin
 
 import (
-	"github.com/ryanhelms/agentflow/internal/bus"
-	"github.com/ryanhelms/agentflow/internal/plugin/manifest"
+	"github.com/Helms-AI/agentflow/internal/bus"
+	"github.com/Helms-AI/agentflow/internal/plugin/manifest"
 )
 
 // JSON-RPC methods between the host and a process plugin (ADR, "Phase 5

@@ -6,7 +6,7 @@ import (
 	"os"
 	"strings"
 
-	"github.com/ryanhelms/agentflow/internal/event"
+	"github.com/Helms-AI/agentflow/internal/event"
 )
 
 type GitHubTaskEventResult struct {

@@ -4,7 +4,7 @@ import (
 	"errors"
 	"time"
 
-	"github.com/ryanhelms/agentflow/internal/policy"
+	"github.com/Helms-AI/agentflow/internal/policy"
 )
 
 // OperationGate is the gate input of an operation that the command Invoker

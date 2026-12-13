@@ -4,7 +4,7 @@ import (
 	"errors"
 	"testing"
 
-	"github.com/ryanhelms/agentflow/internal/config"
+	"github.com/Helms-AI/agentflow/internal/config"
 )
 
 func TestWithCeilingCapsEveryLevel(t *testing.T) {

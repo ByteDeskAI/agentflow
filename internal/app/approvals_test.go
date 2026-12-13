@@ -6,7 +6,7 @@ import (
 	"slices"
 	"testing"
 
-	"github.com/ryanhelms/agentflow/internal/config"
+	"github.com/Helms-AI/agentflow/internal/config"
 )
 
 func TestPolicyExplainWorkingCopyPublicationOptIn(t *testing.T) {

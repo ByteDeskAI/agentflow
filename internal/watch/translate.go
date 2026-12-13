@@ -8,7 +8,7 @@ import (
 	"os"
 	"time"
 
-	"github.com/ryanhelms/agentflow/internal/bus"
+	"github.com/Helms-AI/agentflow/internal/bus"
 )
 
 // Event sources set by the built-in Translators.

@@ -7,7 +7,7 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/ryanhelms/agentflow/internal/setup"
+	"github.com/Helms-AI/agentflow/internal/setup"
 )
 
 func TestProjectEnrollmentRoundTrip(t *testing.T) {

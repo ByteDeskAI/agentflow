@@ -33,7 +33,7 @@ Publish, last:
 - Require approval for fork pull request workflows, turn on private
   vulnerability reporting, update the README status row.
 - List the open security issues that will become visible.
-- When all of this passes, make ryanhelms/agentflow public.
+- When all of this passes, make Helms-AI/agentflow public.
 
 Rules:
 - Follow AGENTS.md. Merge green, reviewed PRs into develop. Never merge or

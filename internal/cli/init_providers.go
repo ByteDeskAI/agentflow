@@ -8,7 +8,7 @@ import (
 	"slices"
 	"strings"
 
-	"github.com/ryanhelms/agentflow/internal/setup/initproviders"
+	"github.com/Helms-AI/agentflow/internal/setup/initproviders"
 )
 
 // initInspection lets the read-only JSON endpoint run without starting the background updater.

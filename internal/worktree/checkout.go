@@ -10,7 +10,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/ryanhelms/agentflow/internal/gitx"
+	"github.com/Helms-AI/agentflow/internal/gitx"
 )
 
 // DefaultCheckoutPattern is where a primary checkout is looked for when

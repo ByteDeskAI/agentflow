@@ -14,7 +14,7 @@ import (
 	"regexp"
 	"strings"
 
-	"github.com/ryanhelms/agentflow/internal/gh"
+	"github.com/Helms-AI/agentflow/internal/gh"
 )
 
 // CIOptions are what the ci feature asks for. The limits are ai's, which

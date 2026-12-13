@@ -6,8 +6,8 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/ryanhelms/agentflow/internal/config"
-	"github.com/ryanhelms/agentflow/internal/policy"
+	"github.com/Helms-AI/agentflow/internal/config"
+	"github.com/Helms-AI/agentflow/internal/policy"
 )
 
 // ActionPolicy reports the decision for each possible route. The write itself

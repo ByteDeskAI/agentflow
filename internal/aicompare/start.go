@@ -4,8 +4,8 @@ import (
 	"context"
 	"errors"
 
-	"github.com/ryanhelms/agentflow/internal/aisession"
-	"github.com/ryanhelms/agentflow/internal/gitx"
+	"github.com/Helms-AI/agentflow/internal/aisession"
+	"github.com/Helms-AI/agentflow/internal/gitx"
 )
 
 // Start plans again (the confirmed summary must still hold: the command

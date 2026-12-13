@@ -5,8 +5,8 @@ import (
 	"slices"
 	"testing"
 
-	"github.com/ryanhelms/agentflow/internal/aisession"
-	"github.com/ryanhelms/agentflow/internal/aisession/aisessiontest"
+	"github.com/Helms-AI/agentflow/internal/aisession"
+	"github.com/Helms-AI/agentflow/internal/aisession/aisessiontest"
 )
 
 // Resume runs now (lane 10A.3): an unknown session is refused not_found

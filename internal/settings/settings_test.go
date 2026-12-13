@@ -10,13 +10,13 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/ryanhelms/agentflow/internal/app"
-	"github.com/ryanhelms/agentflow/internal/configconsole"
-	"github.com/ryanhelms/agentflow/internal/consolecfg"
-	"github.com/ryanhelms/agentflow/internal/gitx"
-	"github.com/ryanhelms/agentflow/internal/goldentest"
-	"github.com/ryanhelms/agentflow/internal/policy"
-	"github.com/ryanhelms/agentflow/internal/settings"
+	"github.com/Helms-AI/agentflow/internal/app"
+	"github.com/Helms-AI/agentflow/internal/configconsole"
+	"github.com/Helms-AI/agentflow/internal/consolecfg"
+	"github.com/Helms-AI/agentflow/internal/gitx"
+	"github.com/Helms-AI/agentflow/internal/goldentest"
+	"github.com/Helms-AI/agentflow/internal/policy"
+	"github.com/Helms-AI/agentflow/internal/settings"
 )
 
 // fakePublisher records publications instead of calling GitHub.
@@ -434,7 +434,7 @@ func TestSensitiveValuesAreRedacted(t *testing.T) {
 	}
 	st, _ := f.svc.State(t.Context())
 	raw, _ := json.Marshal(st)
-	if strings.Contains(string(raw), "ryanhelms/agentflow@v0") {
+	if strings.Contains(string(raw), "Helms-AI/agentflow@v0") {
 		t.Errorf("state carries a sensitive default: %s", raw)
 	}
 }

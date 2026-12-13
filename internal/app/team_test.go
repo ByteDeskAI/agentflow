@@ -7,7 +7,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/ryanhelms/agentflow/internal/gh"
+	"github.com/Helms-AI/agentflow/internal/gh"
 )
 
 // standupGolden is agentflow standup's output for deliveryRepo, with the

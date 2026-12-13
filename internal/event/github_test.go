@@ -9,8 +9,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/ryanhelms/agentflow/internal/flowmap"
-	"github.com/ryanhelms/agentflow/internal/provider"
+	"github.com/Helms-AI/agentflow/internal/flowmap"
+	"github.com/Helms-AI/agentflow/internal/provider"
 )
 
 var githubContext = GitHubActionsContext{

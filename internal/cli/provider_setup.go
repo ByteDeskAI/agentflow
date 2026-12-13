@@ -11,10 +11,10 @@ import (
 
 	"golang.org/x/term"
 
-	"github.com/ryanhelms/agentflow/internal/app"
-	"github.com/ryanhelms/agentflow/internal/config"
-	"github.com/ryanhelms/agentflow/internal/hooks"
-	"github.com/ryanhelms/agentflow/internal/setup"
+	"github.com/Helms-AI/agentflow/internal/app"
+	"github.com/Helms-AI/agentflow/internal/config"
+	"github.com/Helms-AI/agentflow/internal/hooks"
+	"github.com/Helms-AI/agentflow/internal/setup"
 )
 
 func runProviderSetup(ctx context.Context, args []string) error {

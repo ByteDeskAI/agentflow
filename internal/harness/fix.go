@@ -7,8 +7,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/ryanhelms/agentflow/internal/harness/acpregistry"
-	"github.com/ryanhelms/agentflow/internal/harness/harnessdef"
+	"github.com/Helms-AI/agentflow/internal/harness/acpregistry"
+	"github.com/Helms-AI/agentflow/internal/harness/harnessdef"
 )
 
 // Fix text ("Phase 6 fix text") is agentflow's own template, chosen by state

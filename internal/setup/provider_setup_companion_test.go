@@ -8,8 +8,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/ryanhelms/agentflow/internal/managedmcp"
-	"github.com/ryanhelms/agentflow/internal/provision"
+	"github.com/Helms-AI/agentflow/internal/managedmcp"
+	"github.com/Helms-AI/agentflow/internal/provision"
 )
 
 func TestRegisterReviewedCompanion(t *testing.T) {

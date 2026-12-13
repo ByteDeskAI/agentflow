@@ -32,7 +32,7 @@
   const op = (id, state, extra = {}) => ({id,operation:"commit",action:"commit",class:"local",client:"cli",worktree:"first",subject:"feat: " + id,state,started:at(-600000),updated:at(-599000),
     steps:[step(id + "-1","op.requested","requested",-600000),step(id + "-2","op." + state,state,-599000)],...extra});
   const pushID = "op_0123456789abcdef0123456789abcdef";
-  const waiting = (extra = {}) => op(pushID,"awaiting_approval",{operation:"push",action:"push",class:"remote",client:"claude-code",subject:"Push issue-57",task:"ryanhelms/agentflow#57",branch:"issue-57",
+  const waiting = (extra = {}) => op(pushID,"awaiting_approval",{operation:"push",action:"push",class:"remote",client:"claude-code",subject:"Push issue-57",task:"Helms-AI/agentflow#57",branch:"issue-57",
     approval:{state:"pending",expires_at:at(290000)},started:at(-120000),updated:at(-118000),
     steps:[step("p1","op.requested","requested",-120000),step("p2","op.awaiting_approval","awaiting_approval",-119000),step("p3","approval.requested","awaiting_approval",-118000)],...extra});
   const applied = op("op-applied","applied",{links:[
@@ -101,7 +101,7 @@
     // A waiting operation: what, who, where, steps with times, and the way to its approval.
     check(fact(pushID,"what").textContent === "Push a branch" && fact(pushID,"what").dataset.state === "awaiting_approval" && fact(pushID,"what").querySelector(".state-mark").getAttribute("aria-hidden") === "true","the operation is not named with a state mark");
     check(fact(pushID,"status").textContent === "Waiting for approval" && fact(pushID,"status").dataset.state === "warn" && fact(pushID,"subject").textContent === "Push issue-57","the state or subject is wrong");
-    check(fact(pushID,"origin").textContent === "From claude-code (agent)" && fact(pushID,"worktree").textContent === "This worktree" && fact(pushID,"task").textContent === "Task ryanhelms/agentflow#57" && fact(pushID,"branch").textContent === "on issue-57" && fact(pushID,"class").textContent === "remote write","origin, worktree, task, branch or class is wrong");
+    check(fact(pushID,"origin").textContent === "From claude-code (agent)" && fact(pushID,"worktree").textContent === "This worktree" && fact(pushID,"task").textContent === "Task Helms-AI/agentflow#57" && fact(pushID,"branch").textContent === "on issue-57" && fact(pushID,"class").textContent === "remote write","origin, worktree, task, branch or class is wrong");
     check(fact(pushID,"when").textContent.startsWith("Started ") && fact(pushID,"when").dateTime && fact(pushID,"reason").hidden,"the start time is missing, or a reason shows without a failure");
     check(steps(pushID).join("|") === "Requested|Waiting for approval|Approval requested","the steps are wrong: " + steps(pushID).join("|"));
     const stepTime = row(pushID).querySelector(".timeline-steps time");

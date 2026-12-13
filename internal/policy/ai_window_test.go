@@ -4,7 +4,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/ryanhelms/agentflow/internal/config"
+	"github.com/Helms-AI/agentflow/internal/config"
 )
 
 // Q6: the account's shorter approval_window applies to ai.* confirmations

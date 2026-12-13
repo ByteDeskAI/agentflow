@@ -8,9 +8,9 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/ryanhelms/agentflow/internal/config"
-	"github.com/ryanhelms/agentflow/internal/setup"
-	"github.com/ryanhelms/agentflow/internal/setup/initproviders"
+	"github.com/Helms-AI/agentflow/internal/config"
+	"github.com/Helms-AI/agentflow/internal/setup"
+	"github.com/Helms-AI/agentflow/internal/setup/initproviders"
 )
 
 func TestGuidedInitCLI(t *testing.T) {

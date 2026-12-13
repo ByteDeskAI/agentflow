@@ -6,7 +6,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/ryanhelms/agentflow/templates"
+	"github.com/Helms-AI/agentflow/templates"
 )
 
 func templateConfig(t *testing.T) []byte {

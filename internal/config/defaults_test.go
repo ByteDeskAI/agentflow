@@ -6,7 +6,7 @@ import (
 	"testing"
 )
 
-func TestDefaultsPointAtRyanhelmsRepository(t *testing.T) {
+func TestDefaultsPointAtHelmsAIRepository(t *testing.T) {
 	if DefaultFlowMap != "Helms-AI/agentflow@v0:flow-map.yml" {
 		t.Fatalf("DefaultFlowMap = %q", DefaultFlowMap)
 	}

@@ -4,8 +4,8 @@ import (
 	"context"
 	"strings"
 
-	"github.com/ryanhelms/agentflow/internal/config"
-	"github.com/ryanhelms/agentflow/internal/consolecfg"
+	"github.com/Helms-AI/agentflow/internal/config"
+	"github.com/Helms-AI/agentflow/internal/consolecfg"
 )
 
 // Fields returns the settings that apply to the selected providers, with

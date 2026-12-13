@@ -3,7 +3,7 @@ package ai
 import (
 	"testing"
 
-	"github.com/ryanhelms/agentflow/internal/aisession"
+	"github.com/Helms-AI/agentflow/internal/aisession"
 )
 
 // The last check reads JSON string by string: an assignment whose quotes

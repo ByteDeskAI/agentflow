@@ -13,16 +13,16 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/ryanhelms/agentflow/internal/atlassian"
-	"github.com/ryanhelms/agentflow/internal/config"
-	"github.com/ryanhelms/agentflow/internal/flowmap"
-	"github.com/ryanhelms/agentflow/internal/policy"
-	"github.com/ryanhelms/agentflow/internal/provider"
-	"github.com/ryanhelms/agentflow/internal/provider/legacy"
-	"github.com/ryanhelms/agentflow/internal/provider/native"
-	"github.com/ryanhelms/agentflow/internal/provider/nativemap"
-	"github.com/ryanhelms/agentflow/internal/provider/notifications"
-	"github.com/ryanhelms/agentflow/internal/provider/twg"
+	"github.com/Helms-AI/agentflow/internal/atlassian"
+	"github.com/Helms-AI/agentflow/internal/config"
+	"github.com/Helms-AI/agentflow/internal/flowmap"
+	"github.com/Helms-AI/agentflow/internal/policy"
+	"github.com/Helms-AI/agentflow/internal/provider"
+	"github.com/Helms-AI/agentflow/internal/provider/legacy"
+	"github.com/Helms-AI/agentflow/internal/provider/native"
+	"github.com/Helms-AI/agentflow/internal/provider/nativemap"
+	"github.com/Helms-AI/agentflow/internal/provider/notifications"
+	"github.com/Helms-AI/agentflow/internal/provider/twg"
 )
 
 type jiraWrite taskWritePreview

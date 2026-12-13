@@ -10,8 +10,8 @@ import (
 	"sync"
 	"time"
 
-	"github.com/ryanhelms/agentflow/internal/acp"
-	"github.com/ryanhelms/agentflow/internal/jsonrpc"
+	"github.com/Helms-AI/agentflow/internal/acp"
+	"github.com/Helms-AI/agentflow/internal/jsonrpc"
 )
 
 // SessionScript is what the fake agent does in a session ("Phase 7 fake

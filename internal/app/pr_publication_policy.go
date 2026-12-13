@@ -8,7 +8,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/ryanhelms/agentflow/internal/config"
+	"github.com/Helms-AI/agentflow/internal/config"
 )
 
 // currentPublicationConfig picks up local edits in long-lived MCP sessions.

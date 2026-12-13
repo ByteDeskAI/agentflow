@@ -4,8 +4,8 @@ import (
 	"context"
 	"errors"
 
-	"github.com/ryanhelms/agentflow/internal/aisession"
-	"github.com/ryanhelms/agentflow/internal/harness"
+	"github.com/Helms-AI/agentflow/internal/aisession"
+	"github.com/Helms-AI/agentflow/internal/harness"
 )
 
 // Installing a harness for a person who asked (ADR "Harness fixes a person

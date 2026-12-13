@@ -8,7 +8,7 @@ import (
 
 	"github.com/modelcontextprotocol/go-sdk/mcp"
 
-	"github.com/ryanhelms/agentflow/internal/goldentest"
+	"github.com/Helms-AI/agentflow/internal/goldentest"
 )
 
 // TestToolsGolden pins every tool's name, description, annotations and input

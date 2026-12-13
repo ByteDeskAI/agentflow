@@ -13,9 +13,9 @@ import (
 	"unicode"
 	"unicode/utf8"
 
-	"github.com/ryanhelms/agentflow/internal/provider"
-	"github.com/ryanhelms/agentflow/internal/provider/native"
-	"github.com/ryanhelms/agentflow/internal/provider/notifications"
+	"github.com/Helms-AI/agentflow/internal/provider"
+	"github.com/Helms-AI/agentflow/internal/provider/native"
+	"github.com/Helms-AI/agentflow/internal/provider/notifications"
 )
 
 var slackWorkspace = regexp.MustCompile(`^T[A-Z0-9]{8,31}$`)

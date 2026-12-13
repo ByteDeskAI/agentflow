@@ -1,7 +1,7 @@
 package harness
 
 import (
-	"github.com/ryanhelms/agentflow/internal/harness/harnessdef"
+	"github.com/Helms-AI/agentflow/internal/harness/harnessdef"
 )
 
 // ResolveInput is what Resolve decides a state from.

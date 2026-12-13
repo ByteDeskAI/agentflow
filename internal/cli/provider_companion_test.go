@@ -19,15 +19,15 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/ryanhelms/agentflow/internal/config"
-	"github.com/ryanhelms/agentflow/internal/hooks"
-	"github.com/ryanhelms/agentflow/internal/jsonrpc/jsonrpctest"
+	"github.com/Helms-AI/agentflow/internal/config"
+	"github.com/Helms-AI/agentflow/internal/hooks"
+	"github.com/Helms-AI/agentflow/internal/jsonrpc/jsonrpctest"
 
 	"github.com/modelcontextprotocol/go-sdk/mcp"
 
-	"github.com/ryanhelms/agentflow/internal/app"
-	"github.com/ryanhelms/agentflow/internal/mcpserver"
-	"github.com/ryanhelms/agentflow/internal/setup"
+	"github.com/Helms-AI/agentflow/internal/app"
+	"github.com/Helms-AI/agentflow/internal/mcpserver"
+	"github.com/Helms-AI/agentflow/internal/setup"
 )
 
 const fixtureAuth = "fixture-value-never-serialize"

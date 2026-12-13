@@ -7,7 +7,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/ryanhelms/agentflow/internal/provision"
+	"github.com/Helms-AI/agentflow/internal/provision"
 )
 
 func TestTrustedMCPManifest(t *testing.T) {

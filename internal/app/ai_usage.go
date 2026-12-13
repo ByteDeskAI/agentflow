@@ -4,7 +4,7 @@ import (
 	"context"
 	"time"
 
-	"github.com/ryanhelms/agentflow/internal/aisession"
+	"github.com/Helms-AI/agentflow/internal/aisession"
 )
 
 // ai usage (ADR "Phase 10B usage"): how long the AI sessions of this App's

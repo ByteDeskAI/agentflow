@@ -6,10 +6,10 @@ import (
 	"net/url"
 	"strings"
 
-	"github.com/ryanhelms/agentflow/internal/atlassian"
-	"github.com/ryanhelms/agentflow/internal/provider"
-	"github.com/ryanhelms/agentflow/internal/provider/confluence"
-	"github.com/ryanhelms/agentflow/internal/provider/native"
+	"github.com/Helms-AI/agentflow/internal/atlassian"
+	"github.com/Helms-AI/agentflow/internal/provider"
+	"github.com/Helms-AI/agentflow/internal/provider/confluence"
+	"github.com/Helms-AI/agentflow/internal/provider/native"
 )
 
 // ConfluencePublication maps a replacement on the configured Rovo v2 site.

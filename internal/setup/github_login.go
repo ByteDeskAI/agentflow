@@ -12,10 +12,10 @@ import (
 	"runtime"
 	"strings"
 
-	"github.com/ryanhelms/agentflow/internal/gitx"
-	"github.com/ryanhelms/agentflow/internal/managedgh"
-	"github.com/ryanhelms/agentflow/internal/provision/user"
-	"github.com/ryanhelms/agentflow/internal/update"
+	"github.com/Helms-AI/agentflow/internal/gitx"
+	"github.com/Helms-AI/agentflow/internal/managedgh"
+	"github.com/Helms-AI/agentflow/internal/provision/user"
+	"github.com/Helms-AI/agentflow/internal/update"
 )
 
 const (

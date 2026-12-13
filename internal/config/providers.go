@@ -9,8 +9,8 @@ import (
 	"slices"
 	"strings"
 
-	"github.com/ryanhelms/agentflow/internal/contract"
-	"github.com/ryanhelms/agentflow/internal/gitx"
+	"github.com/Helms-AI/agentflow/internal/contract"
+	"github.com/Helms-AI/agentflow/internal/gitx"
 	"gopkg.in/yaml.v3"
 )
 

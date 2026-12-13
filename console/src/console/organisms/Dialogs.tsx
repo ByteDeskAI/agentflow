@@ -126,7 +126,7 @@ function PresetsDialog({ close }: { close: () => void }) {
         <div className="col side">
           <div className="eyebrow">{d.length ? `${pls(d.length, 'change')} to the draft${lo ? `, ${lo} loosen policy` : ''}` : 'No change'}</div>
           {d.length ? <div className="rows boxed">{d.map((c, i) => <ChangeRow key={i} c={c} plain />)}</div> : <Note icon="check">The draft already matches this preset.</Note>}
-          <p className="fh">Source: ryanhelms/agentflow-config, presets/{cur}.yml. Example. That repository does not exist yet.</p>
+          <p className="fh">Source: Helms-AI/agentflow-config, presets/{cur}.yml. Example. That repository does not exist yet.</p>
         </div>
       </div>
     </Dialog>
@@ -170,7 +170,7 @@ function ConflictsDialog({ close }: { close: () => void }) {
 function ReportDialog({ close, job }: { close: () => void; job: string }) {
   const cfg = usePart<ConfigApi>('config'), con = usePart<ConsoleApi>('console'), sdk = useSdk();
   useStore(cfg.store);
-  const [repo, setRepo] = useState('ryanhelms/agentflow');
+  const [repo, setRepo] = useState('Helms-AI/agentflow');
   const j = cfg.model().jobs().find((x) => x.name === job);
   const dev = sdk.has('plugin:agentflow-developer');
   if (!j) return null;
@@ -189,7 +189,7 @@ function ReportDialog({ close, job }: { close: () => void; job: string }) {
       footer={<Foot note="Demo. Nothing is sent."><Button onClick={close}>Cancel</Button><Button variant="primary" onClick={() => { cfg.reportStep({ job, repository: repo }); close(); }}>Draft the issue</Button></Foot>}>
       <div className="kv">
         <span className="k">title</span><span>Recognize CI step: {j.run.split(' ')[0]}</span>
-        <span className="k">repository</span><SegSwitch label="Target repository" value={repo} onChange={setRepo} options={[{ value: 'ryanhelms/agentflow', label: 'agentflow' }, { value: 'ryanhelms/agentflow-marketplace', label: 'agentflow-marketplace' }]} />
+        <span className="k">repository</span><SegSwitch label="Target repository" value={repo} onChange={setRepo} options={[{ value: 'Helms-AI/agentflow', label: 'agentflow' }, { value: 'Helms-AI/agentflow-marketplace', label: 'agentflow-marketplace' }]} />
         <span className="k">labels</span><span>ci-recognizer, learned</span>
       </div>
       <Code block>{`Workflow: .github/workflows/ci.yml\nJob: ${j.name}\nStep: run: ${j.run.replace(/"\$[A-Z_]+"/g, '"<variable>"')}\n\nAgentflow could not tell what this script publishes, or where.`}</Code>

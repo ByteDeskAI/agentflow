@@ -4,10 +4,10 @@ import (
 	"context"
 	"errors"
 
-	"github.com/ryanhelms/agentflow/internal/managedgh"
-	"github.com/ryanhelms/agentflow/internal/policy"
-	"github.com/ryanhelms/agentflow/internal/provision"
-	"github.com/ryanhelms/agentflow/internal/setup"
+	"github.com/Helms-AI/agentflow/internal/managedgh"
+	"github.com/Helms-AI/agentflow/internal/policy"
+	"github.com/Helms-AI/agentflow/internal/provision"
+	"github.com/Helms-AI/agentflow/internal/setup"
 )
 
 // ApplyProviderSetup gates one local action against a freshly inspected plan.

@@ -8,10 +8,10 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/ryanhelms/agentflow/internal/acp"
+	"github.com/Helms-AI/agentflow/internal/acp"
 )
 
-const module = "github.com/ryanhelms/agentflow/"
+const module = "github.com/Helms-AI/agentflow/"
 
 // TestAISessionImports: the "package dependencies" import rule.
 func TestAISessionImports(t *testing.T) {

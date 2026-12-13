@@ -135,7 +135,7 @@ export function ScreenEventsTab() {
 /* ── packages: how the SDK is published ── */
 const PACKAGES = [
   { id: 'npm', name: 'npm package', lang: 'TypeScript', what: '@agentflow/sdk', install: 'npm install @agentflow/sdk@0.69.0', note: 'The console, plugins and other web or Node apps.', setup: 'Needs an npm account and a publish token saved as a repository secret.' },
-  { id: 'go', name: 'Go module', lang: 'Go', what: 'github.com/ryanhelms/agentflow/sdk', install: 'go get github.com/ryanhelms/agentflow/sdk@v0.69.0', note: 'The daemon, server-side plugins and other Go apps. Uses generics for typed events.', setup: 'Nothing to set up: Go reads the version tag.' },
+  { id: 'go', name: 'Go module', lang: 'Go', what: 'github.com/Helms-AI/agentflow/sdk', install: 'go get github.com/Helms-AI/agentflow/sdk@v0.69.0', note: 'The daemon, server-side plugins and other Go apps. Uses generics for typed events.', setup: 'Nothing to set up: Go reads the version tag.' },
   { id: 'release', name: 'GitHub Release files', lang: 'Both', what: 'agentflow-sdk-ts-0.69.0.tgz, agentflow-sdk-go-0.69.0.zip, checksums.txt', install: 'gh release download v0.69.0 -p "agentflow-sdk-*"', note: 'For machines without a registry. Signed with the same build attestation as the binary.', setup: 'Added to the existing release workflow.' },
 ];
 

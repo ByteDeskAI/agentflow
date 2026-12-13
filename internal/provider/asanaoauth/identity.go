@@ -10,8 +10,8 @@ import (
 	"net/http"
 	"slices"
 
+	"github.com/Helms-AI/agentflow/internal/provider/native"
 	"github.com/modelcontextprotocol/go-sdk/mcp"
-	"github.com/ryanhelms/agentflow/internal/provider/native"
 )
 
 // The enrollment's only resource operation is get_me. The SDK owns the

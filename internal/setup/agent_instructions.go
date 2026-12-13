@@ -5,7 +5,7 @@ import (
 	"os"
 	"strings"
 
-	"github.com/ryanhelms/agentflow/internal/config"
+	"github.com/Helms-AI/agentflow/internal/config"
 )
 
 const (

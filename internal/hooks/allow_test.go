@@ -10,9 +10,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/ryanhelms/agentflow/internal/boundary"
-	"github.com/ryanhelms/agentflow/internal/config"
-	"github.com/ryanhelms/agentflow/internal/worktree"
+	"github.com/Helms-AI/agentflow/internal/boundary"
+	"github.com/Helms-AI/agentflow/internal/config"
+	"github.com/Helms-AI/agentflow/internal/worktree"
 )
 
 // targetRepo gives the other repository of twoRepos a committed policy on
@@ -44,7 +44,7 @@ func allowUser(t *testing.T, other string, entries ...config.BoundaryAllow) {
 	t.Helper()
 	u := &config.User{}
 	u.Boundary.Allow = entries
-	u.Worktree.Checkouts = map[string]string{"ryanhelms/agentflow": other}
+	u.Worktree.Checkouts = map[string]string{"helms-ai/agentflow": other}
 	old := LoadUser
 	LoadUser = func() (*config.User, error) { return u, nil }
 	t.Cleanup(func() { LoadUser = old })
@@ -74,7 +74,7 @@ func mergeBaseIs(t *testing.T, base string) {
 	t.Cleanup(func() { MergeGH = worktree.ExecGH })
 }
 
-var crossAllow = config.BoundaryAllow{From: "ryanhelms/agent-commander", To: "ryanhelms/agentflow", Actions: []string{"local", "remote"}}
+var crossAllow = config.BoundaryAllow{From: "helms-ai/agent-commander", To: "helms-ai/agentflow", Actions: []string{"local", "remote"}}
 
 // The original incident stays impossible: a coordinator in agent-commander
 // merging an agentflow PR. Without an allowance the boundary refuses it; with
@@ -83,17 +83,17 @@ var crossAllow = config.BoundaryAllow{From: "ryanhelms/agent-commander", To: "ry
 func TestIncidentStaysImpossible(t *testing.T) {
 	home, _, other := twoRepos(t)
 	targetRepo(t, other, "policy: {protected_branches: [main, develop]}\n", "policy: {coordinator_merge: true}\n")
-	const merge = "gh pr merge 5 -R ryanhelms/agentflow --squash"
+	const merge = "gh pr merge 5 -R helms-ai/agentflow --squash"
 	for _, conventionOnly := range []bool{false, true} {
 		mergeBaseIs(t, "develop")
 		allowUser(t, other) // no allowance
 		code, msg := crossExit(t, merge, home, conventionOnly)
-		if code != 2 || !strings.Contains(msg, "boundary.allow entry with from: ryanhelms/agent-commander, to: ryanhelms/agentflow and actions: [remote]") {
+		if code != 2 || !strings.Contains(msg, "boundary.allow entry with from: helms-ai/agent-commander, to: helms-ai/agentflow and actions: [remote]") {
 			t.Errorf("no allowance: exit %d %s", code, msg)
 		}
 		allowUser(t, other, crossAllow)
 		code, msg = crossExit(t, merge, home, conventionOnly)
-		if code != 2 || !strings.Contains(msg, "merging PRs is a human decision") || !strings.Contains(msg, "policy committed in ryanhelms/agentflow") {
+		if code != 2 || !strings.Contains(msg, "merging PRs is a human decision") || !strings.Contains(msg, "policy committed in helms-ai/agentflow") {
 			t.Errorf("allowance, target without coordinator_merge committed: exit %d %s", code, msg)
 		}
 	}
@@ -116,7 +116,7 @@ func TestIncidentStaysImpossible(t *testing.T) {
 		}
 	}
 	// --admin and API merges are never allowed.
-	for _, cmd := range []string{merge + " --admin", "gh api -X PUT repos/ryanhelms/agentflow/pulls/5/merge"} {
+	for _, cmd := range []string{merge + " --admin", "gh api -X PUT repos/helms-ai/agentflow/pulls/5/merge"} {
 		if code, msg := crossExit(t, cmd, home, false); code != 2 {
 			t.Errorf("%s: exit %d %s", cmd, code, msg)
 		}
@@ -141,9 +141,9 @@ func TestAllowedCrossingsAndTheirLimits(t *testing.T) {
 		{"git -C " + otherWt + " push origin --tags", 2},  // release is not listed
 		{"git -C " + otherWt + " push origin feat && echo ok", 2},
 		{"git -C " + otherWt + " config core.hooksPath /dev/null", 2},
-		{"gh pr create -R ryanhelms/agentflow --title 'feat: add x' --body x", 0},
-		{"gh pr create -R ryanhelms/agentflow --title 'Add x' --body x", 2}, // the target's commit rules
-		{"gh release create v1 -R ryanhelms/agentflow", 2},
+		{"gh pr create -R helms-ai/agentflow --title 'feat: add x' --body x", 0},
+		{"gh pr create -R helms-ai/agentflow --title 'Add x' --body x", 2}, // the target's commit rules
+		{"gh release create v1 -R helms-ai/agentflow", 2},
 		// Forging the committed policy: rewriting origin/HEAD's branch locally.
 		{"git -C " + otherWt + " fetch . HEAD:refs/remotes/origin/develop", 2},
 		{"git -C " + otherWt + " push . HEAD:refs/remotes/origin/develop", 2},
@@ -151,14 +151,14 @@ func TestAllowedCrossingsAndTheirLimits(t *testing.T) {
 		{"git -C " + otherWt + " pull . feat", 2},
 		{"git -C " + otherWt + " fetch " + otherWt + " feat", 2},
 		{"git -C " + otherWt + " push origin HEAD:refs/remotes/origin/develop", 2},
-		{"gh pr merge 5 -R ryanhelms/agentflow --admin=true", 2},
+		{"gh pr merge 5 -R helms-ai/agentflow --admin=true", 2},
 	} {
 		if code, msg := crossExit(t, c.cmd, home, false); code != c.want {
 			t.Errorf("%s: exit %d want %d: %s", c.cmd, code, c.want, msg)
 		}
 	}
 	b, err := os.ReadFile(filepath.Join(must(auditHome()), "audit.log"))
-	if err != nil || !strings.Contains(string(b), `"target":"ryanhelms/agentflow"`) || !strings.Contains(string(b), `"command":"gh pr create"`) {
+	if err != nil || !strings.Contains(string(b), `"target":"helms-ai/agentflow"`) || !strings.Contains(string(b), `"command":"gh pr create"`) {
 		t.Errorf("audit log: %s %v", b, err)
 	}
 	if strings.Contains(string(b), "feat: add x") {
@@ -194,19 +194,19 @@ func TestAllowanceExpiresAtTheEndOfItsDay(t *testing.T) {
 // target, changes nothing.
 func TestDefaultsRefuseExactlyAsBefore(t *testing.T) {
 	home, _, other := twoRepos(t)
-	targetRepo(t, other, "policy: {}\n", "boundary: {allow: [{from: '*', to: ryanhelms/agentflow, actions: [local, remote]}]}\n")
+	targetRepo(t, other, "policy: {}\n", "boundary: {allow: [{from: '*', to: helms-ai/agentflow, actions: [local, remote]}]}\n")
 	cmds := []string{
 		"git -C " + other + " fetch -q",
 		"git -C " + other + " commit --allow-empty -m 'feat: x'",
-		"gh pr merge 5 -R ryanhelms/agentflow --squash",
-		"gh pr create -R ryanhelms/agentflow --title 'feat: x' --body x",
+		"gh pr merge 5 -R helms-ai/agentflow --squash",
+		"gh pr create -R helms-ai/agentflow --title 'feat: x' --body x",
 	}
 	for name, load := range map[string]func() (*config.User, error){
 		"empty":      func() (*config.User, error) { return &config.User{}, nil },
 		"unreadable": func() (*config.User, error) { return nil, os.ErrPermission },
 		"other home": func() (*config.User, error) {
 			u := &config.User{}
-			u.Boundary.Allow = []config.BoundaryAllow{{From: "ryanhelms/someone-else", To: "ryanhelms/agentflow", Actions: config.BoundaryClasses}}
+			u.Boundary.Allow = []config.BoundaryAllow{{From: "ryanhelms/someone-else", To: "helms-ai/agentflow", Actions: config.BoundaryClasses}}
 			return u, nil
 		},
 	} {
@@ -276,7 +276,7 @@ func TestCommitIdentity(t *testing.T) {
 	home, wt, _ := twoRepos(t)
 	_ = home
 	u := &config.User{}
-	u.Commit.Authors = []config.CommitAuthor{{Match: "ryanhelms/*", Name: "Ryan", Email: "ryan@helms.example", ForbidEmails: []string{"*@work.example"}}}
+	u.Commit.Authors = []config.CommitAuthor{{Match: "helms-ai/*", Name: "Ryan", Email: "ryan@helms.example", ForbidEmails: []string{"*@work.example"}}}
 	old := LoadUser
 	LoadUser = func() (*config.User, error) { return u, nil }
 	t.Cleanup(func() { LoadUser = old })

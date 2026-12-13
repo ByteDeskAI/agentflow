@@ -8,7 +8,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/ryanhelms/agentflow/internal/version"
+	"github.com/Helms-AI/agentflow/internal/version"
 )
 
 func TestRepinLegacyCaller(t *testing.T) {

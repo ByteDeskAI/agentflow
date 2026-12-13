@@ -10,7 +10,7 @@ import (
 	"slices"
 	"strings"
 
-	"github.com/ryanhelms/agentflow/internal/filelock"
+	"github.com/Helms-AI/agentflow/internal/filelock"
 )
 
 // maxRegistryBytes bounds the registry file: MaxInstalled manifests of

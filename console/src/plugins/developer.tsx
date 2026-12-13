@@ -12,7 +12,7 @@ import { Button } from '@agentflow/design-components/atoms';
 import { panelSeam, type ConsoleApi } from '../console/part';
 
 export const issueDrafted = event('plugin.agentflow-developer.issue.drafted', { job: t.string, repository: t.string, number: t.number, text: t.opt(t.string) },
-  { title: 'An issue was drafted for a CI step agentflow cannot read', example: { job: 'publish-legacy', repository: 'ryanhelms/agentflow-marketplace', number: 58 } });
+  { title: 'An issue was drafted for a CI step agentflow cannot read', example: { job: 'publish-legacy', repository: 'Helms-AI/agentflow-marketplace', number: 58 } });
 
 export function LearningPanel() {
   const cfg = usePart<ConfigApi>('config'), con = usePart<ConsoleApi>('console');
@@ -51,7 +51,7 @@ export const developer = definePart({
     ctx.onStop(port.queue('learning').work<{ job: string; repository: string }>(port.owner, (job) => new Promise<void>((ok, fail) => {
       setTimeout(() => {
         if (job.attempts === 1) { fail(new Error('GitHub asked to slow down, trying again')); return; }
-        port.publish(issueDrafted, { job: job.body.job, repository: 'ryanhelms/agentflow-marketplace', number: ++n, text: `#${n} learn ${job.body.job}` });
+        port.publish(issueDrafted, { job: job.body.job, repository: 'Helms-AI/agentflow-marketplace', number: ++n, text: `#${n} learn ${job.body.job}` });
         ok();
       }, 900);
     })));

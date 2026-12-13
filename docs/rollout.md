@@ -4,10 +4,10 @@ Phases are gated by outcomes, not dates. Start a phase only when the previous on
 passed its exit check. The full plan is in [the blueprint](artifact/agentflow-delivery-loop.html#rollout).
 
 Foundations and verification:
-- [x] `ryanhelms/agentflow` repo with CLI, MCP server, hooks, workflows, adapters and templates
+- [x] `Helms-AI/agentflow` repo with CLI, MCP server, hooks, workflows, adapters and templates
 - [x] CI green (tests with race detector, golangci-lint, shellcheck, actionlint, GoReleaser check)
 - [x] Claude Code plugin tested end to end with `scripts/e2e-claude.sh` (12/12) and installed
-      from the `ryanhelms/agentflow` marketplace
+      from the `Helms-AI/agentflow` marketplace
 - [ ] Test with a real Jira ticket once a pilot developer runs `agentflow login` (read-only tools first)
 
 ## Provider migration rehearsal
@@ -77,11 +77,11 @@ The agentflow repository pilot provides issue and ADR replay evidence. The
 ## P4 · Releases & deployment tracking
 - [ ] `agentflow release init` on pilot repos; review `.agentflow/releases.yml` units and strategy ([releases](releases.md))
 - [ ] First fully automatic SemVer GitHub Release published per pilot deployable (artifacts + attestations attached)
-- [ ] `ryanhelms/agentflow/actions/release-guard@v0` first in every production deploy job
+- [ ] `Helms-AI/agentflow/actions/release-guard@v0` first in every production deploy job
 - [ ] `production-hotfix` environment with required reviewers
-- [ ] Staging builds tagged with `ryanhelms/agentflow/actions/version@v0`
+- [ ] Staging builds tagged with `Helms-AI/agentflow/actions/version@v0`
 - [ ] `.jira/config.yml` committed; deploy jobs use GitHub Environments
-- [ ] `ryanhelms/agentflow/actions/ship@v0` added after production deploys (with `fix-version`)
+- [ ] `Helms-AI/agentflow/actions/ship@v0` added after production deploys (with `fix-version`)
 - [ ] agentflow ship status
 - **Exit:** every pilot deployable has published a release; production deploys only
   releases or approved hotfixes; every production deploy shows on its tickets and moves them

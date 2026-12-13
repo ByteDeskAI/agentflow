@@ -11,8 +11,8 @@ import (
 	"sync"
 	"time"
 
-	"github.com/ryanhelms/agentflow/internal/bus"
-	"github.com/ryanhelms/agentflow/internal/harness"
+	"github.com/Helms-AI/agentflow/internal/bus"
+	"github.com/Helms-AI/agentflow/internal/harness"
 )
 
 // The daemon's harness source (lane 6.2; ADR "Phase 6 daemon source"): a

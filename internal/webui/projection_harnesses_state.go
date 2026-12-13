@@ -3,7 +3,7 @@ package webui
 import (
 	"time"
 
-	"github.com/ryanhelms/agentflow/internal/harness"
+	"github.com/Helms-AI/agentflow/internal/harness"
 )
 
 // Phase 6 harnesses projection state (lane 6.2). The contract is in the

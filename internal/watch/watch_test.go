@@ -5,9 +5,9 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/ryanhelms/agentflow/internal/bus"
-	"github.com/ryanhelms/agentflow/internal/watch"
-	"github.com/ryanhelms/agentflow/internal/watch/watchtest"
+	"github.com/Helms-AI/agentflow/internal/bus"
+	"github.com/Helms-AI/agentflow/internal/watch"
+	"github.com/Helms-AI/agentflow/internal/watch/watchtest"
 )
 
 func targets(t *testing.T) (primary, linked watch.Target) {

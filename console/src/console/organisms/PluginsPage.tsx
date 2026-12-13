@@ -26,7 +26,7 @@ export function PluginsPage() {
         <h1 tabIndex={-1}>Plugins</h1>
         <SegSwitch label="Plugin list" value={tab} onChange={(v) => con.put({ plugTab: v })}
           options={[{ value: 'installed', label: `Installed ${installed.length}` }, { value: 'market', label: `Marketplace ${market.length}` }]} />
-        <span className="su">{inst ? 'Plugins belong to you. A repository can only turn one off.' : 'From ryanhelms/agentflow-marketplace. Example listing.'}</span>
+        <span className="su">{inst ? 'Plugins belong to you. A repository can only turn one off.' : 'From Helms-AI/agentflow-marketplace. Example listing.'}</span>
         <div className="r">
           <Toggle label="Safe mode" checked={ps.safe} onChange={(on) => pl.safeMode({ on })} />
           <span className="su" data-tip="Turn every plugin off for this session">Safe mode</span>

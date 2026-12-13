@@ -1,7 +1,7 @@
 package assistant
 
 import (
-	"github.com/ryanhelms/agentflow/internal/aisession"
+	"github.com/Helms-AI/agentflow/internal/aisession"
 )
 
 // Limits of what one stream reads and holds.

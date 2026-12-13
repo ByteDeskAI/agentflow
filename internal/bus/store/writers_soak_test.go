@@ -17,10 +17,10 @@ import (
 	"testing"
 	"time"
 
-	"github.com/ryanhelms/agentflow/internal/bus"
-	"github.com/ryanhelms/agentflow/internal/bus/store"
-	"github.com/ryanhelms/agentflow/internal/filelock"
-	"github.com/ryanhelms/agentflow/internal/notifysock"
+	"github.com/Helms-AI/agentflow/internal/bus"
+	"github.com/Helms-AI/agentflow/internal/bus/store"
+	"github.com/Helms-AI/agentflow/internal/filelock"
+	"github.com/Helms-AI/agentflow/internal/notifysock"
 )
 
 // The concurrent writers soak runs in the external test package because

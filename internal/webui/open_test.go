@@ -15,7 +15,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/ryanhelms/agentflow/internal/config"
+	"github.com/Helms-AI/agentflow/internal/config"
 )
 
 // Every screen of the console is a destination: `agentflow ui --screen NAME`

@@ -6,7 +6,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/ryanhelms/agentflow/internal/acp"
+	"github.com/Helms-AI/agentflow/internal/acp"
 )
 
 // Phase 10A follow-up turns (ADR "Phase 10A fake agent and test guard").

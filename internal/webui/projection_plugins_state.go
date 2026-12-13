@@ -3,7 +3,7 @@ package webui
 import (
 	"time"
 
-	"github.com/ryanhelms/agentflow/internal/bus"
+	"github.com/Helms-AI/agentflow/internal/bus"
 )
 
 // Phase 5 plugins projection state (lane 5.2). The contract is in the ADR,

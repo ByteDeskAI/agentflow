@@ -14,7 +14,7 @@ import (
 	"runtime"
 	"slices"
 
-	"github.com/ryanhelms/agentflow/internal/update"
+	"github.com/Helms-AI/agentflow/internal/update"
 )
 
 // ClientRegistration describes only the agentflow-owned project entry. Host

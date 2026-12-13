@@ -6,7 +6,7 @@ import (
 	"slices"
 	"strings"
 
-	"github.com/ryanhelms/agentflow/internal/plugin/manifest"
+	"github.com/Helms-AI/agentflow/internal/plugin/manifest"
 )
 
 // Summary is what the confirmation of plugin add shows (ADR "Phase 5

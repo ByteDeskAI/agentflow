@@ -6,7 +6,7 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/ryanhelms/agentflow/internal/bus"
+	"github.com/Helms-AI/agentflow/internal/bus"
 )
 
 // The host's side of follow-up turns (ADR "Phase 10A follow-up turns").

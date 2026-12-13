@@ -14,7 +14,7 @@ import (
 
 	"github.com/zalando/go-keyring"
 
-	"github.com/ryanhelms/agentflow/internal/managedgh"
+	"github.com/Helms-AI/agentflow/internal/managedgh"
 )
 
 const (

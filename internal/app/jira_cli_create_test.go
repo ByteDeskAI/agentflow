@@ -7,7 +7,7 @@ import (
 	"net/http"
 	"testing"
 
-	"github.com/ryanhelms/agentflow/internal/provider/native"
+	"github.com/Helms-AI/agentflow/internal/provider/native"
 )
 
 func TestJiraCreateStopsOnMCPFailure(t *testing.T) {

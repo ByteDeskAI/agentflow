@@ -5,7 +5,7 @@ merges, pushes or otherwise changes another repository. To get work done in anot
 repository, it hands the task to a session there with `agentflow delegate`.
 
 This came from a real incident. A coordinator in agent-commander ran
-`gh pr merge 5 -R ryanhelms/agentflow`. `policy.coordinator_merge` looked up PR 5 in the
+`gh pr merge 5 -R Helms-AI/agentflow`. `policy.coordinator_merge` looked up PR 5 in the
 current folder's repository (agent-commander, base `develop`), so it allowed the merge,
 and agentflow PRs 5 and 6 were merged into agentflow `main`.
 
@@ -116,7 +116,7 @@ repository to keep working in another can allow it in the **account's own**
 boundary:
   allow:
     - from: ryanhelms/marketplace-private   # the home, as owner/name, or "*"
-      to: ryanhelms/harness-router          # one repository; no wildcards
+      to: Helms-AI/harness-router          # one repository; no wildcards
       actions: [local, remote]              # local, remote, release: each must be listed
       expires: 2026-12-31                   # last day it applies, local time
   fetch_is_read: false                      # optional, see below
@@ -154,7 +154,7 @@ checkout for `gh -R` commands it uses the [delegate lookup](#delegating-to-anoth
 and requires `origin` to match. The pre-push hook in the target also reads the
 committed protected branches, and `AGENTFLOW_ALLOW_PROMOTE` does not help a session
 from another repository. So the original incident stays impossible: with an allowance
-from agent-commander to agentflow, `gh pr merge 5 -R ryanhelms/agentflow` is refused
+from agent-commander to agentflow, `gh pr merge 5 -R Helms-AI/agentflow` is refused
 unless agentflow itself commits `coordinator_merge: true`, and a merge into `main` is
 refused even then.
 
@@ -310,7 +310,7 @@ above are unchanged; `--harness` takes a third path:
 
 ## Plan
 
-This is the plan this change follows (issue ryanhelms/agentflow#8).
+This is the plan this change follows (issue Helms-AI/agentflow#8).
 
 1. `internal/boundary`: parse a shell command into simple commands, follow `cd`,
    `-C`, `--git-dir`, `-R`, `GH_REPO`, URLs and `gh api` paths, classify reads and

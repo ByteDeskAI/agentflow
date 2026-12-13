@@ -7,7 +7,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/ryanhelms/agentflow/internal/auth"
+	"github.com/Helms-AI/agentflow/internal/auth"
 )
 
 const adf = `{"type":"doc","version":1,"content":[

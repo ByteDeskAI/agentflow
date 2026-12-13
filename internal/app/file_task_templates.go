@@ -4,8 +4,8 @@ import (
 	"errors"
 	"strings"
 
-	"github.com/ryanhelms/agentflow/internal/provider"
-	"github.com/ryanhelms/agentflow/internal/tasktemplate"
+	"github.com/Helms-AI/agentflow/internal/provider"
+	"github.com/Helms-AI/agentflow/internal/tasktemplate"
 )
 
 // FileSystem and Repository round-trip the same task fields in Markdown.

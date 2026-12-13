@@ -3,7 +3,7 @@ package features
 import (
 	"testing"
 
-	"github.com/ryanhelms/agentflow/internal/ai"
+	"github.com/Helms-AI/agentflow/internal/ai"
 )
 
 // Every feature's own task and example, with the fixed frame, pass the

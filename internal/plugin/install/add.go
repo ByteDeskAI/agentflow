@@ -9,7 +9,7 @@ import (
 	"slices"
 	"time"
 
-	"github.com/ryanhelms/agentflow/internal/plugin/manifest"
+	"github.com/Helms-AI/agentflow/internal/plugin/manifest"
 )
 
 // Result is what Add did.

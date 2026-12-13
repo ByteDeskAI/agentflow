@@ -11,7 +11,7 @@ import (
 	"slices"
 	"strings"
 
-	"github.com/ryanhelms/agentflow/templates"
+	"github.com/Helms-AI/agentflow/templates"
 	"gopkg.in/yaml.v3"
 )
 

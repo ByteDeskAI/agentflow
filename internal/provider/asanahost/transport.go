@@ -9,8 +9,8 @@ import (
 	"mime"
 	"net/http"
 
-	"github.com/ryanhelms/agentflow/internal/provider/native"
-	"github.com/ryanhelms/agentflow/internal/provider/nativeoauth"
+	"github.com/Helms-AI/agentflow/internal/provider/native"
+	"github.com/Helms-AI/agentflow/internal/provider/nativeoauth"
 )
 
 type boundTransport struct {

@@ -13,7 +13,7 @@ import (
 	"time"
 	"unicode"
 
-	"github.com/ryanhelms/agentflow/internal/provider"
+	"github.com/Helms-AI/agentflow/internal/provider"
 )
 
 const requestTimeout = 15 * time.Second

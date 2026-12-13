@@ -7,7 +7,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/ryanhelms/agentflow/internal/config"
+	"github.com/Helms-AI/agentflow/internal/config"
 )
 
 // P5.6 in the approvals projection: ListJournal marks a plugin's pending

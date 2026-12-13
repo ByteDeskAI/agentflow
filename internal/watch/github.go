@@ -4,7 +4,7 @@ import (
 	"context"
 	"time"
 
-	"github.com/ryanhelms/agentflow/internal/bus"
+	"github.com/Helms-AI/agentflow/internal/bus"
 )
 
 // GitHub poller (lane 2.3). The contract is in the ADR, section "Phase 2,

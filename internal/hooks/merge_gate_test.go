@@ -11,8 +11,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/ryanhelms/agentflow/internal/boundary"
-	"github.com/ryanhelms/agentflow/internal/worktree"
+	"github.com/Helms-AI/agentflow/internal/boundary"
+	"github.com/Helms-AI/agentflow/internal/worktree"
 )
 
 // fakeBases answers `gh pr view N [--repo R]` from bases[R][N], with R "" when
@@ -49,8 +49,8 @@ func preBashIn(t *testing.T, cmd, cwd string) (int, string) {
 func TestPreBashMergeGateRefusesASecondCommand(t *testing.T) {
 	home, _, _ := twoRepos(t)
 	fakeBases(t, map[string]map[string]string{
-		"":                          {"12": "develop", "13": "main"},
-		"ryanhelms/agent-commander": {"12": "develop", "13": "main"},
+		"":                         {"12": "develop", "13": "main"},
+		"helms-ai/agent-commander": {"12": "develop", "13": "main"},
 	})
 	for _, cmd := range []string{
 		"gh pr merge 12 --squash\ngh pr merge 13 --merge",
@@ -67,8 +67,8 @@ func TestPreBashMergeGateRefusesASecondCommand(t *testing.T) {
 	for _, cmd := range []string{
 		"gh pr merge 12 --squash --body 'first line\n\nsecond line'",
 		"gh pr merge 12 --squash --body \"first line\nsecond line\"",
-		"gh pr merge 12 --squash --repo ryanhelms/agent-commander",
-		"gh pr merge 12 --squash -R ryanhelms/agent-commander --delete-branch",
+		"gh pr merge 12 --squash --repo helms-ai/agent-commander",
+		"gh pr merge 12 --squash -R helms-ai/agent-commander --delete-branch",
 		"gh pr merge 12 --squash --subject 'feat(PLAT-1): add x'",
 		"gh pr merge 12 --squash",
 	} {
@@ -146,34 +146,34 @@ func TestPreBashMergeGateUsesTheNamedRepository(t *testing.T) {
 func TestPreBashMergeGateParsesLikeGH(t *testing.T) {
 	home, wt, _ := twoRepos(t)
 	asked := fakeBases(t, map[string]map[string]string{
-		"":                          {"12": "develop", "13": "main"},
-		"ryanhelms/agent-commander": {"12": "develop", "13": "main"},
-		"ryanhelms/agentflow":       {"12": "main", "13": "develop"},
+		"":                         {"12": "develop", "13": "main"},
+		"helms-ai/agent-commander": {"12": "develop", "13": "main"},
+		"helms-ai/agentflow":       {"12": "main", "13": "develop"},
 	})
 	for _, cmd := range []string{
 		// a flag value that looks like -R
-		"gh pr merge 13 --squash --body -Rryanhelms/agentflow",
-		"gh pr merge 13 --squash --body '-Rryanhelms/agentflow'",
+		"gh pr merge 13 --squash --body -Rhelms-ai/agentflow",
+		"gh pr merge 13 --squash --body '-Rhelms-ai/agentflow'",
 		// gh uses the last -R; the lookup must not use the first
-		"gh pr merge 13 --squash -R ryanhelms/agentflow -R ryanhelms/agent-commander",
+		"gh pr merge 13 --squash -R helms-ai/agentflow -R helms-ai/agent-commander",
 		// grouped short flags: -b takes 12, so gh merges 13
 		"gh pr merge -sb 12 13",
 		// -sR names another repository, whose PR 12 targets main
-		"gh pr merge 12 -sR ryanhelms/agentflow",
-		"gh pr merge 12 -sRryanhelms/agentflow",
+		"gh pr merge 12 -sR helms-ai/agentflow",
+		"gh pr merge 12 -sRhelms-ai/agentflow",
 		// spellings the gh pr merge pattern does not match
-		"gh -R ryanhelms/agent-commander pr merge 13",
-		"gh pr -R ryanhelms/agent-commander merge 13",
-		"gh pr --repo=ryanhelms/agent-commander merge 13",
+		"gh -R helms-ai/agent-commander pr merge 13",
+		"gh pr -R helms-ai/agent-commander merge 13",
+		"gh pr --repo=helms-ai/agent-commander merge 13",
 		"gh 'pr' merge 13",
 		"gh pr mer''ge 13",
 		`g\h pr merge 13`,
 		"/usr/local/bin/gh pr \"merge\" 13",
-		"sudo -u me gh -R ryanhelms/agent-commander pr merge 13",
-		"cat <(gh -R ryanhelms/agent-commander pr merge 13)",
+		"sudo -u me gh -R helms-ai/agent-commander pr merge 13",
+		"cat <(gh -R helms-ai/agent-commander pr merge 13)",
 		"bash -c 'gh pr merge 13'",
 		// merges through the API
-		"gh api -X PUT repos/ryanhelms/agent-commander/pulls/13/merge",
+		"gh api -X PUT repos/helms-ai/agent-commander/pulls/13/merge",
 		"gh api --method PUT /repos/{owner}/{repo}/pulls/13/merge -f merge_method=squash",
 		`gh api graphql -f query='mutation { mergePullRequest(input: {pullRequestId: "PR_1"}) { clientMutationId } }'`,
 		// unknown flags and extra arguments
@@ -207,21 +207,21 @@ func TestPreBashRefusesEveryMergeSpelling(t *testing.T) {
 	}
 	for _, cmd := range []string{
 		"gh pr merge 13",
-		"gh -R ryanhelms/agent-commander pr merge 13",
-		"gh pr -R ryanhelms/agent-commander merge 13",
+		"gh -R helms-ai/agent-commander pr merge 13",
+		"gh pr -R helms-ai/agent-commander merge 13",
 		"gh 'pr' merge 13",
-		"cat <(gh pr -R ryanhelms/agent-commander merge 13)",
-		"gh api -X PUT repos/ryanhelms/agent-commander/pulls/13/merge",
-		"=gh -R ryanhelms/agent-commander pr merge 13",
-		"$GH -R ryanhelms/agent-commander pr merge 13",
-		"$(which gh) pr -R ryanhelms/agent-commander merge 13",
+		"cat <(gh pr -R helms-ai/agent-commander merge 13)",
+		"gh api -X PUT repos/helms-ai/agent-commander/pulls/13/merge",
+		"=gh -R helms-ai/agent-commander pr merge 13",
+		"$GH -R helms-ai/agent-commander pr merge 13",
+		"$(which gh) pr -R helms-ai/agent-commander merge 13",
 	} {
 		if got, stderr := preBashIn(t, cmd, home); got != 2 || !strings.Contains(stderr, "human decision") {
 			t.Errorf("%q: exit %d: %s", cmd, got, stderr)
 		}
 	}
 	// Asking whether a PR is merged is a read.
-	if got, stderr := preBashIn(t, "gh api repos/ryanhelms/agent-commander/pulls/13/merge", home); got != 0 {
+	if got, stderr := preBashIn(t, "gh api repos/helms-ai/agent-commander/pulls/13/merge", home); got != 0 {
 		t.Errorf("GET of the merge endpoint: exit %d: %s", got, stderr)
 	}
 }
@@ -230,11 +230,11 @@ func TestPreBashRefusesEveryMergeSpelling(t *testing.T) {
 // so the URL decides, in every mode.
 func TestPreBashMergeURLOfAnotherRepository(t *testing.T) {
 	home, _, _ := twoRepos(t)
-	fakeBases(t, map[string]map[string]string{"": {"https://github.com/ryanhelms/agentflow/pull/13": "develop"}})
+	fakeBases(t, map[string]map[string]string{"": {"https://github.com/Helms-AI/agentflow/pull/13": "develop"}})
 	for _, conventionOnly := range []bool{false, true} {
 		for _, cmd := range []string{
-			"gh pr merge https://github.com/ryanhelms/agentflow/pull/13 --squash -R ryanhelms/agent-commander",
-			"GH_REPO=ryanhelms/agent-commander gh pr merge https://github.com/ryanhelms/agentflow/pull/13 --squash",
+			"gh pr merge https://github.com/Helms-AI/agentflow/pull/13 --squash -R Helms-AI/agent-commander",
+			"GH_REPO=Helms-AI/agent-commander gh pr merge https://github.com/Helms-AI/agentflow/pull/13 --squash",
 		} {
 			b, _ := json.Marshal(map[string]any{"cwd": home, "tool_input": map[string]string{"command": cmd}})
 			var stderr bytes.Buffer

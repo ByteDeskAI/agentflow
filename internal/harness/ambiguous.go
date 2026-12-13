@@ -1,6 +1,6 @@
 package harness
 
-import "github.com/ryanhelms/agentflow/internal/harness/harnessdef"
+import "github.com/Helms-AI/agentflow/internal/harness/harnessdef"
 
 // ambiguousNames are registry command names that are common words or the
 // names of unrelated programs (R37, #119.5). A program found under one of

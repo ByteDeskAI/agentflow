@@ -8,8 +8,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/ryanhelms/agentflow/internal/policy"
-	"github.com/ryanhelms/agentflow/internal/worktree"
+	"github.com/Helms-AI/agentflow/internal/policy"
+	"github.com/Helms-AI/agentflow/internal/worktree"
 )
 
 // WorktreeSettings resolves worktree.root, worktree.go_work and worktree.checkouts.

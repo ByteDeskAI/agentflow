@@ -1,4 +1,4 @@
-module github.com/ryanhelms/agentflow
+module github.com/Helms-AI/agentflow
 
 go 1.26.0
 

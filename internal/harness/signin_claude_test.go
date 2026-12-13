@@ -4,7 +4,7 @@ import (
 	"context"
 	"testing"
 
-	"github.com/ryanhelms/agentflow/internal/harness/harnessdef"
+	"github.com/Helms-AI/agentflow/internal/harness/harnessdef"
 )
 
 // #119.1: claude auth status exiting 1 is signed out only with the

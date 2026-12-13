@@ -15,14 +15,14 @@ import (
 	"strings"
 	"time"
 
-	"github.com/ryanhelms/agentflow/internal/ai"
-	_ "github.com/ryanhelms/agentflow/internal/ai/features" // the features register themselves
-	"github.com/ryanhelms/agentflow/internal/aisession"
-	"github.com/ryanhelms/agentflow/internal/aiwork"
-	"github.com/ryanhelms/agentflow/internal/app"
-	"github.com/ryanhelms/agentflow/internal/command"
-	"github.com/ryanhelms/agentflow/internal/config"
-	"github.com/ryanhelms/agentflow/internal/policy"
+	"github.com/Helms-AI/agentflow/internal/ai"
+	_ "github.com/Helms-AI/agentflow/internal/ai/features" // the features register themselves
+	"github.com/Helms-AI/agentflow/internal/aisession"
+	"github.com/Helms-AI/agentflow/internal/aiwork"
+	"github.com/Helms-AI/agentflow/internal/app"
+	"github.com/Helms-AI/agentflow/internal/command"
+	"github.com/Helms-AI/agentflow/internal/config"
+	"github.com/Helms-AI/agentflow/internal/policy"
 )
 
 // ai draft and agentflow_ai_draft (ADR "Phase 8 commands"): a harness the

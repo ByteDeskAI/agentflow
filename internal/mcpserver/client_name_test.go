@@ -5,7 +5,7 @@ import (
 	"errors"
 	"testing"
 
-	"github.com/ryanhelms/agentflow/internal/policy"
+	"github.com/Helms-AI/agentflow/internal/policy"
 )
 
 // agentflow mcp --client plugin:<id> is refused: that prefix belongs to the

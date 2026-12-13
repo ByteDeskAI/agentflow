@@ -6,7 +6,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/ryanhelms/agentflow/internal/harness/acpregistry"
+	"github.com/Helms-AI/agentflow/internal/harness/acpregistry"
 )
 
 func entryWith(d acpregistry.Distribution) *acpregistry.Entry {

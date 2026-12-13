@@ -11,9 +11,9 @@ import (
 	"strings"
 	"testing"
 
+	"github.com/Helms-AI/agentflow/internal/mcpserver"
+	"github.com/Helms-AI/agentflow/internal/provider"
 	"github.com/modelcontextprotocol/go-sdk/mcp"
-	"github.com/ryanhelms/agentflow/internal/mcpserver"
-	"github.com/ryanhelms/agentflow/internal/provider"
 )
 
 // A reviewer checks out the feature branch without the author's local binding.

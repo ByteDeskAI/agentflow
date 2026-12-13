@@ -5,9 +5,9 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/ryanhelms/agentflow/internal/harness"
-	"github.com/ryanhelms/agentflow/internal/harness/acpregistry"
-	"github.com/ryanhelms/agentflow/internal/harness/harnesstest"
+	"github.com/Helms-AI/agentflow/internal/harness"
+	"github.com/Helms-AI/agentflow/internal/harness/acpregistry"
+	"github.com/Helms-AI/agentflow/internal/harness/harnesstest"
 )
 
 // The icon route serves only the pinned registry's checked icons, as

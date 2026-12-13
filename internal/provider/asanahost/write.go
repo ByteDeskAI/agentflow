@@ -11,11 +11,11 @@ import (
 	"reflect"
 	"time"
 
+	"github.com/Helms-AI/agentflow/internal/provider"
+	"github.com/Helms-AI/agentflow/internal/provider/native"
+	"github.com/Helms-AI/agentflow/internal/provider/nativemap"
+	"github.com/Helms-AI/agentflow/internal/provider/nativeoauth"
 	"github.com/modelcontextprotocol/go-sdk/mcp"
-	"github.com/ryanhelms/agentflow/internal/provider"
-	"github.com/ryanhelms/agentflow/internal/provider/native"
-	"github.com/ryanhelms/agentflow/internal/provider/nativemap"
-	"github.com/ryanhelms/agentflow/internal/provider/nativeoauth"
 )
 
 const (

@@ -11,8 +11,8 @@ import (
 	"path"
 	"strings"
 
-	"github.com/ryanhelms/agentflow/internal/version"
-	"github.com/ryanhelms/agentflow/templates"
+	"github.com/Helms-AI/agentflow/internal/version"
+	"github.com/Helms-AI/agentflow/templates"
 )
 
 // LauncherFiles are the repository files `agentflow pin` refreshes along with the caller

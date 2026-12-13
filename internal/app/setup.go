@@ -4,8 +4,8 @@ import (
 	"context"
 	"fmt"
 
-	"github.com/ryanhelms/agentflow/internal/gitx"
-	"github.com/ryanhelms/agentflow/internal/setup"
+	"github.com/Helms-AI/agentflow/internal/gitx"
+	"github.com/Helms-AI/agentflow/internal/setup"
 )
 
 // InitResult is what `agentflow init` wrote: repo files, then the release setup.

@@ -15,8 +15,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/ryanhelms/agentflow/internal/version"
-	"github.com/ryanhelms/agentflow/templates"
+	"github.com/Helms-AI/agentflow/internal/version"
+	"github.com/Helms-AI/agentflow/templates"
 )
 
 func sha(data []byte) string {

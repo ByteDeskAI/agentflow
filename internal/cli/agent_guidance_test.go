@@ -6,8 +6,8 @@ import (
 	"strings"
 	"testing"
 
+	"github.com/Helms-AI/agentflow/internal/mcpserver"
 	"github.com/modelcontextprotocol/go-sdk/mcp"
-	"github.com/ryanhelms/agentflow/internal/mcpserver"
 )
 
 func TestInitGuidanceFollowsConfiguredProviders(t *testing.T) {

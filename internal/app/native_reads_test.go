@@ -11,8 +11,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/ryanhelms/agentflow/internal/managedcli"
-	"github.com/ryanhelms/agentflow/internal/provider/native"
+	"github.com/Helms-AI/agentflow/internal/managedcli"
+	"github.com/Helms-AI/agentflow/internal/provider/native"
 )
 
 func TestExplicitAtlassianCredentialsKeepHeadlessRoute(t *testing.T) {

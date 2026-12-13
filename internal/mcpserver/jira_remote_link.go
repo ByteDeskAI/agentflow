@@ -3,7 +3,7 @@ package mcpserver
 import (
 	"context"
 
-	"github.com/ryanhelms/agentflow/internal/app"
+	"github.com/Helms-AI/agentflow/internal/app"
 )
 
 type jiraRemoteLinkIn struct {

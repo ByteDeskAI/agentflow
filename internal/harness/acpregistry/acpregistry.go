@@ -26,7 +26,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/ryanhelms/agentflow/internal/harness/harnessdef"
+	"github.com/Helms-AI/agentflow/internal/harness/harnessdef"
 )
 
 //go:embed v1/agents/*.json v1/icons/*.svg v1/quarantine.json v1/agent.schema.json v1/LICENSE v1/SOURCE.json

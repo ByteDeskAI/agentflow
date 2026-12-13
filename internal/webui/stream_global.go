@@ -6,7 +6,7 @@ import (
 	"fmt"
 	"os"
 
-	"github.com/ryanhelms/agentflow/internal/bus/store"
+	"github.com/Helms-AI/agentflow/internal/bus/store"
 )
 
 // globalRegistryDir locates the console registry: the daemon's instance,
