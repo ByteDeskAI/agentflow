@@ -8,9 +8,9 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/ryanhelms/agentflow/internal/app"
-	"github.com/ryanhelms/agentflow/internal/command/ops"
-	"github.com/ryanhelms/agentflow/internal/webui"
+	"github.com/Helms-AI/agentflow/internal/app"
+	"github.com/Helms-AI/agentflow/internal/command/ops"
+	"github.com/Helms-AI/agentflow/internal/webui"
 )
 
 const fakeUILink = "http://127.0.0.1:41511/w/x/#launch=TICKETSECRET.proof&screen=overview"

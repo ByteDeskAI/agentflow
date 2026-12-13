@@ -6,9 +6,9 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/ryanhelms/agentflow/internal/config"
-	"github.com/ryanhelms/agentflow/internal/event"
-	"github.com/ryanhelms/agentflow/internal/provider"
+	"github.com/Helms-AI/agentflow/internal/config"
+	"github.com/Helms-AI/agentflow/internal/event"
+	"github.com/Helms-AI/agentflow/internal/provider"
 )
 
 func TestApplyGitHubTaskEventReplay(t *testing.T) {

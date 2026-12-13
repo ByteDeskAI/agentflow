@@ -14,8 +14,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/ryanhelms/agentflow/internal/managedcli"
-	"github.com/ryanhelms/agentflow/internal/provider"
+	"github.com/Helms-AI/agentflow/internal/managedcli"
+	"github.com/Helms-AI/agentflow/internal/provider"
 )
 
 var (

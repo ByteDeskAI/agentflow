@@ -5,11 +5,11 @@ import (
 	"encoding/json"
 	"strings"
 
-	"github.com/ryanhelms/agentflow/internal/bus"
-	"github.com/ryanhelms/agentflow/internal/config"
-	"github.com/ryanhelms/agentflow/internal/consolecfg"
-	"github.com/ryanhelms/agentflow/internal/gitx"
-	"github.com/ryanhelms/agentflow/internal/settings"
+	"github.com/Helms-AI/agentflow/internal/bus"
+	"github.com/Helms-AI/agentflow/internal/config"
+	"github.com/Helms-AI/agentflow/internal/consolecfg"
+	"github.com/Helms-AI/agentflow/internal/gitx"
+	"github.com/Helms-AI/agentflow/internal/settings"
 )
 
 // The settings projection (lane 4.2; ADR, "Phase 4 settings projection").

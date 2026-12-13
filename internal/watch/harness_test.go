@@ -9,8 +9,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/ryanhelms/agentflow/internal/bus"
-	"github.com/ryanhelms/agentflow/internal/harness"
+	"github.com/Helms-AI/agentflow/internal/bus"
+	"github.com/Helms-AI/agentflow/internal/harness"
 )
 
 // fakeHarnessDetector returns the scripted reports in order (the last one again

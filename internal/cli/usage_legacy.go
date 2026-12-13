@@ -2,7 +2,7 @@
 
 package cli
 
-import "github.com/ryanhelms/agentflow/internal/command"
+import "github.com/Helms-AI/agentflow/internal/command"
 
 // usageHeader opens the usage text, before the first section.
 const usageHeader = "agentflow links git work to your configured task, knowledge and code providers.\n\nUsage: agentflow <command> [flags]\n"

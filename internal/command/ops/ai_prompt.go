@@ -9,7 +9,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/ryanhelms/agentflow/internal/aisession"
+	"github.com/Helms-AI/agentflow/internal/aisession"
 )
 
 // The terminal side of a foreground session. Agent text is printed with its

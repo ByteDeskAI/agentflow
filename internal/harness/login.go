@@ -7,7 +7,7 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/ryanhelms/agentflow/internal/harness/harnessdef"
+	"github.com/Helms-AI/agentflow/internal/harness/harnessdef"
 )
 
 // Signing in for a person who asked (ADR "Harness fixes a person runs").

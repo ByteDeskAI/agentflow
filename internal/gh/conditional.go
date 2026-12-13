@@ -8,7 +8,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/ryanhelms/agentflow/internal/watch"
+	"github.com/Helms-AI/agentflow/internal/watch"
 )
 
 // GetConditional performs a GET of path, sending If-None-Match when etag is

@@ -5,7 +5,7 @@ import (
 	"testing"
 	"unicode"
 
-	"github.com/ryanhelms/agentflow/internal/config"
+	"github.com/Helms-AI/agentflow/internal/config"
 )
 
 // P5.9 (owner answer Q5): under an allow rule a one-script NFC name the file

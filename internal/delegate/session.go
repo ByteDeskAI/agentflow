@@ -10,10 +10,10 @@ import (
 	"strings"
 	"time"
 
-	"github.com/ryanhelms/agentflow/internal/aisession"
-	"github.com/ryanhelms/agentflow/internal/boundary"
-	"github.com/ryanhelms/agentflow/internal/config"
-	"github.com/ryanhelms/agentflow/internal/gitx"
+	"github.com/Helms-AI/agentflow/internal/aisession"
+	"github.com/Helms-AI/agentflow/internal/boundary"
+	"github.com/Helms-AI/agentflow/internal/config"
+	"github.com/Helms-AI/agentflow/internal/gitx"
 )
 
 // Delegation over ACP (ADR "Phase 9 delegate over ACP"). With

@@ -10,8 +10,8 @@ import (
 	"path/filepath"
 	"slices"
 
-	"github.com/ryanhelms/agentflow/internal/app"
-	"github.com/ryanhelms/agentflow/internal/bus/store"
+	"github.com/Helms-AI/agentflow/internal/app"
+	"github.com/Helms-AI/agentflow/internal/bus/store"
 )
 
 // ServedRepos lists the common git dirs of the repositories the console

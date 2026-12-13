@@ -6,8 +6,8 @@ import (
 	"sort"
 	"time"
 
-	"github.com/ryanhelms/agentflow/internal/bus"
-	"github.com/ryanhelms/agentflow/internal/watch"
+	"github.com/Helms-AI/agentflow/internal/bus"
+	"github.com/Helms-AI/agentflow/internal/watch"
 )
 
 // approvalsProjection keeps one ApprovalsState per repository. It reads the

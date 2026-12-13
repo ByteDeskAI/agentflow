@@ -14,14 +14,14 @@ import (
 	"testing"
 	"time"
 
-	"github.com/ryanhelms/agentflow/internal/app"
-	"github.com/ryanhelms/agentflow/internal/bus"
-	"github.com/ryanhelms/agentflow/internal/bus/bustest"
-	"github.com/ryanhelms/agentflow/internal/bus/store"
-	"github.com/ryanhelms/agentflow/internal/config"
-	"github.com/ryanhelms/agentflow/internal/notifysock"
-	"github.com/ryanhelms/agentflow/internal/notifysock/notifysocktest"
-	"github.com/ryanhelms/agentflow/internal/webui"
+	"github.com/Helms-AI/agentflow/internal/app"
+	"github.com/Helms-AI/agentflow/internal/bus"
+	"github.com/Helms-AI/agentflow/internal/bus/bustest"
+	"github.com/Helms-AI/agentflow/internal/bus/store"
+	"github.com/Helms-AI/agentflow/internal/config"
+	"github.com/Helms-AI/agentflow/internal/notifysock"
+	"github.com/Helms-AI/agentflow/internal/notifysock/notifysocktest"
+	"github.com/Helms-AI/agentflow/internal/webui"
 )
 
 var realDeliver = deliverEvents

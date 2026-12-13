@@ -6,7 +6,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/ryanhelms/agentflow/internal/watch"
+	"github.com/Helms-AI/agentflow/internal/watch"
 )
 
 // Source is a fake watch.Source. Emit delivers a Change; Fail makes Add

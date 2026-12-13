@@ -10,8 +10,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/ryanhelms/agentflow/internal/ai"
-	"github.com/ryanhelms/agentflow/internal/app"
+	"github.com/Helms-AI/agentflow/internal/ai"
+	"github.com/Helms-AI/agentflow/internal/app"
 )
 
 // Feature is a test feature. Its answer is Answer: a message that becomes

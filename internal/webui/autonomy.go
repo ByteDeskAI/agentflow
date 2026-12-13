@@ -4,8 +4,8 @@ import (
 	"errors"
 	"net/http"
 
-	"github.com/ryanhelms/agentflow/internal/configconsole"
-	"github.com/ryanhelms/agentflow/internal/consolecfg"
+	"github.com/Helms-AI/agentflow/internal/configconsole"
+	"github.com/Helms-AI/agentflow/internal/consolecfg"
 )
 
 const approvalConfigFile = ".agentflow/config.yml"

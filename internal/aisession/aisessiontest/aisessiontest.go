@@ -28,11 +28,11 @@ import (
 
 	"gopkg.in/yaml.v3"
 
-	"github.com/ryanhelms/agentflow/internal/aisession"
-	"github.com/ryanhelms/agentflow/internal/config"
-	"github.com/ryanhelms/agentflow/internal/harness"
-	"github.com/ryanhelms/agentflow/internal/harness/harnessdef"
-	"github.com/ryanhelms/agentflow/internal/harness/harnesstest"
+	"github.com/Helms-AI/agentflow/internal/aisession"
+	"github.com/Helms-AI/agentflow/internal/config"
+	"github.com/Helms-AI/agentflow/internal/harness"
+	"github.com/Helms-AI/agentflow/internal/harness/harnessdef"
+	"github.com/Helms-AI/agentflow/internal/harness/harnesstest"
 )
 
 // Settings are what Home writes to config.yml. AgentStart is always

@@ -8,7 +8,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/ryanhelms/agentflow/internal/aisession"
+	"github.com/Helms-AI/agentflow/internal/aisession"
 )
 
 // Phase 11 P5.16: agent text whose line starts with a transcript marker is

@@ -7,8 +7,8 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/ryanhelms/agentflow/internal/app"
-	"github.com/ryanhelms/agentflow/internal/provider"
+	"github.com/Helms-AI/agentflow/internal/app"
+	"github.com/Helms-AI/agentflow/internal/provider"
 )
 
 func runSecOps(ctx context.Context, args []string) error {

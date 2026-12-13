@@ -6,9 +6,9 @@ import (
 	"runtime"
 	"testing"
 
-	"github.com/ryanhelms/agentflow/internal/aisession"
-	"github.com/ryanhelms/agentflow/internal/aisession/aisessiontest"
-	"github.com/ryanhelms/agentflow/internal/harness/harnessdef"
+	"github.com/Helms-AI/agentflow/internal/aisession"
+	"github.com/Helms-AI/agentflow/internal/aisession/aisessiontest"
+	"github.com/Helms-AI/agentflow/internal/harness/harnessdef"
 )
 
 // ai host opens the App on the worktree the session record names, whatever

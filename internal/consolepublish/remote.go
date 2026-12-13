@@ -13,9 +13,9 @@ import (
 	"path"
 	"strings"
 
-	"github.com/ryanhelms/agentflow/internal/consolecfg"
-	"github.com/ryanhelms/agentflow/internal/gh"
-	"github.com/ryanhelms/agentflow/internal/setup"
+	"github.com/Helms-AI/agentflow/internal/consolecfg"
+	"github.com/Helms-AI/agentflow/internal/gh"
+	"github.com/Helms-AI/agentflow/internal/setup"
 )
 
 const workflow = setup.CallerWorkflow

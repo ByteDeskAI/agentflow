@@ -7,7 +7,7 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/ryanhelms/agentflow/internal/app"
+	"github.com/Helms-AI/agentflow/internal/app"
 )
 
 func TestNotifyCLIPlansAndReportsConfigurationFailure(t *testing.T) {

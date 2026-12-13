@@ -6,12 +6,12 @@ import (
 	"slices"
 	"strings"
 
-	"github.com/ryanhelms/agentflow/internal/aisession"
-	"github.com/ryanhelms/agentflow/internal/gh"
-	"github.com/ryanhelms/agentflow/internal/provider"
-	"github.com/ryanhelms/agentflow/internal/provider/asana"
-	"github.com/ryanhelms/agentflow/internal/provider/githubissues"
-	"github.com/ryanhelms/agentflow/internal/tasktemplate"
+	"github.com/Helms-AI/agentflow/internal/aisession"
+	"github.com/Helms-AI/agentflow/internal/gh"
+	"github.com/Helms-AI/agentflow/internal/provider"
+	"github.com/Helms-AI/agentflow/internal/provider/asana"
+	"github.com/Helms-AI/agentflow/internal/provider/githubissues"
+	"github.com/Helms-AI/agentflow/internal/tasktemplate"
 )
 
 // The read methods of the ticket and reply drafts (ADR "Phase 8

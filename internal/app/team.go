@@ -13,12 +13,12 @@ import (
 	"strings"
 	"time"
 
-	"github.com/ryanhelms/agentflow/internal/commit"
-	"github.com/ryanhelms/agentflow/internal/policy"
-	"github.com/ryanhelms/agentflow/internal/provider"
-	"github.com/ryanhelms/agentflow/internal/provider/filesystem"
-	"github.com/ryanhelms/agentflow/internal/provider/legacy"
-	"github.com/ryanhelms/agentflow/internal/provider/repository"
+	"github.com/Helms-AI/agentflow/internal/commit"
+	"github.com/Helms-AI/agentflow/internal/policy"
+	"github.com/Helms-AI/agentflow/internal/provider"
+	"github.com/Helms-AI/agentflow/internal/provider/filesystem"
+	"github.com/Helms-AI/agentflow/internal/provider/legacy"
+	"github.com/Helms-AI/agentflow/internal/provider/repository"
 )
 
 // Collisions describes other work on the same ticket or files.

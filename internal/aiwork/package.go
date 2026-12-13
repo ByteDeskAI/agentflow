@@ -3,7 +3,7 @@ package aiwork
 import (
 	"fmt"
 
-	"github.com/ryanhelms/agentflow/internal/ai"
+	"github.com/Helms-AI/agentflow/internal/ai"
 )
 
 // PackageNote is every Package's fixed note.

@@ -6,8 +6,8 @@ import (
 	"reflect"
 	"testing"
 
-	"github.com/ryanhelms/agentflow/internal/atlassian"
-	"github.com/ryanhelms/agentflow/internal/provider"
+	"github.com/Helms-AI/agentflow/internal/atlassian"
+	"github.com/Helms-AI/agentflow/internal/provider"
 )
 
 type confluenceSearch func(text, space string, limit int) ([]atlassian.Page, error)

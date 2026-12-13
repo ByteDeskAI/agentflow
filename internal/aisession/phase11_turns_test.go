@@ -6,9 +6,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/ryanhelms/agentflow/internal/acp/acptest"
-	"github.com/ryanhelms/agentflow/internal/aisession"
-	"github.com/ryanhelms/agentflow/internal/aisession/aisessiontest"
+	"github.com/Helms-AI/agentflow/internal/acp/acptest"
+	"github.com/Helms-AI/agentflow/internal/aisession"
+	"github.com/Helms-AI/agentflow/internal/aisession/aisessiontest"
 )
 
 // Phase 11 (ADR "Phase 11", lane 11.5), against the fake agent.

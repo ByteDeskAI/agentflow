@@ -12,7 +12,7 @@ import (
 	"strings"
 	"sync"
 
-	"github.com/ryanhelms/agentflow/internal/jsonrpc"
+	"github.com/Helms-AI/agentflow/internal/jsonrpc"
 )
 
 // Harness files under the agentflow home.

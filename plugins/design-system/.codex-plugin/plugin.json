@@ -5,8 +5,8 @@
   "author": {
     "name": "Ryan Helms"
   },
-  "homepage": "https://github.com/ryanhelms/agentflow",
-  "repository": "https://github.com/ryanhelms/agentflow",
+  "homepage": "https://github.com/Helms-AI/agentflow",
+  "repository": "https://github.com/Helms-AI/agentflow",
   "license": "MIT",
   "skills": "./skills/",
   "interface": {

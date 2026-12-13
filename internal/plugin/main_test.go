@@ -10,11 +10,11 @@ import (
 	"testing"
 	"time"
 
-	"github.com/ryanhelms/agentflow/internal/bus"
-	"github.com/ryanhelms/agentflow/internal/jsonrpc"
-	"github.com/ryanhelms/agentflow/internal/jsonrpc/jsonrpctest"
-	"github.com/ryanhelms/agentflow/internal/plugin"
-	"github.com/ryanhelms/agentflow/internal/plugin/manifest"
+	"github.com/Helms-AI/agentflow/internal/bus"
+	"github.com/Helms-AI/agentflow/internal/jsonrpc"
+	"github.com/Helms-AI/agentflow/internal/jsonrpc/jsonrpctest"
+	"github.com/Helms-AI/agentflow/internal/plugin"
+	"github.com/Helms-AI/agentflow/internal/plugin/manifest"
 )
 
 func TestMain(m *testing.M) {

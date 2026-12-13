@@ -10,9 +10,9 @@ import (
 	"strings"
 	"time"
 
-	"github.com/ryanhelms/agentflow/internal/config"
-	"github.com/ryanhelms/agentflow/internal/gh"
-	"github.com/ryanhelms/agentflow/internal/policy"
+	"github.com/Helms-AI/agentflow/internal/config"
+	"github.com/Helms-AI/agentflow/internal/gh"
+	"github.com/Helms-AI/agentflow/internal/policy"
 )
 
 // PromotionPlan is the exact release PR a developer reviews. GitHub identifies

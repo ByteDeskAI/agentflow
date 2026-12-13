@@ -11,7 +11,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/ryanhelms/agentflow/internal/provider"
+	"github.com/Helms-AI/agentflow/internal/provider"
 )
 
 // GitHubClient is the REST subset of gh.Client used by the alert sources.

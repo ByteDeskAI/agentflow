@@ -17,8 +17,8 @@ import (
 	"sync"
 	"time"
 
-	"github.com/ryanhelms/agentflow/internal/bus"
-	"github.com/ryanhelms/agentflow/internal/gitx"
+	"github.com/Helms-AI/agentflow/internal/bus"
+	"github.com/Helms-AI/agentflow/internal/gitx"
 )
 
 type registeredWorktree struct {

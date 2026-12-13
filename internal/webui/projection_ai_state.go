@@ -3,9 +3,9 @@ package webui
 import (
 	"time"
 
-	"github.com/ryanhelms/agentflow/internal/ai"
-	"github.com/ryanhelms/agentflow/internal/aisession"
-	"github.com/ryanhelms/agentflow/internal/aiwork"
+	"github.com/Helms-AI/agentflow/internal/ai"
+	"github.com/Helms-AI/agentflow/internal/aisession"
+	"github.com/Helms-AI/agentflow/internal/aiwork"
 )
 
 // Phase 7 AI projection state (lane 7.2). The contract is in the ADR,

@@ -9,10 +9,10 @@ import (
 	"os"
 	"strings"
 
-	"github.com/ryanhelms/agentflow/internal/aisession"
-	"github.com/ryanhelms/agentflow/internal/app"
-	"github.com/ryanhelms/agentflow/internal/command"
-	"github.com/ryanhelms/agentflow/internal/policy"
+	"github.com/Helms-AI/agentflow/internal/aisession"
+	"github.com/Helms-AI/agentflow/internal/app"
+	"github.com/Helms-AI/agentflow/internal/command"
+	"github.com/Helms-AI/agentflow/internal/policy"
 )
 
 // ai send (ADR "Phase 10A follow-up turns", "Phase 10A commands and

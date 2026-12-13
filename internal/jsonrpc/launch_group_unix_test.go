@@ -6,7 +6,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/ryanhelms/agentflow/internal/jsonrpc/jsonrpctest"
+	"github.com/Helms-AI/agentflow/internal/jsonrpc/jsonrpctest"
 )
 
 // #119.3: with KillGroupOnExit, what the child started is killed when the

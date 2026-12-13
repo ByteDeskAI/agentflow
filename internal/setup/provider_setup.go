@@ -12,14 +12,14 @@ import (
 	"slices"
 	"strings"
 
-	"github.com/ryanhelms/agentflow/internal/config"
-	"github.com/ryanhelms/agentflow/internal/gitx"
-	"github.com/ryanhelms/agentflow/internal/managedcli"
-	"github.com/ryanhelms/agentflow/internal/managedgh"
-	"github.com/ryanhelms/agentflow/internal/managedmcp"
-	"github.com/ryanhelms/agentflow/internal/provider/asana"
-	"github.com/ryanhelms/agentflow/internal/provider/devopsfixture"
-	"github.com/ryanhelms/agentflow/internal/provision"
+	"github.com/Helms-AI/agentflow/internal/config"
+	"github.com/Helms-AI/agentflow/internal/gitx"
+	"github.com/Helms-AI/agentflow/internal/managedcli"
+	"github.com/Helms-AI/agentflow/internal/managedgh"
+	"github.com/Helms-AI/agentflow/internal/managedmcp"
+	"github.com/Helms-AI/agentflow/internal/provider/asana"
+	"github.com/Helms-AI/agentflow/internal/provider/devopsfixture"
+	"github.com/Helms-AI/agentflow/internal/provision"
 )
 
 type ProviderRequirement struct {

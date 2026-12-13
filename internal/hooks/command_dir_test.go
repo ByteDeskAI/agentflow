@@ -9,9 +9,9 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/ryanhelms/agentflow/internal/app"
-	"github.com/ryanhelms/agentflow/internal/boundary"
-	"github.com/ryanhelms/agentflow/internal/worktree"
+	"github.com/Helms-AI/agentflow/internal/app"
+	"github.com/Helms-AI/agentflow/internal/boundary"
+	"github.com/Helms-AI/agentflow/internal/worktree"
 )
 
 // startOutsideGit starts the session in a folder that is no repository and

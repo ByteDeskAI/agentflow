@@ -4,7 +4,7 @@ import (
 	"os"
 	"testing"
 
-	"github.com/ryanhelms/agentflow/internal/jsonrpc/jsonrpctest"
+	"github.com/Helms-AI/agentflow/internal/jsonrpc/jsonrpctest"
 )
 
 func TestMain(m *testing.M) {

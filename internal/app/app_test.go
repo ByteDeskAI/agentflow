@@ -8,7 +8,7 @@ import (
 	"slices"
 	"testing"
 
-	"github.com/ryanhelms/agentflow/internal/config"
+	"github.com/Helms-AI/agentflow/internal/config"
 )
 
 // newRepo makes a repo with no origin: main has api/, the branch PLAT-1-x adds to it.

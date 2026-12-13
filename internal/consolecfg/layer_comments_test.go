@@ -4,7 +4,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/ryanhelms/agentflow/internal/goldentest"
+	"github.com/Helms-AI/agentflow/internal/goldentest"
 )
 
 // commented is a settings file with a comment above, beside and below its

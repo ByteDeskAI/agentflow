@@ -7,8 +7,8 @@ import (
 	"os"
 	"strconv"
 
-	"github.com/ryanhelms/agentflow/internal/event"
-	"github.com/ryanhelms/agentflow/internal/provider"
+	"github.com/Helms-AI/agentflow/internal/event"
+	"github.com/Helms-AI/agentflow/internal/provider"
 )
 
 func runGitHubTaskEvent(ctx context.Context, dryRun bool) error {

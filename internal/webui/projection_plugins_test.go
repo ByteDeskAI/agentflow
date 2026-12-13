@@ -7,10 +7,10 @@ import (
 	"testing"
 	"time"
 
-	"github.com/ryanhelms/agentflow/internal/bus"
-	"github.com/ryanhelms/agentflow/internal/plugin"
-	"github.com/ryanhelms/agentflow/internal/plugin/manifest"
-	"github.com/ryanhelms/agentflow/internal/plugin/plugintest"
+	"github.com/Helms-AI/agentflow/internal/bus"
+	"github.com/Helms-AI/agentflow/internal/plugin"
+	"github.com/Helms-AI/agentflow/internal/plugin/manifest"
+	"github.com/Helms-AI/agentflow/internal/plugin/plugintest"
 )
 
 func pluginFixture() (*plugintest.Source, *plugintest.Layers) {

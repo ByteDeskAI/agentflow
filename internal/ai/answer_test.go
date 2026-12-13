@@ -6,9 +6,9 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/ryanhelms/agentflow/internal/acp/acptest"
-	"github.com/ryanhelms/agentflow/internal/ai"
-	"github.com/ryanhelms/agentflow/internal/ai/aitest"
+	"github.com/Helms-AI/agentflow/internal/acp/acptest"
+	"github.com/Helms-AI/agentflow/internal/ai"
+	"github.com/Helms-AI/agentflow/internal/ai/aitest"
 )
 
 const sid = "ais_0123456789abcdef0123456789abcdef"

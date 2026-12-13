@@ -1,5 +1,5 @@
 /**
- * Example configuration for ryanhelms/agentflow. Nothing here is read from or written to a real
+ * Example configuration for Helms-AI/agentflow. Nothing here is read from or written to a real
  * repository. In the product these tables come from the daemon: provider definitions, the flow map
  * and the files themselves.
  */
@@ -15,7 +15,7 @@ const WINDOW = { pat: '^\\d+(m|h)$', patMsg: 'Use a number and m or h, such as 3
 export const ROLES: RoleDef[] = [
   { id: 'task_management', name: 'Tasks', desc: 'Where tasks live and how their status moves.', def: 'none', steps: ['start', 'commit', 'pr', 'merge', 'stg', 'prod'], prov: {
     'github-issues': { name: 'GitHub Issues', f: [
-      T('repository', 'Repository', 'text', { sug: ['ryanhelms/agentflow'], ph: 'this repository', desc: 'owner/name. Empty means this repository.' }),
+      T('repository', 'Repository', 'text', { sug: ['Helms-AI/agentflow'], ph: 'this repository', desc: 'owner/name. Empty means this repository.' }),
       T('labels', 'Labels', 'chips', { sug: ['agentflow', 'bug', 'enhancement', 'docs'], desc: 'Only issues that carry these labels.' }),
       T('search/open_only', 'Open issues only', 'toggle', { def: true, adv: true, desc: 'Leave closed issues out of search results.' }),
       T('search/limit', 'Search limit', 'stepper', { def: 30, min: 1, max: 100, adv: true, desc: 'Most issues one search returns.' })] },
@@ -25,13 +25,13 @@ export const ROLES: RoleDef[] = [
     asana: { name: 'Asana', f: [T('project', 'Project', 'text', { req: true, desc: 'Project id or address.' })] },
     filesystem: { name: 'Files on disk', f: [T('root', 'Folder', 'text', { def: '.agentflow/tasks' }), T('scope', 'Scope', 'text', { def: 'default' })] },
     repository: { name: 'Files in a repository', sn: 'Repository files', f: [
-      T('repository', 'Repository', 'text', { sug: ['ryanhelms/agentflow'], ph: 'this repository' }), T('branch', 'Branch', 'text', { sug: ['main', 'develop'] }), T('directory', 'Folder', 'text', { sug: ['tasks', 'docs/tasks'] }),
+      T('repository', 'Repository', 'text', { sug: ['Helms-AI/agentflow'], ph: 'this repository' }), T('branch', 'Branch', 'text', { sug: ['main', 'develop'] }), T('directory', 'Folder', 'text', { sug: ['tasks', 'docs/tasks'] }),
       T('publication', 'Publish by', 'select', { opts: ['pull-request', 'push'], def: 'pull-request' }), T('scope', 'Scope', 'text', { def: 'default' })] },
     none: { name: 'Off', f: [] } } },
   { id: 'knowledge_base', name: 'Knowledge', desc: 'Documents agents search before they start.', def: 'none', steps: ['start'], prov: {
     confluence: { name: 'Confluence', f: [T('site', 'Site', 'text', { req: true, ...HTTPS }), T('publish_spaces', 'Spaces to publish to', 'chips', { sug: ['ENG', 'PLAT'] })] },
     repository: { name: 'Files in a repository', sn: 'Repository files', f: [
-      T('repository', 'Repository', 'text', { sug: ['ryanhelms/agentflow'], ph: 'this repository' }), T('branch', 'Branch', 'text', { sug: ['main', 'develop'] }), T('directory', 'Folder', 'text', { def: 'docs', sug: ['docs', 'docs/knowledge'] }),
+      T('repository', 'Repository', 'text', { sug: ['Helms-AI/agentflow'], ph: 'this repository' }), T('branch', 'Branch', 'text', { sug: ['main', 'develop'] }), T('directory', 'Folder', 'text', { def: 'docs', sug: ['docs', 'docs/knowledge'] }),
       T('publication', 'Publish by', 'select', { opts: ['pull-request', 'push'], def: 'pull-request' }), T('format', 'Format', 'select', { opts: ['okf', 'legacy'], def: 'okf', adv: true })] },
     filesystem: { name: 'Files on disk', f: [T('root', 'Folder', 'text', { def: 'docs' }), T('format', 'Format', 'select', { opts: ['okf', 'legacy'], def: 'okf' })] },
     'github-wiki': { name: 'GitHub Wiki', f: [T('repository', 'Repository', 'text', { ph: 'this repository' })] },
@@ -148,7 +148,7 @@ const JOBS: Job[] = [
 ];
 
 export const BASE: Values = {
-  'task_management/provider': 'github-issues', 'task_management/settings/repository': 'ryanhelms/agentflow',
+  'task_management/provider': 'github-issues', 'task_management/settings/repository': 'Helms-AI/agentflow',
   'task_management/settings/transitions/pr.merged': 'closed', 'task_management/settings/transitions/#done': 'none',
   'knowledge_base/provider': 'repository', 'knowledge_base/settings/directory': 'docs/knowledge', 'knowledge_base/settings/publication': 'pull-request',
   'code_hosting/provider': 'auto', 'devops/checks/provider': 'github', 'devops/releases/provider': 'github', 'devops/deployments/provider': 'github',

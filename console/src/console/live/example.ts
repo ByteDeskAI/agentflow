@@ -6,10 +6,10 @@
 import type { LiveStates, LoadedState } from '../host';
 
 export const EXAMPLE_LOADED: LoadedState = {
-  root: '/Users/example/agentflow', repository: 'ryanhelms/agentflow', version: '0.69.0', pin: 'v0.69.0',
+  root: '/Users/example/agentflow', repository: 'Helms-AI/agentflow', version: '0.69.0', pin: 'v0.69.0',
   branch: 'develop', head: 'a1b2c3d4e5f60718', dirty: true, dirty_count: 2,
   attention: [
-    { title: 'Pull request #241 is waiting for review', detail: 'feat(482): add lane layout · ryanhelms/agentflow', url: 'https://github.com/ryanhelms/agentflow/pull/241' },
+    { title: 'Pull request #241 is waiting for review', detail: 'feat(482): add lane layout · Helms-AI/agentflow', url: 'https://github.com/Helms-AI/agentflow/pull/241' },
     { title: 'Checks failed on #240', detail: 'convention · 1 commit message refused' },
   ],
   config: { problems: [], files: [{ path: '.agentflow/config.yml', kind: 'Repository', editable: true, content: 'worktree:\n  base: develop\n', digest: 'example-revision' }], providers: { roles: [
@@ -24,13 +24,13 @@ const base = { branch: 'develop', head: 'a1b2c3d', oid: 'a1b2c3d4e5f60718293a4b5
 const OVERVIEW = [
   base,
   { ...base, staged: 1, unstaged: 1 },
-  { ...base, branch: 'feat/482-flow-editor', head: 'c4d5e6f', oid: 'c4d5e6f708192a3b4c5d6e7f8091a2b3c4d5e6f7', upstream: { name: 'origin/feat/482-flow-editor', ahead: 1, behind: 0 }, changed: 0, staged: 0, unstaged: 0, task: 'ryanhelms/agentflow#482' },
+  { ...base, branch: 'feat/482-flow-editor', head: 'c4d5e6f', oid: 'c4d5e6f708192a3b4c5d6e7f8091a2b3c4d5e6f7', upstream: { name: 'origin/feat/482-flow-editor', ahead: 1, behind: 0 }, changed: 0, staged: 0, unstaged: 0, task: 'Helms-AI/agentflow#482' },
   { ...base, branch: 'feat/482-flow-editor', head: 'c4d5e6f', upstream: { name: 'origin/feat/482-flow-editor', ahead: 1, behind: 2 }, changed: 0, staged: 0, unstaged: 0, operation: 'rebase' },
   { ...base, changed: 1, staged: 0, unstaged: 0, untracked: 1, config: { valid: false, problems: ['commit.types must be a list'] } },
 ];
 
 const at = (ms: number) => new Date(Date.now() + ms).toISOString();
-const pull = (number: number, title: string, extra: Record<string, unknown>) => ({ number, title, url: 'https://github.com/ryanhelms/agentflow/pull/' + number, state: 'open', draft: false, head_ref: 'feat/' + number, base_ref: 'develop', author: 'ryanhelms', ...extra });
+const pull = (number: number, title: string, extra: Record<string, unknown>) => ({ number, title, url: 'https://github.com/Helms-AI/agentflow/pull/' + number, state: 'open', draft: false, head_ref: 'feat/' + number, base_ref: 'develop', author: 'ryanhelms', ...extra });
 
 /** The "activity" state: pull requests, issues, recent commits and stopped hooks. */
 const activity = (n: number) => ({
@@ -39,7 +39,7 @@ const activity = (n: number) => ({
     pull(240, 'fix(479): keep the base lane next to work', { ci: 'failure', failed: ['convention'], merge_state: 'blocked' }),
     pull(242, 'docs: describe the flow editor', { draft: true, depends_on: 241, base_ref: 'feat/241' }),
   ],
-  issues: [{ number: 482, title: 'Flow editor', url: 'https://github.com/ryanhelms/agentflow/issues/482', state: 'open', labels: ['console'], assignees: ['ryanhelms'], worktree: 'main' }],
+  issues: [{ number: 482, title: 'Flow editor', url: 'https://github.com/Helms-AI/agentflow/issues/482', state: 'open', labels: ['console'], assignees: ['ryanhelms'], worktree: 'main' }],
   recent: [
     ...(n % 2 ? [{ event_id: 'c' + n, type: 'commit.created', time: at(-5000), worktree: 'main', commit: { oid: '5e6f7a8b9c0d', branch: 'feat/482-flow-editor', subject: 'feat(482): add lane layout', type: 'feat', scope: '482' } }] : []),
     { event_id: 'c0', type: 'commit.created', time: at(-900000), worktree: 'main', commit: { oid: '9f8e7d6c5b4a', branch: 'develop', subject: 'fix(479): keep base lane next to work', type: 'fix', scope: '479' } },
@@ -63,17 +63,17 @@ const stepOf = (id: string, type: string, state: string, ms: number, code?: stri
 const timeline = (n: number) => {
   const step = n % 4;
   const push = {
-    id: 'op_' + '4'.repeat(32), operation: 'push', action: 'push', class: 'remote', client: 'claude-code', worktree: 'main', subject: 'Push feat/482-flow-editor', task: 'ryanhelms/agentflow#482', branch: 'feat/482-flow-editor',
+    id: 'op_' + '4'.repeat(32), operation: 'push', action: 'push', class: 'remote', client: 'claude-code', worktree: 'main', subject: 'Push feat/482-flow-editor', task: 'Helms-AI/agentflow#482', branch: 'feat/482-flow-editor',
     state: step === 0 ? 'awaiting_approval' : step === 1 ? 'approved' : 'applied', started: ASKED, updated: at(-1000),
     ...(step < 2 ? { approval: { state: step ? 'approved' : 'pending', expires_at: DUE } } : {}),
     steps: [stepOf('p1', 'op.requested', 'requested', -60000), stepOf('p2', 'op.awaiting_approval', 'awaiting_approval', -59000), ...(step > 0 ? [stepOf('p3', 'approval.resolved', 'approved', -20000)] : []), ...(step > 1 ? [stepOf('p4', 'op.applied', 'applied', -5000)] : [])],
-    links: step > 1 ? [{ kind: 'branch', id: 'feat/482-flow-editor', url: 'https://github.com/ryanhelms/agentflow/tree/feat/482-flow-editor' }] : [],
+    links: step > 1 ? [{ kind: 'branch', id: 'feat/482-flow-editor', url: 'https://github.com/Helms-AI/agentflow/tree/feat/482-flow-editor' }] : [],
   };
   return { operations: [
     push,
     { id: 'op-commit', operation: 'commit', action: 'commit', class: 'local', client: 'cli', worktree: 'main', subject: 'feat(482): add lane layout', state: 'applied', started: at(-900000), updated: at(-899000),
       steps: [stepOf('c1', 'op.requested', 'requested', -900000), stepOf('c2', 'op.applied', 'applied', -899000)],
-      links: [{ kind: 'commit', id: '5e6f7a8b9c0d1e2f3a4b', url: 'https://github.com/ryanhelms/agentflow/commit/5e6f7a8b9c0d1e2f3a4b' }, { kind: 'task', id: 'ryanhelms/agentflow#482', url: 'https://github.com/ryanhelms/agentflow/issues/482' }],
+      links: [{ kind: 'commit', id: '5e6f7a8b9c0d1e2f3a4b', url: 'https://github.com/Helms-AI/agentflow/commit/5e6f7a8b9c0d1e2f3a4b' }, { kind: 'task', id: 'Helms-AI/agentflow#482', url: 'https://github.com/Helms-AI/agentflow/issues/482' }],
       annotations: [{ event_id: 'a1', plugin: 'linear-tasks', level: 'info', text: 'Moved the task to In Review.', time: at(-898000) }] },
     { id: 'op-pr', operation: 'pr.open', action: 'pr_open_draft', class: 'remote', client: 'codex', worktree: 'docs', subject: 'Open the docs pull request', state: 'failed', code: 'operation_changed', started: at(-1800000), updated: at(-1799000),
       steps: [stepOf('f1', 'op.requested', 'requested', -1800000), stepOf('f2', 'op.failed', 'failed', -1799000, 'operation_changed')] },

@@ -9,8 +9,8 @@ import (
 	"os"
 	"sync"
 
-	"github.com/ryanhelms/agentflow/internal/bus"
-	"github.com/ryanhelms/agentflow/internal/notifysock"
+	"github.com/Helms-AI/agentflow/internal/bus"
+	"github.com/Helms-AI/agentflow/internal/notifysock"
 )
 
 // The daemon's notify socket (ADR, "Phase 2, Local socket"): CLI, MCP and

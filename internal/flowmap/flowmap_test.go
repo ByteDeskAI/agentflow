@@ -54,8 +54,8 @@ func TestResolve(t *testing.T) {
 }
 
 func TestParseRef(t *testing.T) {
-	r, remote := ParseRef("ryanhelms/agentflow@v0:flow-map.yml")
-	if !remote || r.Repo != "ryanhelms/agentflow" || r.Ref != "v0" || r.Path != "flow-map.yml" {
+	r, remote := ParseRef("Helms-AI/agentflow@v0:flow-map.yml")
+	if !remote || r.Repo != "Helms-AI/agentflow" || r.Ref != "v0" || r.Path != "flow-map.yml" {
 		t.Errorf("got %+v", r)
 	}
 	if _, remote := ParseRef("flow-map.yml"); remote {

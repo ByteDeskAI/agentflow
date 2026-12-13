@@ -7,7 +7,7 @@ import (
 	"strings"
 	"unicode/utf8"
 
-	"github.com/ryanhelms/agentflow/internal/provider"
+	"github.com/Helms-AI/agentflow/internal/provider"
 )
 
 const templatePrefix = "<!-- agentflow:github-issues:template:v1:"

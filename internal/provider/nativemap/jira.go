@@ -7,8 +7,8 @@ import (
 	"regexp"
 	"strings"
 
-	"github.com/ryanhelms/agentflow/internal/atlassian"
-	"github.com/ryanhelms/agentflow/internal/provider"
+	"github.com/Helms-AI/agentflow/internal/atlassian"
+	"github.com/Helms-AI/agentflow/internal/provider"
 )
 
 var jiraIssueKey = regexp.MustCompile(`^[A-Za-z][A-Za-z0-9_-]*-[0-9]+$`)

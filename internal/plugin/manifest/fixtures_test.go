@@ -8,7 +8,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/ryanhelms/agentflow/internal/plugin/manifest"
+	"github.com/Helms-AI/agentflow/internal/plugin/manifest"
 )
 
 // ciNotify is the declarative sample of the ADR.

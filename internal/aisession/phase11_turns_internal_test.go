@@ -10,8 +10,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/ryanhelms/agentflow/internal/acp"
-	"github.com/ryanhelms/agentflow/internal/jsonrpc"
+	"github.com/Helms-AI/agentflow/internal/acp"
+	"github.com/Helms-AI/agentflow/internal/jsonrpc"
 )
 
 // Phase 11 (ADR "Phase 11", lane 11.5): A.1 to A.3, inside the package.

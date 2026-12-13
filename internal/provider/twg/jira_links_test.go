@@ -3,7 +3,7 @@ package twg
 import (
 	"testing"
 
-	"github.com/ryanhelms/agentflow/internal/provider"
+	"github.com/Helms-AI/agentflow/internal/provider"
 )
 
 func TestJiraGetWithRemoteLinks(t *testing.T) {

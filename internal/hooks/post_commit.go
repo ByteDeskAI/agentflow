@@ -6,9 +6,9 @@ import (
 	"strings"
 	"time"
 
-	"github.com/ryanhelms/agentflow/internal/bus"
-	"github.com/ryanhelms/agentflow/internal/commit"
-	"github.com/ryanhelms/agentflow/internal/gitx"
+	"github.com/Helms-AI/agentflow/internal/bus"
+	"github.com/Helms-AI/agentflow/internal/commit"
+	"github.com/Helms-AI/agentflow/internal/gitx"
 )
 
 // PostCommit is the git post-commit hook (`agentflow hook post-commit`). It

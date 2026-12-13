@@ -5,7 +5,7 @@ import (
 	"encoding/json"
 	"time"
 
-	"github.com/ryanhelms/agentflow/internal/bus"
+	"github.com/Helms-AI/agentflow/internal/bus"
 )
 
 // Event stream contract (ADR event-driven-platform, "SSE wire format").

@@ -6,7 +6,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/ryanhelms/agentflow/internal/settings"
+	"github.com/Helms-AI/agentflow/internal/settings"
 )
 
 func (f *fixture) writeRepo(t *testing.T, extra string) {

@@ -3,7 +3,7 @@ package app
 import (
 	"context"
 
-	"github.com/ryanhelms/agentflow/internal/aisession"
+	"github.com/Helms-AI/agentflow/internal/aisession"
 )
 
 // The console Assistant's chat (ADR "Assistant keeps its memory"). These are

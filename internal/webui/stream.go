@@ -11,8 +11,8 @@ import (
 	"sync"
 	"time"
 
-	"github.com/ryanhelms/agentflow/internal/bus"
-	"github.com/ryanhelms/agentflow/internal/bus/store"
+	"github.com/Helms-AI/agentflow/internal/bus"
+	"github.com/Helms-AI/agentflow/internal/bus/store"
 )
 
 // streamHeartbeat is StreamHeartbeat; tests shorten it.

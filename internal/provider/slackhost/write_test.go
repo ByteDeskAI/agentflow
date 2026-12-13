@@ -16,9 +16,9 @@ import (
 	"sync"
 	"testing"
 
-	"github.com/ryanhelms/agentflow/internal/app"
-	"github.com/ryanhelms/agentflow/internal/provider/native"
-	"github.com/ryanhelms/agentflow/internal/provider/slackoauth"
+	"github.com/Helms-AI/agentflow/internal/app"
+	"github.com/Helms-AI/agentflow/internal/provider/native"
+	"github.com/Helms-AI/agentflow/internal/provider/slackoauth"
 )
 
 const (

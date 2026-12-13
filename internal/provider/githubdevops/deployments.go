@@ -8,8 +8,8 @@ import (
 	"net/url"
 	"strconv"
 
-	"github.com/ryanhelms/agentflow/internal/gh"
-	"github.com/ryanhelms/agentflow/internal/provider"
+	"github.com/Helms-AI/agentflow/internal/gh"
+	"github.com/Helms-AI/agentflow/internal/provider"
 )
 
 // Deployments lists deployments and their latest status in GitHub's order.

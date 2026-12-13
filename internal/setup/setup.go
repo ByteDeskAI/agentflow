@@ -15,10 +15,10 @@ import (
 	"reflect"
 	"strings"
 
-	"github.com/ryanhelms/agentflow/adapters"
-	"github.com/ryanhelms/agentflow/internal/gitx"
-	"github.com/ryanhelms/agentflow/internal/version"
-	"github.com/ryanhelms/agentflow/templates"
+	"github.com/Helms-AI/agentflow/adapters"
+	"github.com/Helms-AI/agentflow/internal/gitx"
+	"github.com/Helms-AI/agentflow/internal/version"
+	"github.com/Helms-AI/agentflow/templates"
 )
 
 // Result lists what a setup step did.

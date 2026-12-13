@@ -8,28 +8,28 @@ x-agentflow-ref:
   id: event-driven-platform
 x-agentflow-links:
     - title: "Phase 1 contract: event bus, store and SSE ADR"
-      url: https://github.com/ryanhelms/agentflow/issues/14
+      url: https://github.com/Helms-AI/agentflow/issues/14
       ref: null
     - title: "Phase 2 contract: approvals, hooks, GitHub and reload events"
-      url: https://github.com/ryanhelms/agentflow/issues/32
+      url: https://github.com/Helms-AI/agentflow/issues/32
       ref: null
     - title: "Phase 3 contract: command registry, Invoker and op events"
-      url: https://github.com/ryanhelms/agentflow/issues/52
+      url: https://github.com/Helms-AI/agentflow/issues/52
       ref: null
     - title: "Phase 4 contract: settings change sets, preview, save and undo"
-      url: https://github.com/ryanhelms/agentflow/issues/68
+      url: https://github.com/Helms-AI/agentflow/issues/68
       ref: null
     - title: "Phase 5 contract: plugin manifest, JSON-RPC and plugin host"
-      url: https://github.com/ryanhelms/agentflow/issues/77
+      url: https://github.com/Helms-AI/agentflow/issues/77
       ref: null
     - title: "Phase 6 contract: harness registry, probes and detection states"
-      url: https://github.com/ryanhelms/agentflow/issues/97
+      url: https://github.com/Helms-AI/agentflow/issues/97
       ref: null
     - title: "Phase 7 contract: ACP sessions, permission chain and AI panel"
-      url: https://github.com/ryanhelms/agentflow/issues/121
+      url: https://github.com/Helms-AI/agentflow/issues/121
       ref: null
     - title: "Phase 8 contract: AI drafts in the delivery loop"
-      url: https://github.com/ryanhelms/agentflow/issues/151
+      url: https://github.com/Helms-AI/agentflow/issues/151
       ref: null
 ---
 # Event bus, message store and event stream
@@ -4753,10 +4753,10 @@ import (
     "encoding/json"
     "time"
 
-    "github.com/ryanhelms/agentflow/internal/aisession"
-    "github.com/ryanhelms/agentflow/internal/app"
-    "github.com/ryanhelms/agentflow/internal/config"
-    "github.com/ryanhelms/agentflow/internal/tasktemplate"
+    "github.com/Helms-AI/agentflow/internal/aisession"
+    "github.com/Helms-AI/agentflow/internal/app"
+    "github.com/Helms-AI/agentflow/internal/config"
+    "github.com/Helms-AI/agentflow/internal/tasktemplate"
 )
 
 // FeatureID names a feature: the ai.features.<id> key, the ai draft

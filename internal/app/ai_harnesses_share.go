@@ -12,9 +12,9 @@ import (
 	"strings"
 	"unicode"
 
-	"github.com/ryanhelms/agentflow/internal/aisession"
-	"github.com/ryanhelms/agentflow/internal/harness"
-	"github.com/ryanhelms/agentflow/internal/harness/harnessdef"
+	"github.com/Helms-AI/agentflow/internal/aisession"
+	"github.com/Helms-AI/agentflow/internal/harness"
+	"github.com/Helms-AI/agentflow/internal/harness/harnessdef"
 )
 
 // Sharing a harness definition (ADR "Phase 10B harness sharing"). The file

@@ -7,7 +7,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/ryanhelms/agentflow/internal/bus"
+	"github.com/Helms-AI/agentflow/internal/bus"
 )
 
 // events publishes a session's ai.session.* events through Options.Emit.

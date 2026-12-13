@@ -8,7 +8,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/ryanhelms/agentflow/internal/ai"
+	"github.com/Helms-AI/agentflow/internal/ai"
 )
 
 // TestReviewReplyMovedSecret: a thread on the file a secret was moved to

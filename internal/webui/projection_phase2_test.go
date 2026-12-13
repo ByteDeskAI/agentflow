@@ -15,12 +15,12 @@ import (
 	"testing"
 	"time"
 
-	"github.com/ryanhelms/agentflow/internal/bus"
-	"github.com/ryanhelms/agentflow/internal/bus/store"
-	"github.com/ryanhelms/agentflow/internal/bus/store/storetest"
-	"github.com/ryanhelms/agentflow/internal/gitx"
-	"github.com/ryanhelms/agentflow/internal/watch"
-	"github.com/ryanhelms/agentflow/internal/worktree"
+	"github.com/Helms-AI/agentflow/internal/bus"
+	"github.com/Helms-AI/agentflow/internal/bus/store"
+	"github.com/Helms-AI/agentflow/internal/bus/store/storetest"
+	"github.com/Helms-AI/agentflow/internal/gitx"
+	"github.com/Helms-AI/agentflow/internal/watch"
+	"github.com/Helms-AI/agentflow/internal/worktree"
 )
 
 // quietWatcher publishes nothing, so tests see only the events they send.
@@ -266,7 +266,7 @@ func TestActivityProjection(t *testing.T) {
 	if err := os.MkdirAll(filepath.Join(c.dir, ".agentflow"), 0o755); err != nil {
 		t.Fatal(err)
 	}
-	if err := os.WriteFile(filepath.Join(c.dir, filepath.FromSlash(worktree.RecordFile)), []byte("issue: ryanhelms/agentflow#36\nbranch: feat-x\n"), 0o600); err != nil {
+	if err := os.WriteFile(filepath.Join(c.dir, filepath.FromSlash(worktree.RecordFile)), []byte("issue: Helms-AI/agentflow#36\nbranch: feat-x\n"), 0o600); err != nil {
 		t.Fatal(err)
 	}
 	p := c.projection(t, ProjectionActivity)

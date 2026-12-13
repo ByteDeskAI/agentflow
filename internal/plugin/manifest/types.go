@@ -5,8 +5,8 @@ import (
 	"errors"
 	"time"
 
-	"github.com/ryanhelms/agentflow/internal/bus"
-	"github.com/ryanhelms/agentflow/internal/config"
+	"github.com/Helms-AI/agentflow/internal/bus"
+	"github.com/Helms-AI/agentflow/internal/config"
 )
 
 // FileName is the manifest's name in a plugin directory. A declarative

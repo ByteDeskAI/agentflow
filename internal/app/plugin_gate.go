@@ -1,6 +1,6 @@
 package app
 
-import "github.com/ryanhelms/agentflow/internal/config"
+import "github.com/Helms-AI/agentflow/internal/config"
 
 // WithAutonomyCeiling returns a copy of a whose gate caps every resolved
 // autonomy level at ceiling (policy.Gate.WithCeiling). The plugin host

@@ -11,8 +11,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/ryanhelms/agentflow/internal/plugin/install"
-	"github.com/ryanhelms/agentflow/internal/plugin/manifest"
+	"github.com/Helms-AI/agentflow/internal/plugin/install"
+	"github.com/Helms-AI/agentflow/internal/plugin/manifest"
 )
 
 const ciNotify = `schema: 1

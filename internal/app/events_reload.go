@@ -14,8 +14,8 @@ import (
 	"sync"
 	"time"
 
-	"github.com/ryanhelms/agentflow/internal/bus"
-	"github.com/ryanhelms/agentflow/internal/config"
+	"github.com/Helms-AI/agentflow/internal/bus"
+	"github.com/Helms-AI/agentflow/internal/config"
 )
 
 // MCP configuration reload (lane 2.6). The contract is in the ADR, section

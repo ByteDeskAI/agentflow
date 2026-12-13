@@ -8,7 +8,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/ryanhelms/agentflow/internal/watch"
+	"github.com/Helms-AI/agentflow/internal/watch"
 )
 
 func conditionalClient(t *testing.T, h http.Handler) *Client {

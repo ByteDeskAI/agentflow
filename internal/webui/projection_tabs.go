@@ -6,7 +6,7 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/ryanhelms/agentflow/internal/bus"
+	"github.com/Helms-AI/agentflow/internal/bus"
 )
 
 // tabsProjection keeps one TabsState per worktree, read from the clone's

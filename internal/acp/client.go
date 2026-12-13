@@ -7,7 +7,7 @@ import (
 	"errors"
 	"sync"
 
-	"github.com/ryanhelms/agentflow/internal/jsonrpc"
+	"github.com/Helms-AI/agentflow/internal/jsonrpc"
 )
 
 // errCancelRequest is the cause of a held request's context when the

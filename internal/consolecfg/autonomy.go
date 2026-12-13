@@ -10,8 +10,8 @@ import (
 	"strconv"
 	"time"
 
-	"github.com/ryanhelms/agentflow/internal/app"
-	"github.com/ryanhelms/agentflow/internal/config"
+	"github.com/Helms-AI/agentflow/internal/app"
+	"github.com/Helms-AI/agentflow/internal/config"
 	"gopkg.in/yaml.v3"
 )
 

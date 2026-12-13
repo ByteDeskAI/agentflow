@@ -13,10 +13,10 @@ import (
 	"strings"
 	"time"
 
-	"github.com/ryanhelms/agentflow/internal/bus"
-	"github.com/ryanhelms/agentflow/internal/plugin/install"
-	"github.com/ryanhelms/agentflow/internal/plugin/manifest"
-	"github.com/ryanhelms/agentflow/internal/policy"
+	"github.com/Helms-AI/agentflow/internal/bus"
+	"github.com/Helms-AI/agentflow/internal/plugin/install"
+	"github.com/Helms-AI/agentflow/internal/plugin/manifest"
+	"github.com/Helms-AI/agentflow/internal/policy"
 )
 
 // PluginInstallAction is the autonomy action of plugin add and plugin remove.

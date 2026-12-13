@@ -8,8 +8,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/ryanhelms/agentflow/internal/bus"
-	"github.com/ryanhelms/agentflow/internal/bus/store/storetest"
+	"github.com/Helms-AI/agentflow/internal/bus"
+	"github.com/Helms-AI/agentflow/internal/bus/store/storetest"
 )
 
 // consoleTopics are the stream topics the console had before plugins. The

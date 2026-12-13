@@ -7,7 +7,7 @@ import (
 	"flag"
 	"strings"
 
-	"github.com/ryanhelms/agentflow/internal/app"
+	"github.com/Helms-AI/agentflow/internal/app"
 )
 
 func runNotify(ctx context.Context, args []string) error {

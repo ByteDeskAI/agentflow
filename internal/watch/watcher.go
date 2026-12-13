@@ -11,7 +11,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/ryanhelms/agentflow/internal/bus"
+	"github.com/Helms-AI/agentflow/internal/bus"
 )
 
 // EnvMode is the environment variable that forces a mode: AGENTFLOW_WATCH=poll

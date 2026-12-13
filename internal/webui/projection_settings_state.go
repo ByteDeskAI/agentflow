@@ -1,6 +1,6 @@
 package webui
 
-import "github.com/ryanhelms/agentflow/internal/settings"
+import "github.com/Helms-AI/agentflow/internal/settings"
 
 // Phase 4 settings projection state (lane 4.2 builds the projection, lane
 // 4.3 draws it). The contract is in the ADR, section "Phase 4 settings

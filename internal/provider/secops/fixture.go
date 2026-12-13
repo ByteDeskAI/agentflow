@@ -8,7 +8,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/ryanhelms/agentflow/internal/provider"
+	"github.com/Helms-AI/agentflow/internal/provider"
 )
 
 // FixtureIncidents serves a fixed set of incidents from an in-memory fixture.

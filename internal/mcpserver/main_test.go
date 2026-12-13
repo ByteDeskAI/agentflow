@@ -4,8 +4,8 @@ import (
 	"os"
 	"testing"
 
-	"github.com/ryanhelms/agentflow/internal/app"
-	"github.com/ryanhelms/agentflow/internal/config"
+	"github.com/Helms-AI/agentflow/internal/app"
+	"github.com/Helms-AI/agentflow/internal/config"
 )
 
 // No test reads the user's own boundary allowances or commit identity.

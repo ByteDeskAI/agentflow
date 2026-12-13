@@ -14,7 +14,7 @@ in a terminal or by an AI agent in Claude Code, Codex, Grok, Cursor, Copilot or 
 | **Owner** | Ryan Helms |
 | **Architecture** | [docs/artifact/agentflow-delivery-loop.html](docs/artifact/agentflow-delivery-loop.html): architecture and rollout plan |
 | **Support** | Open an issue in this repo · security issues: see [SECURITY.md](SECURITY.md) |
-| **Current release** | <!-- agentflow:version -->`v0.74.1`<!-- /agentflow:version --> · [CHANGELOG.md](CHANGELOG.md) · [all releases](https://github.com/ryanhelms/agentflow/releases) |
+| **Current release** | <!-- agentflow:version -->`v0.74.1`<!-- /agentflow:version --> · [CHANGELOG.md](CHANGELOG.md) · [all releases](https://github.com/Helms-AI/agentflow/releases) |
 
 ---
 

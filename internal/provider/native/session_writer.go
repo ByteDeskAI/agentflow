@@ -15,8 +15,8 @@ import (
 	"sync"
 	"time"
 
+	"github.com/Helms-AI/agentflow/internal/config"
 	"github.com/google/jsonschema-go/jsonschema"
-	"github.com/ryanhelms/agentflow/internal/config"
 )
 
 const (

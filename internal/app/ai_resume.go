@@ -3,7 +3,7 @@ package app
 import (
 	"context"
 
-	"github.com/ryanhelms/agentflow/internal/aisession"
+	"github.com/Helms-AI/agentflow/internal/aisession"
 )
 
 // ai resume (ADR "Phase 10A resume"): continue an ended ai run session of

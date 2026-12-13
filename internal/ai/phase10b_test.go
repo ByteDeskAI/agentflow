@@ -6,7 +6,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/ryanhelms/agentflow/internal/ai"
+	"github.com/Helms-AI/agentflow/internal/ai"
 )
 
 // The phase 10B inputs belong to their own features.

@@ -8,7 +8,7 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/ryanhelms/agentflow/internal/version"
+	"github.com/Helms-AI/agentflow/internal/version"
 )
 
 // CallerWorkflow is the workflow `agentflow init` writes; its Helms-AI/agentflow references

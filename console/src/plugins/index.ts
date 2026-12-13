@@ -6,7 +6,7 @@ import { gitlabCi, jiraFields, linearTasks } from './declarative';
 import { ownersLens } from './ownersLens';
 import { releaseCalendar } from './releaseCalendar';
 
-const SRC = 'ryanhelms/agentflow-marketplace';
+const SRC = 'Helms-AI/agentflow-marketplace';
 export const LISTING: Manifest[] = [
   { id: 'agentflow-developer', ver: '0.3.1', kind: 'process', src: SRC, hash: 'sha256:9f2c…41ab', desc: 'Reports CI steps agentflow cannot read and tracks the issues.', perm: ['Runs as you', 'Creates GitHub issues'], adds: ['Worker: learning queue', 'Panel: Learning'], part: developer },
   { id: 'linear-tasks', ver: '1.2.0', kind: 'declarative', src: SRC, hash: 'sha256:17d0…c3e8', desc: 'Adds Linear as a task provider.', perm: ['Network: api.linear.app'], adds: ['Provider: Tasks, Linear'], part: linearTasks },

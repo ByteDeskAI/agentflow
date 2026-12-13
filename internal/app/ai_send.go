@@ -4,7 +4,7 @@ import (
 	"context"
 	"errors"
 
-	"github.com/ryanhelms/agentflow/internal/aisession"
+	"github.com/Helms-AI/agentflow/internal/aisession"
 )
 
 // ai send (ADR "Phase 10A follow-up turns", "Phase 10A commands and

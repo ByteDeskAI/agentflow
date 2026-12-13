@@ -4,7 +4,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/ryanhelms/agentflow/internal/config"
+	"github.com/Helms-AI/agentflow/internal/config"
 )
 
 // AIWindowSource is the AutonomyDecision.WindowSource of a window the

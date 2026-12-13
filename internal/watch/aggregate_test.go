@@ -6,7 +6,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/ryanhelms/agentflow/internal/watch"
+	"github.com/Helms-AI/agentflow/internal/watch"
 )
 
 func TestAggregatorQuietAndMaxDelay(t *testing.T) {

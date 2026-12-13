@@ -6,7 +6,7 @@ import (
 	"strings"
 	"unicode"
 
-	"github.com/ryanhelms/agentflow/internal/tasktemplate"
+	"github.com/Helms-AI/agentflow/internal/tasktemplate"
 )
 
 // TaskTemplateSettings applies to task management independently of the provider.

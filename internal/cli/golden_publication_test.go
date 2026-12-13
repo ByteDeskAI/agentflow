@@ -8,7 +8,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/ryanhelms/agentflow/internal/goldentest"
+	"github.com/Helms-AI/agentflow/internal/goldentest"
 )
 
 // goldenPublicationRepo is a repository on branch feature/pr with a GitHub

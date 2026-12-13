@@ -3,8 +3,8 @@ package settings_test
 import (
 	"testing"
 
-	"github.com/ryanhelms/agentflow/internal/app"
-	"github.com/ryanhelms/agentflow/internal/settings"
+	"github.com/Helms-AI/agentflow/internal/app"
+	"github.com/Helms-AI/agentflow/internal/settings"
 )
 
 // Turning CI job log tails on, or setting CI triage's harness, loosens: under

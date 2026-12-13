@@ -11,8 +11,8 @@ import (
 	"regexp"
 	"strings"
 
-	"github.com/ryanhelms/agentflow/internal/managedmcp"
-	"github.com/ryanhelms/agentflow/internal/provision"
+	"github.com/Helms-AI/agentflow/internal/managedmcp"
+	"github.com/Helms-AI/agentflow/internal/provision"
 )
 
 // RegisterCompanion changes just the reserved key reviewed by the user.

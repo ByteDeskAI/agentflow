@@ -18,7 +18,7 @@ A Claude Code plugin in the `agentflow` marketplace (this repository). It provid
 To install it for yourself (Claude Code 2.1.275 or later):
 
 ```
-/plugin install agentflow --marketplace ryanhelms/agentflow
+/plugin install agentflow --marketplace Helms-AI/agentflow
 ```
 
 Repos turn it on for everyone in `.claude/settings.json` (written by `agentflow init`):
@@ -26,7 +26,7 @@ Repos turn it on for everyone in `.claude/settings.json` (written by `agentflow 
 ```json
 {
   "extraKnownMarketplaces": {
-    "agentflow": { "source": { "source": "github", "repo": "ryanhelms/agentflow" } }
+    "agentflow": { "source": { "source": "github", "repo": "Helms-AI/agentflow" } }
   },
   "enabledPlugins": { "agentflow@agentflow": true },
   "includeCoAuthoredBy": false

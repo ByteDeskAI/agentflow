@@ -8,7 +8,7 @@ import (
 	"io"
 	"testing"
 
-	"github.com/ryanhelms/agentflow/internal/jsonrpc"
+	"github.com/Helms-AI/agentflow/internal/jsonrpc"
 )
 
 // Pipe returns two connected Conns: a answers with ha, b with hb. Both are

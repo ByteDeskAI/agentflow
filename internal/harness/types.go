@@ -4,7 +4,7 @@ import (
 	"context"
 	"time"
 
-	"github.com/ryanhelms/agentflow/internal/harness/harnessdef"
+	"github.com/Helms-AI/agentflow/internal/harness/harnessdef"
 )
 
 // State is a harness's detection state ("Phase 6 detection states").

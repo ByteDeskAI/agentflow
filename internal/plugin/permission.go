@@ -10,9 +10,9 @@ import (
 	"strings"
 	"sync"
 
-	"github.com/ryanhelms/agentflow/internal/command"
-	"github.com/ryanhelms/agentflow/internal/config"
-	"github.com/ryanhelms/agentflow/internal/plugin/manifest"
+	"github.com/Helms-AI/agentflow/internal/command"
+	"github.com/Helms-AI/agentflow/internal/config"
+	"github.com/Helms-AI/agentflow/internal/plugin/manifest"
 )
 
 // MaxDenyMessage caps a permission rule's message.

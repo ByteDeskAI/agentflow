@@ -15,13 +15,13 @@ import (
 
 	"github.com/google/jsonschema-go/jsonschema"
 
-	"github.com/ryanhelms/agentflow/internal/aisession"
-	"github.com/ryanhelms/agentflow/internal/app"
-	"github.com/ryanhelms/agentflow/internal/bus"
-	"github.com/ryanhelms/agentflow/internal/command"
-	"github.com/ryanhelms/agentflow/internal/policy"
-	"github.com/ryanhelms/agentflow/internal/settings"
-	"github.com/ryanhelms/agentflow/internal/webui"
+	"github.com/Helms-AI/agentflow/internal/aisession"
+	"github.com/Helms-AI/agentflow/internal/app"
+	"github.com/Helms-AI/agentflow/internal/bus"
+	"github.com/Helms-AI/agentflow/internal/command"
+	"github.com/Helms-AI/agentflow/internal/policy"
+	"github.com/Helms-AI/agentflow/internal/settings"
+	"github.com/Helms-AI/agentflow/internal/webui"
 )
 
 // The settings commands (ADR, "Phase 4 commands"): config.fields,

@@ -10,8 +10,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/ryanhelms/agentflow/internal/boundary"
-	"github.com/ryanhelms/agentflow/internal/worktree"
+	"github.com/Helms-AI/agentflow/internal/boundary"
+	"github.com/Helms-AI/agentflow/internal/worktree"
 )
 
 // twoRepos makes a home repository (agent-commander, with a linked worktree)
@@ -21,7 +21,7 @@ func twoRepos(t *testing.T) (home, wt, other string) {
 	gitEnv(t)
 	root := t.TempDir()
 	home, wt, other = filepath.Join(root, "agent-commander"), filepath.Join(root, "wt"), filepath.Join(root, "agentflow")
-	for dir, slug := range map[string]string{home: "ryanhelms/agent-commander", other: "ryanhelms/agentflow"} {
+	for dir, slug := range map[string]string{home: "helms-ai/agent-commander", other: "helms-ai/agentflow"} {
 		if err := os.MkdirAll(dir, 0o755); err != nil {
 			t.Fatal(err)
 		}
@@ -60,16 +60,16 @@ func TestPreBashRepoBoundary(t *testing.T) {
 		want     int
 	}{
 		// the incident: coordinator_merge must not reach another repository
-		{"gh pr merge 5 -R ryanhelms/agentflow --squash", home, 2},
-		{"gh pr merge https://github.com/ryanhelms/agentflow/pull/5", home, 2},
+		{"gh pr merge 5 -R helms-ai/agentflow --squash", home, 2},
+		{"gh pr merge https://github.com/Helms-AI/agentflow/pull/5", home, 2},
 		{"git -C " + other + " commit --allow-empty -m 'feat: x'", home, 2},
 		{"cd " + other + " && git push origin issue-1", home, 2},
 		{"gh pr close 3", other, 2}, // the session's folder moved into another repository
 		// allowed
 		{"gh pr merge 5 --squash", home, 0},
-		{"gh pr merge 5 -R ryanhelms/agent-commander --squash", home, 0},
+		{"gh pr merge 5 -R helms-ai/agent-commander --squash", home, 0},
 		{"git -C " + other + " log --oneline", home, 0},
-		{"gh pr view 5 -R ryanhelms/agentflow", home, 0},
+		{"gh pr view 5 -R helms-ai/agentflow", home, 0},
 		{"git commit --allow-empty -m 'feat: add x'", wt, 0},
 		{"cd " + wt + " && git push origin issue-1", home, 0},
 	}
@@ -96,9 +96,9 @@ func TestMergeBaseUsesThePRRepository(t *testing.T) {
 	t.Cleanup(func() { MergeGH = worktree.ExecGH })
 	t.Setenv("GH_REPO", "")
 	for cmd, want := range map[string]string{
-		"gh pr merge 5 -R ryanhelms/agentflow --squash":    "pr view 5 --repo ryanhelms/agentflow --json baseRefName --jq .baseRefName",
-		"gh pr merge --repo=ryanhelms/agentflow 5":         "pr view 5 --repo ryanhelms/agentflow --json baseRefName --jq .baseRefName",
-		"GH_REPO=ryanhelms/agentflow gh pr merge 5":        "pr view 5 --repo ryanhelms/agentflow --json baseRefName --jq .baseRefName",
+		"gh pr merge 5 -R helms-ai/agentflow --squash":     "pr view 5 --repo helms-ai/agentflow --json baseRefName --jq .baseRefName",
+		"gh pr merge --repo=helms-ai/agentflow 5":          "pr view 5 --repo helms-ai/agentflow --json baseRefName --jq .baseRefName",
+		"GH_REPO=helms-ai/agentflow gh pr merge 5":         "pr view 5 --repo helms-ai/agentflow --json baseRefName --jq .baseRefName",
 		"gh pr merge https://github.com/o/r/pull/3 -R o/r": "pr view https://github.com/o/r/pull/3 --json baseRefName --jq .baseRefName",
 		"gh pr merge 12 --squash":                          "pr view 12 --json baseRefName --jq .baseRefName",
 	} {
@@ -135,11 +135,11 @@ func TestGitHooksRefuseOtherRepository(t *testing.T) {
 	}
 	// a push to a URL that is not one of the repository's remotes
 	stderr.Reset()
-	if got := exitCode(PrePush(t.Context(), strings.NewReader(push), &stderr, "https://github.com/ryanhelms/agentflow.git", "https://github.com/ryanhelms/agentflow.git")); got != 1 {
+	if got := exitCode(PrePush(t.Context(), strings.NewReader(push), &stderr, "https://github.com/helms-ai/agentflow.git", "https://github.com/helms-ai/agentflow.git")); got != 1 {
 		t.Errorf("push to another repository's URL: exit %d %s", got, stderr.String())
 	}
 	stderr.Reset()
-	if got := exitCode(PrePush(t.Context(), strings.NewReader(push), &stderr, "origin", "https://github.com/ryanhelms/agent-commander.git")); got != 0 {
+	if got := exitCode(PrePush(t.Context(), strings.NewReader(push), &stderr, "origin", "https://github.com/helms-ai/agent-commander.git")); got != 0 {
 		t.Errorf("push to origin: exit %d %s", got, stderr.String())
 	}
 }

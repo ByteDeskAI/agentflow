@@ -12,7 +12,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/ryanhelms/agentflow/internal/jsonrpc/jsonrpctest"
+	"github.com/Helms-AI/agentflow/internal/jsonrpc/jsonrpctest"
 )
 
 // The "serve-child" child mode is `agentflow ui --serve-child` for the

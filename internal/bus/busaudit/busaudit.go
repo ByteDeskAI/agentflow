@@ -6,8 +6,8 @@ package busaudit
 import (
 	"context"
 
-	"github.com/ryanhelms/agentflow/internal/bus"
-	"github.com/ryanhelms/agentflow/internal/policy"
+	"github.com/Helms-AI/agentflow/internal/bus"
+	"github.com/Helms-AI/agentflow/internal/policy"
 )
 
 // Result is the result recorded in the audit log for a published event.

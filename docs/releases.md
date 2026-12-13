@@ -115,7 +115,7 @@ Tag staging builds with the branch version:
 - uses: actions/checkout@v4
   with: { fetch-depth: 0 }
 - id: version
-  uses: ryanhelms/agentflow/actions/version@v0
+  uses: Helms-AI/agentflow/actions/version@v0
   with: { unit: api }
 - run: docker build -t ghcr.io/acme/api:${{ steps.version.outputs.version }} services/api
 ```
@@ -127,7 +127,7 @@ deploy-production:
   environment: production          # or production-hotfix for an approved hotfix
   runs-on: ubuntu-latest
   steps:
-    - uses: ryanhelms/agentflow/actions/release-guard@v0
+    - uses: Helms-AI/agentflow/actions/release-guard@v0
       with:
         environment: production
         ref: ${{ github.ref_name }}  # the release tag being deployed, e.g. api-v1.4.0

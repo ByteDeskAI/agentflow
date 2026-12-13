@@ -7,12 +7,12 @@ import (
 	"net/url"
 	"strings"
 
-	"github.com/ryanhelms/agentflow/internal/config"
-	"github.com/ryanhelms/agentflow/internal/gh"
-	"github.com/ryanhelms/agentflow/internal/gitx"
-	"github.com/ryanhelms/agentflow/internal/provider"
-	"github.com/ryanhelms/agentflow/internal/provider/githubwiki"
-	"github.com/ryanhelms/agentflow/internal/provider/repository"
+	"github.com/Helms-AI/agentflow/internal/config"
+	"github.com/Helms-AI/agentflow/internal/gh"
+	"github.com/Helms-AI/agentflow/internal/gitx"
+	"github.com/Helms-AI/agentflow/internal/provider"
+	"github.com/Helms-AI/agentflow/internal/provider/githubwiki"
+	"github.com/Helms-AI/agentflow/internal/provider/repository"
 )
 
 func (a *App) knowledgeWiki(ctx context.Context, beforeWrite func(base, target string) error) (*githubwiki.Knowledge, error) {

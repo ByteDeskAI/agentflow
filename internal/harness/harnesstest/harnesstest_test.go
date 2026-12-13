@@ -11,10 +11,10 @@ import (
 	"testing"
 	"time"
 
-	"github.com/ryanhelms/agentflow/internal/config"
-	"github.com/ryanhelms/agentflow/internal/harness/harnessdef"
-	"github.com/ryanhelms/agentflow/internal/harness/harnesstest"
-	"github.com/ryanhelms/agentflow/internal/jsonrpc"
+	"github.com/Helms-AI/agentflow/internal/config"
+	"github.com/Helms-AI/agentflow/internal/harness/harnessdef"
+	"github.com/Helms-AI/agentflow/internal/harness/harnesstest"
+	"github.com/Helms-AI/agentflow/internal/jsonrpc"
 )
 
 // fatalTB records a Fatalf instead of failing the real test.

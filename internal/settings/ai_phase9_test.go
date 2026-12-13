@@ -4,7 +4,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/ryanhelms/agentflow/internal/settings"
+	"github.com/Helms-AI/agentflow/internal/settings"
 )
 
 // The phase 9 keys loosen as the ADR's Loosens column says.

@@ -11,7 +11,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/ryanhelms/agentflow/internal/bus"
+	"github.com/Helms-AI/agentflow/internal/bus"
 )
 
 // maxSettingsRead bounds how much of one client settings file is hashed.

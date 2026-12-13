@@ -4,8 +4,8 @@ import (
 	"slices"
 	"testing"
 
-	"github.com/ryanhelms/agentflow/internal/app"
-	"github.com/ryanhelms/agentflow/internal/settings"
+	"github.com/Helms-AI/agentflow/internal/app"
+	"github.com/Helms-AI/agentflow/internal/settings"
 )
 
 // R36 (ADR "Phase 11 restrictive readings"): turning SecOps off is a

@@ -12,8 +12,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/ryanhelms/agentflow/internal/harness"
-	"github.com/ryanhelms/agentflow/internal/version"
+	"github.com/Helms-AI/agentflow/internal/harness"
+	"github.com/Helms-AI/agentflow/internal/version"
 )
 
 // The AI harness operations (ADR "Phase 6 commands"). Both are reads: they

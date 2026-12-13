@@ -6,9 +6,9 @@ import (
 	"fmt"
 	"slices"
 
+	"github.com/Helms-AI/agentflow/internal/provider/native"
 	"github.com/google/jsonschema-go/jsonschema"
 	"github.com/modelcontextprotocol/go-sdk/mcp"
-	"github.com/ryanhelms/agentflow/internal/provider/native"
 )
 
 type toolSchema struct {

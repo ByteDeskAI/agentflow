@@ -7,8 +7,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/ryanhelms/agentflow/internal/setup"
-	"github.com/ryanhelms/agentflow/templates"
+	"github.com/Helms-AI/agentflow/internal/setup"
+	"github.com/Helms-AI/agentflow/templates"
 )
 
 // `agentflow init --provider task_management=github-issues` saves the

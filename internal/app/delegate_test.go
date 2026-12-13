@@ -6,9 +6,9 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/ryanhelms/agentflow/internal/config"
-	"github.com/ryanhelms/agentflow/internal/delegate"
-	"github.com/ryanhelms/agentflow/internal/gitx"
+	"github.com/Helms-AI/agentflow/internal/config"
+	"github.com/Helms-AI/agentflow/internal/delegate"
+	"github.com/Helms-AI/agentflow/internal/gitx"
 )
 
 func TestDelegateStartsSessionAfterConfirmation(t *testing.T) {
@@ -32,7 +32,7 @@ func TestDelegateStartsSessionAfterConfirmation(t *testing.T) {
 	delegate.LookPath = func(string) (string, error) { return "tmux", nil }
 	t.Cleanup(func() { delegate.Run, delegate.LookPath = oldRun, oldLook })
 
-	req := delegate.Request{Repo: "ryanhelms/agentflow", Task: "merge PR 7 once checks pass", Agent: "claude"}
+	req := delegate.Request{Repo: "Helms-AI/agentflow", Task: "merge PR 7 once checks pass", Agent: "claude"}
 	dry, err := a.Delegate(ctx, delegate.Request{Repo: req.Repo, Task: req.Task, DryRun: true}, "")
 	if err != nil || dry.(*delegate.Plan).Status != delegate.StatusStart || len(calls) != 0 {
 		t.Fatalf("dry run %+v %v %v", dry, err, calls)

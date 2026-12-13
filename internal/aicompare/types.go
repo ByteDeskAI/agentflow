@@ -3,8 +3,8 @@ package aicompare
 import (
 	"time"
 
-	"github.com/ryanhelms/agentflow/internal/aisession"
-	"github.com/ryanhelms/agentflow/internal/gitx"
+	"github.com/Helms-AI/agentflow/internal/aisession"
+	"github.com/Helms-AI/agentflow/internal/gitx"
 )
 
 type ID string // "aic_" + the first 16 hex of SHA-256(home common, base, harnesses in order, prompt)

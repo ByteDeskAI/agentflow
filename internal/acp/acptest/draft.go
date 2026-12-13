@@ -5,7 +5,7 @@ import (
 	"strings"
 	"unicode/utf8"
 
-	"github.com/ryanhelms/agentflow/internal/acp"
+	"github.com/Helms-AI/agentflow/internal/acp"
 )
 
 // Phase 8 draft steps and modes (ADR "Phase 8 fake ACP agent").

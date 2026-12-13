@@ -11,8 +11,8 @@ import (
 	"strings"
 	"unicode"
 
-	"github.com/ryanhelms/agentflow/internal/flowmap"
-	"github.com/ryanhelms/agentflow/internal/provider"
+	"github.com/Helms-AI/agentflow/internal/flowmap"
+	"github.com/Helms-AI/agentflow/internal/provider"
 )
 
 // GitHubActionsContext binds a payload to trusted Actions metadata and repo

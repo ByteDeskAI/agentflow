@@ -16,8 +16,8 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/ryanhelms/agentflow/internal/bus"
-	"github.com/ryanhelms/agentflow/internal/config"
+	"github.com/Helms-AI/agentflow/internal/bus"
+	"github.com/Helms-AI/agentflow/internal/config"
 )
 
 // Follow-up turns (ADR "Phase 10A follow-up turns"). A turn is queued as

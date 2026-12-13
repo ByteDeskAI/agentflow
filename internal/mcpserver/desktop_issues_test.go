@@ -17,9 +17,9 @@ import (
 	"strings"
 	"testing"
 
+	"github.com/Helms-AI/agentflow/internal/managedgh"
+	"github.com/Helms-AI/agentflow/internal/setup"
 	"github.com/modelcontextprotocol/go-sdk/mcp"
-	"github.com/ryanhelms/agentflow/internal/managedgh"
-	"github.com/ryanhelms/agentflow/internal/setup"
 )
 
 func TestDesktopCreateIssueWithManagedGH(t *testing.T) {

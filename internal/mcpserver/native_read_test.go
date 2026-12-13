@@ -8,9 +8,9 @@ import (
 	"strings"
 	"testing"
 
+	"github.com/Helms-AI/agentflow/internal/app"
+	"github.com/Helms-AI/agentflow/internal/provider/native"
 	"github.com/modelcontextprotocol/go-sdk/mcp"
-	"github.com/ryanhelms/agentflow/internal/app"
-	"github.com/ryanhelms/agentflow/internal/provider/native"
 )
 
 func TestJiraWorkUsesClientProviderMCP(t *testing.T) {

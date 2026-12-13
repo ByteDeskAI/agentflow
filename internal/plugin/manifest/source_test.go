@@ -11,7 +11,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/ryanhelms/agentflow/internal/plugin/manifest"
+	"github.com/Helms-AI/agentflow/internal/plugin/manifest"
 )
 
 // install copies a plugin's files into home the way plugin add does, and

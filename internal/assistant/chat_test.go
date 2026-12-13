@@ -5,7 +5,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/ryanhelms/agentflow/internal/assistant"
+	"github.com/Helms-AI/agentflow/internal/assistant"
 )
 
 func TestThreadForIsStableAndValid(t *testing.T) {

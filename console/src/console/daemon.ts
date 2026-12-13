@@ -62,7 +62,7 @@ function setup(ctx: PartContext) {
   const { port } = ctx;
   // the fields the real host fills, on example data, so the screens that read the daemon can be seen here
   const store = createStore<HostState>({
-    real: false, link: 'example', note: '', repository: 'ryanhelms/agentflow', branch: 'develop', head: '',
+    real: false, link: 'example', note: '', repository: 'Helms-AI/agentflow', branch: 'develop', head: '',
     phase: 'connected', reason: '', signed: true, loaded: EXAMPLE_LOADED, loadedAt: Date.now(),
     stream: { state: 'live', reason: '' }, ready: true, live: exampleStates(0), commander: true, loading: false, requests: EXAMPLE_REQUESTS, commanderNote: '', navigationNote: '',
   });

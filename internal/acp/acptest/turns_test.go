@@ -4,8 +4,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/ryanhelms/agentflow/internal/acp"
-	"github.com/ryanhelms/agentflow/internal/acp/acptest"
+	"github.com/Helms-AI/agentflow/internal/acp"
+	"github.com/Helms-AI/agentflow/internal/acp/acptest"
 )
 
 // --mode=multi-turn answers every prompt of one session, naming the turn,

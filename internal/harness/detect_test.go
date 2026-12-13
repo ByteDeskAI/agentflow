@@ -13,9 +13,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/ryanhelms/agentflow/internal/harness/harnessdef"
-	"github.com/ryanhelms/agentflow/internal/harness/harnesstest"
-	"github.com/ryanhelms/agentflow/internal/plugin/manifest"
+	"github.com/Helms-AI/agentflow/internal/harness/harnessdef"
+	"github.com/Helms-AI/agentflow/internal/harness/harnesstest"
+	"github.com/Helms-AI/agentflow/internal/plugin/manifest"
 )
 
 // TestGuardRefusesRealPATH is the ADR's guard test: detection with the

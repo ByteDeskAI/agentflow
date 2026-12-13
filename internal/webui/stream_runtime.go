@@ -9,10 +9,10 @@ import (
 	"sync"
 	"time"
 
-	"github.com/ryanhelms/agentflow/internal/app"
-	"github.com/ryanhelms/agentflow/internal/bus"
-	"github.com/ryanhelms/agentflow/internal/bus/store"
-	"github.com/ryanhelms/agentflow/internal/watch"
+	"github.com/Helms-AI/agentflow/internal/app"
+	"github.com/Helms-AI/agentflow/internal/bus"
+	"github.com/Helms-AI/agentflow/internal/bus/store"
+	"github.com/Helms-AI/agentflow/internal/watch"
 )
 
 // The daemon's event plumbing. Tests replace these to inject fakes.

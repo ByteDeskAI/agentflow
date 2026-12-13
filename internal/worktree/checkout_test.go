@@ -8,7 +8,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/ryanhelms/agentflow/internal/config"
+	"github.com/Helms-AI/agentflow/internal/config"
 )
 
 func cloneAt(t *testing.T, dir, slug string) {
@@ -38,11 +38,11 @@ func settingsFor(t *testing.T, home string, user *config.User) Settings {
 func TestFindCheckout(t *testing.T) {
 	t.Setenv("GIT_CONFIG_GLOBAL", os.DevNull)
 	home := t.TempDir()
-	nested := filepath.Join(home, "GitHub", "ryanhelms", "harness-router")
+	nested := filepath.Join(home, "GitHub", "helms-ai", "harness-router")
 	flat := filepath.Join(home, "GitHub", "agentflow")
 	fork := filepath.Join(home, "GitHub", "ryanhelms", "tool")
-	cloneAt(t, nested, "ryanhelms/harness-router")
-	cloneAt(t, flat, "ryanhelms/agentflow")
+	cloneAt(t, nested, "Helms-AI/harness-router")
+	cloneAt(t, flat, "Helms-AI/agentflow")
 	cloneAt(t, fork, "someone/tool")
 	ctx := t.Context()
 
@@ -51,12 +51,12 @@ func TestFindCheckout(t *testing.T) {
 	if got, err := s.FindCheckout(ctx, "agentflow"); err != nil || got != flat {
 		t.Errorf("default by name: %q %v", got, err)
 	}
-	if got, err := s.FindCheckout(ctx, "ryanhelms/agentflow"); err != nil || got != flat {
+	if got, err := s.FindCheckout(ctx, "Helms-AI/agentflow"); err != nil || got != flat {
 		t.Errorf("default by slug: %q %v", got, err)
 	}
-	_, err := s.FindCheckout(ctx, "ryanhelms/harness-router")
+	_, err := s.FindCheckout(ctx, "Helms-AI/harness-router")
 	var nf *CheckoutNotFound
-	if !errors.As(err, &nf) || nf.Suggest != nested || !strings.Contains(err.Error(), "ryanhelms/harness-router: "+nested) {
+	if !errors.As(err, &nf) || nf.Suggest != nested || !strings.Contains(err.Error(), "helms-ai/harness-router: "+nested) {
 		t.Errorf("default misses the nested layout and suggests it: %v", err)
 	}
 
@@ -64,7 +64,7 @@ func TestFindCheckout(t *testing.T) {
 	u := &config.User{}
 	u.Worktree.CheckoutPatterns = []string{"~/GitHub/{name}", "~/GitHub/{owner}/{name}"}
 	s = settingsFor(t, home, u)
-	if got, err := s.FindCheckout(ctx, "ryanhelms/harness-router"); err != nil || got != nested {
+	if got, err := s.FindCheckout(ctx, "Helms-AI/harness-router"); err != nil || got != nested {
 		t.Errorf("owner pattern: %q %v", got, err)
 	}
 	if _, err := s.FindCheckout(ctx, "harness-router"); err == nil {

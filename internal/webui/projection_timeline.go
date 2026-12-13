@@ -10,10 +10,10 @@ import (
 	"strings"
 	"time"
 
-	"github.com/ryanhelms/agentflow/internal/aisession"
-	"github.com/ryanhelms/agentflow/internal/bus"
-	"github.com/ryanhelms/agentflow/internal/bus/store"
-	"github.com/ryanhelms/agentflow/internal/plugin"
+	"github.com/Helms-AI/agentflow/internal/aisession"
+	"github.com/Helms-AI/agentflow/internal/bus"
+	"github.com/Helms-AI/agentflow/internal/bus/store"
+	"github.com/Helms-AI/agentflow/internal/plugin"
 )
 
 // The timeline projection (lane 3.5). The contract is in the ADR, section

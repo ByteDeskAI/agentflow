@@ -24,7 +24,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/ryanhelms/agentflow/internal/bus"
+	"github.com/Helms-AI/agentflow/internal/bus"
 )
 
 // Timing defaults. Quiet plus MaxDelay keeps a change visible in the UI

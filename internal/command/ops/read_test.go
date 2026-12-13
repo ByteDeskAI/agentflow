@@ -7,7 +7,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/ryanhelms/agentflow/internal/command/commandtest"
+	"github.com/Helms-AI/agentflow/internal/command/commandtest"
 )
 
 // The read operations (work, context, scope, standup) are registered with the

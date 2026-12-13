@@ -4,7 +4,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/ryanhelms/agentflow/internal/setup"
+	"github.com/Helms-AI/agentflow/internal/setup"
 )
 
 func TestConnectionDetailsOmitPrivateProviderData(t *testing.T) {

@@ -9,12 +9,12 @@ import (
 	"os"
 	"strings"
 
-	"github.com/ryanhelms/agentflow/internal/policy"
-	"github.com/ryanhelms/agentflow/internal/provider"
-	"github.com/ryanhelms/agentflow/internal/provider/githubissues"
-	"github.com/ryanhelms/agentflow/internal/provider/native"
-	"github.com/ryanhelms/agentflow/internal/provider/nativemap"
-	"github.com/ryanhelms/agentflow/internal/tasktemplate"
+	"github.com/Helms-AI/agentflow/internal/policy"
+	"github.com/Helms-AI/agentflow/internal/provider"
+	"github.com/Helms-AI/agentflow/internal/provider/githubissues"
+	"github.com/Helms-AI/agentflow/internal/provider/native"
+	"github.com/Helms-AI/agentflow/internal/provider/nativemap"
+	"github.com/Helms-AI/agentflow/internal/tasktemplate"
 )
 
 func (a *App) applyIssueTransition(ctx context.Context, plan TransitionResult) (TransitionResult, error) {

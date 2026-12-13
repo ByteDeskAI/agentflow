@@ -3,12 +3,12 @@ package consolecfg
 import (
 	"strings"
 
-	"github.com/ryanhelms/agentflow/internal/commit"
-	"github.com/ryanhelms/agentflow/internal/config"
-	"github.com/ryanhelms/agentflow/internal/contract"
-	"github.com/ryanhelms/agentflow/internal/flowmap"
-	"github.com/ryanhelms/agentflow/internal/release"
-	"github.com/ryanhelms/agentflow/internal/tasktemplate"
+	"github.com/Helms-AI/agentflow/internal/commit"
+	"github.com/Helms-AI/agentflow/internal/config"
+	"github.com/Helms-AI/agentflow/internal/contract"
+	"github.com/Helms-AI/agentflow/internal/flowmap"
+	"github.com/Helms-AI/agentflow/internal/release"
+	"github.com/Helms-AI/agentflow/internal/tasktemplate"
 )
 
 type fieldSpec = config.Field

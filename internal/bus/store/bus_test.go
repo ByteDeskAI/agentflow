@@ -6,7 +6,7 @@ import (
 	"sync"
 	"testing"
 
-	"github.com/ryanhelms/agentflow/internal/bus"
+	"github.com/Helms-AI/agentflow/internal/bus"
 )
 
 // TestRealBusSequencesThroughFileStores runs the production bus with the

@@ -75,7 +75,7 @@ function Installer() {
                   placeholder={platform === "windows" ? "C:\\projects\\my-service" : "/path/to/repository"} />
               </FormField>
             </div>
-            <Text as="p" tone="muted">Sign in to GitHub CLI first: the installer downloads releases of <strong>ryanhelms/agentflow</strong> and verifies them with it.</Text>
+            <Text as="p" tone="muted">Sign in to GitHub CLI first: the installer downloads releases of <strong>Helms-AI/agentflow</strong> and verifies them with it.</Text>
             <CommandBlock key={terminal} command={terminal} label="Copy command"
               hint="Run inside the target checkout or supply its path. An invalid checkout prompts for a replacement. Repeating setup preserves saved choices." />
             <details className="install-details">

@@ -4,7 +4,7 @@ import (
 	"context"
 	"errors"
 
-	"github.com/ryanhelms/agentflow/internal/aisession"
+	"github.com/Helms-AI/agentflow/internal/aisession"
 )
 
 // ai history (ADR "Phase 10B history"): list and search the kept sessions

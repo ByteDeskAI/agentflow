@@ -3,8 +3,8 @@ package mcpserver
 import (
 	"context"
 
-	"github.com/ryanhelms/agentflow/internal/app"
-	"github.com/ryanhelms/agentflow/internal/setup"
+	"github.com/Helms-AI/agentflow/internal/app"
+	"github.com/Helms-AI/agentflow/internal/setup"
 )
 
 type setupPlanIn struct {

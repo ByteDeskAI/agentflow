@@ -6,7 +6,7 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/ryanhelms/agentflow/internal/policy"
+	"github.com/Helms-AI/agentflow/internal/policy"
 )
 
 func stubSessionLookup(t *testing.T, worktree string, ended bool, err error) {

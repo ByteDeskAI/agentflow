@@ -8,7 +8,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/ryanhelms/agentflow/internal/acp/acptest"
+	"github.com/Helms-AI/agentflow/internal/acp/acptest"
 )
 
 // TestInstallLargeScript: a script over 256 KiB installs as a wrapper whose

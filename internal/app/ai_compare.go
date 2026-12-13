@@ -7,10 +7,10 @@ import (
 	"strings"
 	"time"
 
-	"github.com/ryanhelms/agentflow/internal/aicompare"
-	"github.com/ryanhelms/agentflow/internal/aisession"
-	"github.com/ryanhelms/agentflow/internal/gitx"
-	"github.com/ryanhelms/agentflow/internal/policy"
+	"github.com/Helms-AI/agentflow/internal/aicompare"
+	"github.com/Helms-AI/agentflow/internal/aisession"
+	"github.com/Helms-AI/agentflow/internal/gitx"
+	"github.com/Helms-AI/agentflow/internal/policy"
 )
 
 // AI compares (ADR "Phase 9 compare"): ai compare, ai compare status, ai

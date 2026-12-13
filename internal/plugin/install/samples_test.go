@@ -8,8 +8,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/ryanhelms/agentflow/internal/plugin/install"
-	"github.com/ryanhelms/agentflow/internal/plugin/manifest"
+	"github.com/Helms-AI/agentflow/internal/plugin/install"
+	"github.com/Helms-AI/agentflow/internal/plugin/manifest"
 )
 
 // The sample plugins under examples/plugins are part of the product: the

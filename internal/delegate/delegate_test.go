@@ -8,12 +8,12 @@ import (
 	"testing"
 	"time"
 
-	"github.com/ryanhelms/agentflow/internal/boundary"
+	"github.com/Helms-AI/agentflow/internal/boundary"
 )
 
 var (
-	home   = boundary.Repo{CommonDir: "/h/agent-commander/.git", Dir: "/h/agent-commander", Slug: "ryanhelms/agent-commander"}
-	target = boundary.Repo{CommonDir: "/h/agentflow/.git", Dir: "/h/agentflow", Slug: "ryanhelms/agentflow"}
+	home   = boundary.Repo{CommonDir: "/h/agent-commander/.git", Dir: "/h/agent-commander", Slug: "helms-ai/agent-commander"}
+	target = boundary.Repo{CommonDir: "/h/agentflow/.git", Dir: "/h/agentflow", Slug: "helms-ai/agentflow"}
 )
 
 func resolve(dir string) (boundary.Repo, bool) {
@@ -69,7 +69,7 @@ func TestSendsToRunningSession(t *testing.T) {
 	if p.Status != StatusSend || p.Pane.ID != "%4" || !p.Pane.Managed {
 		t.Fatalf("plan %+v pane %+v", p, p.Pane)
 	}
-	if p.Message != "[agentflow delegate from ryanhelms/agent-commander] merge PR 7 once green" {
+	if p.Message != "[agentflow delegate from helms-ai/agent-commander] merge PR 7 once green" {
 		t.Fatalf("message %q", p.Message)
 	}
 	if len(*calls) != 0 {
@@ -167,7 +167,7 @@ func TestDefaultAgentAndRepoName(t *testing.T) {
 	if got := DefaultAgent("codex", "claude"); got != "codex" {
 		t.Errorf("agent %s", got)
 	}
-	for in, want := range map[string]string{"agentflow": "agentflow", "ryanhelms/agentflow": "agentflow", "github.com/o/r.git": "r"} {
+	for in, want := range map[string]string{"agentflow": "agentflow", "helms-ai/agentflow": "agentflow", "github.com/o/r.git": "r"} {
 		if got := RepoName(in); got != want {
 			t.Errorf("RepoName(%q) = %q", in, got)
 		}

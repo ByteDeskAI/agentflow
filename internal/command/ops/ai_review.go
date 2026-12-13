@@ -9,15 +9,15 @@ import (
 	"os"
 	"strconv"
 
-	"github.com/ryanhelms/agentflow/internal/ai"
-	_ "github.com/ryanhelms/agentflow/internal/ai/features" // the features register themselves
-	"github.com/ryanhelms/agentflow/internal/aisession"
-	"github.com/ryanhelms/agentflow/internal/aiwork"
-	"github.com/ryanhelms/agentflow/internal/app"
-	"github.com/ryanhelms/agentflow/internal/command"
-	"github.com/ryanhelms/agentflow/internal/command/deliver"
-	"github.com/ryanhelms/agentflow/internal/harness/harnessdef"
-	"github.com/ryanhelms/agentflow/internal/policy"
+	"github.com/Helms-AI/agentflow/internal/ai"
+	_ "github.com/Helms-AI/agentflow/internal/ai/features" // the features register themselves
+	"github.com/Helms-AI/agentflow/internal/aisession"
+	"github.com/Helms-AI/agentflow/internal/aiwork"
+	"github.com/Helms-AI/agentflow/internal/app"
+	"github.com/Helms-AI/agentflow/internal/command"
+	"github.com/Helms-AI/agentflow/internal/command/deliver"
+	"github.com/Helms-AI/agentflow/internal/harness/harnessdef"
+	"github.com/Helms-AI/agentflow/internal/policy"
 )
 
 // ai review and agentflow_ai_review (ADR "Phase 9 second opinion"): a

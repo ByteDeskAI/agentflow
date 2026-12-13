@@ -5,8 +5,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/ryanhelms/agentflow/internal/harness/acpregistry"
-	"github.com/ryanhelms/agentflow/internal/harness/harnessdef"
+	"github.com/Helms-AI/agentflow/internal/harness/acpregistry"
+	"github.com/Helms-AI/agentflow/internal/harness/harnessdef"
 )
 
 // TestOverlayMatchesRegistry checks the agentflow overlay against the pinned

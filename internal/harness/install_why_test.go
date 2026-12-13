@@ -5,7 +5,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/ryanhelms/agentflow/internal/harness/acpregistry"
+	"github.com/Helms-AI/agentflow/internal/harness/acpregistry"
 )
 
 // Where agentflow does not install, the fix says why in one sentence, by

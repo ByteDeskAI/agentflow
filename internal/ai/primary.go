@@ -4,8 +4,8 @@ import (
 	"context"
 	"strings"
 
-	"github.com/ryanhelms/agentflow/internal/aisession"
-	"github.com/ryanhelms/agentflow/internal/gitx"
+	"github.com/Helms-AI/agentflow/internal/aisession"
+	"github.com/Helms-AI/agentflow/internal/gitx"
 )
 
 // RefusePrimary is the refusal of every draft in the primary checkout

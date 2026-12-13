@@ -6,7 +6,7 @@ import (
 	"fmt"
 	"path/filepath"
 
-	"github.com/ryanhelms/agentflow/internal/harness/acpregistry"
+	"github.com/Helms-AI/agentflow/internal/harness/acpregistry"
 )
 
 // Phase 7 (lane 7.2): what an ACP session needs from detection. This file

@@ -7,7 +7,7 @@ import (
 	"slices"
 	"time"
 
-	"github.com/ryanhelms/agentflow/internal/config"
+	"github.com/Helms-AI/agentflow/internal/config"
 )
 
 // ---- the account layer ("Phase 7 integration amendments": AGENTFLOW_HOME) ----

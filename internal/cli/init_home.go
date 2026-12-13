@@ -9,7 +9,7 @@ import (
 
 	"golang.org/x/term"
 
-	"github.com/ryanhelms/agentflow/internal/setup"
+	"github.com/Helms-AI/agentflow/internal/setup"
 )
 
 // initStdin and initStdinIsTerminal are the input of `agentflow init` and

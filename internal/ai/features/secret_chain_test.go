@@ -4,7 +4,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/ryanhelms/agentflow/internal/ai"
+	"github.com/Helms-AI/agentflow/internal/ai"
 )
 
 const chainSecret = "A=1\nV=chain-plain-value\nW=2\nX=3\nY=4\nZ=5\n"

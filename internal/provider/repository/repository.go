@@ -20,10 +20,10 @@ import (
 	"strings"
 	"unicode"
 
-	"github.com/ryanhelms/agentflow/internal/gitx"
-	"github.com/ryanhelms/agentflow/internal/provider"
-	"github.com/ryanhelms/agentflow/internal/provider/filesystem"
-	"github.com/ryanhelms/agentflow/internal/provider/okf"
+	"github.com/Helms-AI/agentflow/internal/gitx"
+	"github.com/Helms-AI/agentflow/internal/provider"
+	"github.com/Helms-AI/agentflow/internal/provider/filesystem"
+	"github.com/Helms-AI/agentflow/internal/provider/okf"
 )
 
 // Config takes a resolved origin URL or absolute repository path. The caller

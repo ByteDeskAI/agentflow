@@ -9,8 +9,8 @@ import (
 	"sort"
 	"sync"
 
-	"github.com/ryanhelms/agentflow/internal/config"
-	"github.com/ryanhelms/agentflow/internal/plugin/manifest"
+	"github.com/Helms-AI/agentflow/internal/config"
+	"github.com/Helms-AI/agentflow/internal/plugin/manifest"
 )
 
 // Catalog is the settings field catalog of one worktree (ADR, "Phase 4",

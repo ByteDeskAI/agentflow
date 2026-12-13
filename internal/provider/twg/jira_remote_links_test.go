@@ -5,7 +5,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/ryanhelms/agentflow/internal/atlassian"
+	"github.com/Helms-AI/agentflow/internal/atlassian"
 )
 
 func TestJiraRemoteLinksListsExactWebLinks(t *testing.T) {

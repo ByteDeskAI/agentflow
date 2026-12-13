@@ -3,8 +3,8 @@ package twg
 import (
 	"context"
 
-	"github.com/ryanhelms/agentflow/internal/atlassian"
-	"github.com/ryanhelms/agentflow/internal/provider"
+	"github.com/Helms-AI/agentflow/internal/atlassian"
+	"github.com/Helms-AI/agentflow/internal/provider"
 )
 
 // RemoteLinks lists the issue's web links, excluding its Jira parent.

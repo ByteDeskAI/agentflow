@@ -3,8 +3,8 @@ package features_test
 import (
 	"testing"
 
-	"github.com/ryanhelms/agentflow/internal/ai"
-	_ "github.com/ryanhelms/agentflow/internal/ai/features" // the features register themselves
+	"github.com/Helms-AI/agentflow/internal/ai"
+	_ "github.com/Helms-AI/agentflow/internal/ai/features" // the features register themselves
 )
 
 // TestEveryFeatureIsRegistered: no FeatureID constant is left without its

@@ -7,10 +7,10 @@ import (
 	"net/url"
 	"slices"
 
-	"github.com/ryanhelms/agentflow/internal/app"
-	"github.com/ryanhelms/agentflow/internal/command"
-	"github.com/ryanhelms/agentflow/internal/plugin/manifest"
-	"github.com/ryanhelms/agentflow/internal/policy"
+	"github.com/Helms-AI/agentflow/internal/app"
+	"github.com/Helms-AI/agentflow/internal/command"
+	"github.com/Helms-AI/agentflow/internal/plugin/manifest"
+	"github.com/Helms-AI/agentflow/internal/policy"
 )
 
 // Invoke implements Env: command.invoke and the declarative invoke action

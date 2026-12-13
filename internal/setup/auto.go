@@ -4,7 +4,7 @@ import (
 	"context"
 	"strings"
 
-	"github.com/ryanhelms/agentflow/internal/gitx"
+	"github.com/Helms-AI/agentflow/internal/gitx"
 )
 
 // Automatic init modes (~/.agentflow/config.yml init.auto). The AI-client plugins' session

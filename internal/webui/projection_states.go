@@ -4,8 +4,8 @@ import (
 	"context"
 	"time"
 
-	"github.com/ryanhelms/agentflow/internal/bus"
-	"github.com/ryanhelms/agentflow/internal/watch"
+	"github.com/Helms-AI/agentflow/internal/bus"
+	"github.com/Helms-AI/agentflow/internal/watch"
 )
 
 // Phase 2 projection states (lane 2.4). The contract is in the ADR,

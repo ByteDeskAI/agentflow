@@ -6,8 +6,8 @@ import (
 	"sync"
 	"testing"
 
-	"github.com/ryanhelms/agentflow/internal/aisession"
-	"github.com/ryanhelms/agentflow/internal/config"
+	"github.com/Helms-AI/agentflow/internal/aisession"
+	"github.com/Helms-AI/agentflow/internal/config"
 )
 
 // The AI projection's daemon side (lane 7.2; ADR "Phase 7 AI projection").

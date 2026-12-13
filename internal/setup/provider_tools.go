@@ -9,12 +9,12 @@ import (
 	"regexp"
 	"slices"
 
-	"github.com/ryanhelms/agentflow/internal/gitx"
-	"github.com/ryanhelms/agentflow/internal/managedcli"
-	"github.com/ryanhelms/agentflow/internal/managedgh"
-	"github.com/ryanhelms/agentflow/internal/provider/asanaoauth"
-	"github.com/ryanhelms/agentflow/internal/provider/rovooauth"
-	"github.com/ryanhelms/agentflow/internal/provider/slackoauth"
+	"github.com/Helms-AI/agentflow/internal/gitx"
+	"github.com/Helms-AI/agentflow/internal/managedcli"
+	"github.com/Helms-AI/agentflow/internal/managedgh"
+	"github.com/Helms-AI/agentflow/internal/provider/asanaoauth"
+	"github.com/Helms-AI/agentflow/internal/provider/rovooauth"
+	"github.com/Helms-AI/agentflow/internal/provider/slackoauth"
 )
 
 type MCPTool struct {

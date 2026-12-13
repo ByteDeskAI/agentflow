@@ -9,7 +9,7 @@ import (
 	"runtime"
 	"testing"
 
-	"github.com/ryanhelms/agentflow/internal/provision"
+	"github.com/Helms-AI/agentflow/internal/provision"
 )
 
 func TestEnsureInstallsAndReusesVerifiedCLI(t *testing.T) {

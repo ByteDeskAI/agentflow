@@ -6,7 +6,7 @@ import (
 	"path/filepath"
 	"time"
 
-	"github.com/ryanhelms/agentflow/internal/filelock"
+	"github.com/Helms-AI/agentflow/internal/filelock"
 )
 
 // AuditLogLimit is the size at which audit.log rotates (owner answer Q7,

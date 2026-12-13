@@ -16,7 +16,7 @@ import (
 	"time"
 	"unicode"
 
-	"github.com/ryanhelms/agentflow/internal/harness/acpregistry"
+	"github.com/Helms-AI/agentflow/internal/harness/acpregistry"
 )
 
 // Installing a harness (ADR "Harness fixes a person runs"). agentflow

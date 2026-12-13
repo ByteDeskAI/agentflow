@@ -5,7 +5,7 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/ryanhelms/agentflow/internal/harness/harnessdef"
+	"github.com/Helms-AI/agentflow/internal/harness/harnessdef"
 )
 
 // Content Filter for agent-supplied text ("Sign-in guidance"): one line,

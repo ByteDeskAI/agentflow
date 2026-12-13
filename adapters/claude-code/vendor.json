@@ -1,5 +1,5 @@
 {
-  "$comment": "Read by ryanhelms/marketplace's vendor workflow: copy the Claude Code plugin adapter to the marketplace's plugins/agentflow/.",
+  "$comment": "Read by Helms-AI/marketplace's vendor workflow: copy the Claude Code plugin adapter to the marketplace's plugins/agentflow/.",
   "enabled": true,
   "output": [
     ".claude-plugin",

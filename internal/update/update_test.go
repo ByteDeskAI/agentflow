@@ -15,7 +15,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/ryanhelms/agentflow/internal/gh"
+	"github.com/Helms-AI/agentflow/internal/gh"
 )
 
 func TestVersions(t *testing.T) {

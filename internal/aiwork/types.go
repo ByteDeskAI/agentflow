@@ -3,8 +3,8 @@ package aiwork
 import (
 	"encoding/json"
 
-	"github.com/ryanhelms/agentflow/internal/ai"
-	"github.com/ryanhelms/agentflow/internal/aisession"
+	"github.com/Helms-AI/agentflow/internal/ai"
+	"github.com/Helms-AI/agentflow/internal/aisession"
 )
 
 // Target is where one piece of AI work goes.

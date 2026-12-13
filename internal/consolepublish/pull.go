@@ -8,7 +8,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/ryanhelms/agentflow/internal/gh"
+	"github.com/Helms-AI/agentflow/internal/gh"
 )
 
 type pullBranch struct {

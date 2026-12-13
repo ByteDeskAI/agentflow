@@ -3,7 +3,7 @@ package cli
 import (
 	"testing"
 
-	"github.com/ryanhelms/agentflow/internal/goldentest"
+	"github.com/Helms-AI/agentflow/internal/goldentest"
 )
 
 // TestUsageGolden pins the usage text. The text is rendered from the command

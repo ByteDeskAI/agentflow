@@ -9,7 +9,7 @@ import (
 	"context"
 	"sync"
 
-	"github.com/ryanhelms/agentflow/internal/bus"
+	"github.com/Helms-AI/agentflow/internal/bus"
 )
 
 // Bus is a bus.Bus for tests.

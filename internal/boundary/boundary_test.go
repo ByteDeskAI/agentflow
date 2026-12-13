@@ -9,8 +9,8 @@ import (
 )
 
 var (
-	home  = Repo{CommonDir: "/h/agent-commander/.git", Dir: "/h/agent-commander", Slug: "ryanhelms/agent-commander"}
-	other = Repo{CommonDir: "/h/agentflow/.git", Dir: "/h/agentflow", Slug: "ryanhelms/agentflow"}
+	home  = Repo{CommonDir: "/h/agent-commander/.git", Dir: "/h/agent-commander", Slug: "helms-ai/agent-commander"}
+	other = Repo{CommonDir: "/h/agentflow/.git", Dir: "/h/agentflow", Slug: "helms-ai/agentflow"}
 )
 
 // fakeResolver knows the two checkouts above and a worktree of each.
@@ -41,35 +41,35 @@ func checker() *Checker {
 func TestRefusesOtherRepository(t *testing.T) {
 	for _, cmd := range []string{
 		// the incident
-		"gh pr merge 5 -R ryanhelms/agentflow",
-		"gh pr merge 5 --squash --repo ryanhelms/agentflow",
-		"gh pr merge 5 --repo=ryanhelms/agentflow",
-		"gh -Rryanhelms/agentflow pr close 3",
-		"gh pr merge https://github.com/ryanhelms/agentflow/pull/5 --squash",
-		"GH_REPO=ryanhelms/agentflow gh pr merge 5",
-		"export GH_REPO=ryanhelms/agentflow; gh issue create --title x --body y",
-		"gh -R github.com/RyanHelms/AgentFlow release create v1",
+		"gh pr merge 5 -R helms-ai/agentflow",
+		"gh pr merge 5 --squash --repo helms-ai/agentflow",
+		"gh pr merge 5 --repo=helms-ai/agentflow",
+		"gh -Rhelms-ai/agentflow pr close 3",
+		"gh pr merge https://github.com/Helms-AI/agentflow/pull/5 --squash",
+		"GH_REPO=helms-ai/agentflow gh pr merge 5",
+		"export GH_REPO=helms-ai/agentflow; gh issue create --title x --body y",
+		"gh -R github.com/Helms-AI/AgentFlow release create v1",
 		"gh -R agentflow pr create --title x",
-		"gh api -X POST repos/ryanhelms/agentflow/issues -f title=x",
-		"gh api repos/ryanhelms/agentflow/pulls/5/merge -X PUT",
-		"gh api --method=DELETE /repos/ryanhelms/agentflow/git/refs/heads/x",
-		"gh api repos/ryanhelms/agentflow/issues/1/comments -f body=hi",
+		"gh api -X POST repos/helms-ai/agentflow/issues -f title=x",
+		"gh api repos/helms-ai/agentflow/pulls/5/merge -X PUT",
+		"gh api --method=DELETE /repos/helms-ai/agentflow/git/refs/heads/x",
+		"gh api repos/helms-ai/agentflow/issues/1/comments -f body=hi",
 		"gh repo create ryanhelms/new-thing --private",
-		"gh repo delete ryanhelms/agentflow --yes",
+		"gh repo delete helms-ai/agentflow --yes",
 		// process substitution runs the command inside
-		"cat <(gh pr close 3 -R ryanhelms/agentflow)",
-		"tee >(gh pr close 3 -R ryanhelms/agentflow) </dev/null",
+		"cat <(gh pr close 3 -R helms-ai/agentflow)",
+		"tee >(gh pr close 3 -R helms-ai/agentflow) </dev/null",
 		// gh takes the repository from the URL, not from -R or GH_REPO
-		"gh pr merge https://github.com/ryanhelms/agentflow/pull/5 -R ryanhelms/agent-commander",
-		"GH_REPO=ryanhelms/agent-commander gh pr close https://github.com/ryanhelms/agentflow/pull/5",
+		"gh pr merge https://github.com/Helms-AI/agentflow/pull/5 -R Helms-AI/agent-commander",
+		"GH_REPO=Helms-AI/agent-commander gh pr close https://github.com/Helms-AI/agentflow/pull/5",
 		// zsh runs =gh as the gh on PATH
-		"=gh pr close 3 -R ryanhelms/agentflow",
+		"=gh pr close 3 -R helms-ai/agentflow",
 		// boolean short flags before the URL
-		"gh pr merge -s https://github.com/ryanhelms/agentflow/pull/5",
-		"gh pr merge -m https://github.com/ryanhelms/agentflow/pull/5",
-		"gh pr merge -r https://github.com/ryanhelms/agentflow/pull/5",
-		"gh pr review -a https://github.com/ryanhelms/agentflow/pull/5",
-		"gh pr review -c -b ok https://github.com/ryanhelms/agentflow/pull/5",
+		"gh pr merge -s https://github.com/Helms-AI/agentflow/pull/5",
+		"gh pr merge -m https://github.com/Helms-AI/agentflow/pull/5",
+		"gh pr merge -r https://github.com/Helms-AI/agentflow/pull/5",
+		"gh pr review -a https://github.com/Helms-AI/agentflow/pull/5",
+		"gh pr review -c -b ok https://github.com/Helms-AI/agentflow/pull/5",
 		// git into another checkout or worktree
 		"git -C /h/agentflow commit -m 'feat: x'",
 		"git -C ../agentflow push origin feature",
@@ -87,7 +87,7 @@ func TestRefusesOtherRepository(t *testing.T) {
 		"bash -c 'cd /h/agentflow && git push'",
 		"sh -c \"git -C /h/agentflow stash\"",
 		"echo $(git -C /h/agentflow commit -m x)",
-		"env GH_REPO=ryanhelms/agentflow gh pr close 5",
+		"env GH_REPO=helms-ai/agentflow gh pr close 5",
 		"timeout 30 git -C /h/agentflow pull",
 		"/usr/bin/git -C /h/agentflow worktree add /w/agentflow/x",
 		"git -C /h/agentflow config user.name bot",
@@ -95,8 +95,8 @@ func TestRefusesOtherRepository(t *testing.T) {
 		"git -C /h/agentflow tag -d v1",
 		"git -C /h/agentflow remote add up https://x",
 		// pushing the home checkout to another GitHub repository
-		"git push https://github.com/ryanhelms/agentflow.git HEAD:feature",
-		"git push git@github.com:ryanhelms/agentflow.git feature",
+		"git push https://github.com/helms-ai/agentflow.git HEAD:feature",
+		"git push git@github.com:helms-ai/agentflow.git feature",
 	} {
 		r := checker().Check(cmd)
 		if r == nil {
@@ -104,7 +104,7 @@ func TestRefusesOtherRepository(t *testing.T) {
 			continue
 		}
 		msg := r.Message()
-		for _, want := range []string{"agentflow delegate --repo", "agentflow_delegate", "ryanhelms/agent-commander"} {
+		for _, want := range []string{"agentflow delegate --repo", "agentflow_delegate", "helms-ai/agent-commander"} {
 			if !strings.Contains(msg, want) {
 				t.Errorf("%s: message lacks %q: %s", cmd, want, msg)
 			}
@@ -116,35 +116,35 @@ func TestAllowsHomeAndReads(t *testing.T) {
 	for _, cmd := range []string{
 		// the home repository and its worktrees
 		"gh pr merge 5",
-		"gh pr merge 5 -R ryanhelms/agent-commander",
-		"gh pr merge -s https://github.com/ryanhelms/agent-commander/pull/5",
-		"gh pr merge -s 5 -R ryanhelms/agent-commander",
-		"gh pr review -r -b 'needs work' https://github.com/ryanhelms/agent-commander/pull/5",
-		"gh issue list -s open -R ryanhelms/agentflow",
+		"gh pr merge 5 -R helms-ai/agent-commander",
+		"gh pr merge -s https://github.com/helms-ai/agent-commander/pull/5",
+		"gh pr merge -s 5 -R helms-ai/agent-commander",
+		"gh pr review -r -b 'needs work' https://github.com/helms-ai/agent-commander/pull/5",
+		"gh issue list -s open -R helms-ai/agentflow",
 		"gh pr create -a someone -m v1 --title x --body y",
-		"gh pr merge https://github.com/ryanhelms/agent-commander/pull/5",
-		"gh pr merge https://github.com/ryanhelms/agent-commander/pull/5 -R ryanhelms/agent-commander",
-		"gh -R RyanHelms/Agent-Commander issue create --title x",
+		"gh pr merge https://github.com/helms-ai/agent-commander/pull/5",
+		"gh pr merge https://github.com/helms-ai/agent-commander/pull/5 -R helms-ai/agent-commander",
+		"gh -R Helms-AI/Agent-Commander issue create --title x",
 		"gh -R agent-commander pr close 2",
 		"git commit -m 'feat: x'",
 		"git push origin feature",
-		"git push https://github.com/ryanhelms/agent-commander.git feature",
+		"git push https://github.com/helms-ai/agent-commander.git feature",
 		"cd /w/agent-commander/issue-3 && git commit -m 'fix: z'",
 		"git -C /w/agent-commander/issue-3 push",
-		"gh api -X POST repos/ryanhelms/agent-commander/issues -f title=x",
+		"gh api -X POST repos/helms-ai/agent-commander/issues -f title=x",
 		"gh api -X POST repos/{owner}/{repo}/issues -f title=x",
 		// reads of another repository
-		"gh pr view 5 -R ryanhelms/agentflow",
-		"gh pr checks 5 --repo ryanhelms/agentflow --watch",
-		"gh pr list -R ryanhelms/agentflow --state open",
-		"gh pr diff https://github.com/ryanhelms/agentflow/pull/5",
-		"gh run view 123 -R ryanhelms/agentflow --log",
-		"gh release list -R ryanhelms/agentflow",
-		"gh repo clone ryanhelms/agentflow /tmp/x",
-		"gh repo view ryanhelms/agentflow",
-		"gh api repos/ryanhelms/agentflow/pulls/5",
-		"gh api repos/ryanhelms/agentflow/pulls -X GET -f state=open",
-		"gh search prs --repo ryanhelms/agentflow",
+		"gh pr view 5 -R helms-ai/agentflow",
+		"gh pr checks 5 --repo helms-ai/agentflow --watch",
+		"gh pr list -R helms-ai/agentflow --state open",
+		"gh pr diff https://github.com/Helms-AI/agentflow/pull/5",
+		"gh run view 123 -R helms-ai/agentflow --log",
+		"gh release list -R helms-ai/agentflow",
+		"gh repo clone helms-ai/agentflow /tmp/x",
+		"gh repo view helms-ai/agentflow",
+		"gh api repos/helms-ai/agentflow/pulls/5",
+		"gh api repos/helms-ai/agentflow/pulls -X GET -f state=open",
+		"gh search prs --repo helms-ai/agentflow",
 		"gh api graphql -f query='mutation { x }'",
 		"gh auth status",
 		"git -C /h/agentflow status",
@@ -161,11 +161,11 @@ func TestAllowsHomeAndReads(t *testing.T) {
 		"(cd /h/agentflow && git status) && git push",
 		// not a repository, or a new one
 		"git -C /tmp/scratch commit -m x",
-		"git clone https://github.com/ryanhelms/agentflow /tmp/af",
+		"git clone https://github.com/helms-ai/agentflow /tmp/af",
 		"cd /tmp && git init demo",
 		// text that only mentions commands
-		"echo 'gh pr merge 5 -R ryanhelms/agentflow'",
-		"git commit -m \"fix: refuse gh pr merge -R ryanhelms/agentflow\"",
+		"echo 'gh pr merge 5 -R helms-ai/agentflow'",
+		"git commit -m \"fix: refuse gh pr merge -R helms-ai/agentflow\"",
 		"git commit -F - <<'EOF'\nfix: x\n\ncd /h/agentflow && git push\nEOF",
 		"git commit -m \"$(cat <<'EOF'\nfix: x\n\ngit -C /h/agentflow push\nEOF\n)\"",
 		"ls -la 2>&1 | grep x > out.txt",
@@ -178,7 +178,7 @@ func TestAllowsHomeAndReads(t *testing.T) {
 
 func TestNoHomeRestrictsNothing(t *testing.T) {
 	c := &Checker{Cwd: "/tmp", Resolve: fakeResolver}
-	if r := c.Check("gh pr merge 5 -R ryanhelms/agentflow"); r != nil {
+	if r := c.Check("gh pr merge 5 -R helms-ai/agentflow"); r != nil {
 		t.Fatalf("refused without a home: %v", r)
 	}
 }
@@ -186,7 +186,7 @@ func TestNoHomeRestrictsNothing(t *testing.T) {
 func TestHomeWithoutGitHubRemote(t *testing.T) {
 	c := checker()
 	c.Home = Repo{CommonDir: "/h/agent-commander/.git", Dir: "/h/agent-commander"}
-	if r := c.Check("gh pr merge 5 -R ryanhelms/agentflow"); r == nil {
+	if r := c.Check("gh pr merge 5 -R helms-ai/agentflow"); r == nil {
 		t.Error("allowed another repository's merge")
 	}
 	if r := c.Check("gh pr merge 5 -R someone/agent-commander"); r != nil {
@@ -204,7 +204,7 @@ func TestResolveDirWorktrees(t *testing.T) {
 		}
 	}
 	run("init", "-q", main)
-	run("-C", main, "remote", "add", "origin", "git@github.com:RyanHelms/Agent-Commander.git")
+	run("-C", main, "remote", "add", "origin", "git@github.com:Helms-AI/Agent-Commander.git")
 	run("-C", main, "-c", "user.email=t@t", "-c", "user.name=t", "commit", "-q", "--allow-empty", "-m", "init")
 	run("-C", main, "worktree", "add", "-q", "-b", "x", wt)
 	run("init", "-q", sibling)
@@ -217,7 +217,7 @@ func TestResolveDirWorktrees(t *testing.T) {
 	if err != nil {
 		t.Fatal(err)
 	}
-	if !Same(a, b) || a.Slug != "ryanhelms/agent-commander" || a.Name() != "agent-commander" {
+	if !Same(a, b) || a.Slug != "helms-ai/agent-commander" || a.Name() != "agent-commander" {
 		t.Errorf("worktree is not the same repository: %+v %+v", a, b)
 	}
 	s, err := ResolveDir(ctx, sibling)

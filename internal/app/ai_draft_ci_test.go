@@ -10,7 +10,7 @@ import (
 	"sync"
 	"testing"
 
-	"github.com/ryanhelms/agentflow/internal/gh"
+	"github.com/Helms-AI/agentflow/internal/gh"
 )
 
 // ciOptions are the feature's limits.

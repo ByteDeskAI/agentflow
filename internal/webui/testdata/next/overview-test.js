@@ -63,7 +63,7 @@
     check(!calls[0].query.includes(sessionStorage.getItem("agentflow.session:/w/first/")),"the session reached the address");
 
     // A branch switch arrives live, is highlighted and announced.
-    await post("emit",delta(2,"git.head.changed",facts({branch:"feature/live",head:"2222222",oid:"2222222bbbbbbb2222222bbbbbbb2222222bbbb",upstream:{name:"origin/feature/live",ahead:2,behind:1},changed:3,staged:1,unstaged:2,task:"ryanhelms/agentflow#29"})));
+    await post("emit",delta(2,"git.head.changed",facts({branch:"feature/live",head:"2222222",oid:"2222222bbbbbbb2222222bbbbbbb2222222bbbb",upstream:{name:"origin/feature/live",ahead:2,behind:1},changed:3,staged:1,unstaged:2,task:"Helms-AI/agentflow#29"})));
     await until(() => byID("context-branch").textContent === "feature/live","the branch did not change live");
     check(field("branch").textContent === "feature/live · 2 ahead, 1 behind origin/feature/live" && field("revision").textContent !== loadedHead,"branch or revision did not follow the stream");
     check(field("changes").textContent === "1 staged · 2 unstaged","the change counts did not follow the stream");
