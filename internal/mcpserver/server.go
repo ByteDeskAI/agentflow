@@ -6,10 +6,13 @@ import (
 	"encoding/json"
 	"errors"
 	"fmt"
+	"io"
 	"os"
+	"sync"
 	"sync/atomic"
 	"time"
 
+	"github.com/Helms-AI/mcp-kit-go/audit"
 	"github.com/modelcontextprotocol/go-sdk/mcp"
 
 	"github.com/Helms-AI/agentflow/internal/app"
@@ -52,6 +55,12 @@ type Server struct {
 	// registered names the tools registerCommands added from the command
 	// registry; nil on servers that add none (recovery mode, UI only).
 	registered map[string]bool
+	// writeTools records whether each registered MCP tool performs writes.
+	writeTools  map[string]bool
+	readOnly    atomic.Bool
+	auditMu     sync.RWMutex
+	auditWriter audit.Writer
+	auditCloser io.Closer
 }
 
 // instructionsFor is what the MCP server tells its client at session start.
@@ -68,11 +77,13 @@ func New(ctx context.Context, dir, client string) (*Server, error) {
 			return nil, err
 		}
 		s := &Server{}
+		s.initAuditFromEnv()
 		s.app.Store(a)
 		s.mcp = mcp.NewServer(&mcp.Implementation{Name: "agentflow", Version: version.Version}, &mcp.ServerOptions{Instructions: "Configuration recovery mode. Inspect the repository using agentflow_config. Restart Agentflow after repairing its configuration."})
 		return s, s.registerConfig()
 	}
 	s := &Server{}
+	s.initAuditFromEnv()
 	s.app.Store(a)
 	switch a.Client {
 	case "codex":
@@ -105,6 +116,7 @@ func (s *Server) SetUpdater(u *update.Updater) { s.updater = u }
 
 // Run serves over stdio until the client disconnects.
 func (s *Server) Run(ctx context.Context) error {
+	defer s.closeAudit()
 	if s.writer != nil {
 		defer s.writer.Close()
 	}
@@ -202,6 +214,10 @@ func addTool[In any](s *Server, tool *mcp.Tool, fn func(context.Context, *app.Ap
 	if s.registered[tool.Name] {
 		return
 	}
+	if s.writeTools == nil {
+		s.writeTools = map[string]bool{}
+	}
+	s.writeTools[tool.Name] = tool.Annotations == nil || !tool.Annotations.ReadOnlyHint
 	mcp.AddTool(s.mcp, tool,
 		func(ctx context.Context, _ *mcp.CallToolRequest, in In) (*mcp.CallToolResult, any, error) {
 			return s.callTool(ctx, tool.Name, func(ctx context.Context, a *app.App) (any, error) { return fn(ctx, a, in) }), nil, nil
@@ -213,12 +229,48 @@ func addTool[In any](s *Server, tool *mcp.Tool, fn func(context.Context, *app.Ap
 // tool result, appending the pending notices. Legacy tools and registered
 // commands share it, so their output is the same byte for byte.
 func (s *Server) callTool(ctx context.Context, name string, fn func(context.Context, *app.App) (any, error)) *mcp.CallToolResult {
+	start := time.Now().UTC()
+	reqID := RequestIDForContext(ctx)
+	isWrite := s.isWriteTool(name)
+	readOnly := s.isReadOnly(ctx)
+	opName := operationNameForTool(name)
+	caller := callerForApp(s.app.Load())
+
 	if s.blocked != nil {
+		s.recordAudit(ctx, audit.Entry{
+			Timestamp:  start,
+			RequestID:  reqID,
+			Tool:       name,
+			Operation:  opName,
+			Caller:     caller,
+			ReadOnly:   readOnly,
+			Write:      isWrite,
+			Status:     audit.StatusBlocked,
+			DurationMS: time.Since(start).Milliseconds(),
+			Error:      s.blocked.Error(),
+		})
 		return errResult(s.blocked)
+	}
+	if readOnly && isWrite {
+		reason := fmt.Sprintf("tool %s is blocked in read-only mode", name)
+		s.recordAudit(ctx, audit.Entry{
+			Timestamp:  start,
+			RequestID:  reqID,
+			Tool:       name,
+			Operation:  opName,
+			Caller:     caller,
+			ReadOnly:   true,
+			Write:      true,
+			Status:     audit.StatusBlocked,
+			DurationMS: time.Since(start).Milliseconds(),
+			Error:      reason,
+		})
+		return s.withNotices(readOnlyResult(name, reqID))
 	}
 	// A changed configuration is picked up here, before the call; the
 	// call then keeps this App even if the configuration changes again.
 	a := s.current(ctx)
+	caller = callerForApp(a)
 	if writer := s.writerForTool(a, name); writer != nil {
 		ctx = native.WithWriteHost(ctx, writer)
 	}
@@ -228,16 +280,51 @@ func (s *Server) callTool(ctx context.Context, name string, fn func(context.Cont
 	case errors.As(err, &providerRequest):
 		out = newNativeReadResponse(a, providerRequest)
 	case err != nil:
+		s.recordAudit(ctx, audit.Entry{
+			Timestamp:  start,
+			RequestID:  reqID,
+			Tool:       name,
+			Operation:  opName,
+			Caller:     caller,
+			ReadOnly:   readOnly,
+			Write:      isWrite,
+			Status:     audit.StatusError,
+			DurationMS: time.Since(start).Milliseconds(),
+			Error:      err.Error(),
+		})
 		return s.withNotices(errResult(err))
 	}
 	b, err := json.MarshalIndent(out, "", "  ")
 	if err != nil {
+		s.recordAudit(ctx, audit.Entry{
+			Timestamp:  start,
+			RequestID:  reqID,
+			Tool:       name,
+			Operation:  opName,
+			Caller:     caller,
+			ReadOnly:   readOnly,
+			Write:      isWrite,
+			Status:     audit.StatusError,
+			DurationMS: time.Since(start).Milliseconds(),
+			Error:      err.Error(),
+		})
 		return s.withNotices(errResult(err))
 	}
 	text := string(b)
 	if t, ok := out.(interface{ ContextText() string }); ok {
 		text = t.ContextText()
 	}
+	s.recordAudit(ctx, audit.Entry{
+		Timestamp:  start,
+		RequestID:  reqID,
+		Tool:       name,
+		Operation:  opName,
+		Caller:     caller,
+		ReadOnly:   readOnly,
+		Write:      isWrite,
+		Status:     audit.StatusOK,
+		DurationMS: time.Since(start).Milliseconds(),
+	})
 	return s.withNotices(&mcp.CallToolResult{Content: []mcp.Content{&mcp.TextContent{Text: text}}})
 }
 
@@ -249,13 +336,18 @@ var invoker = command.NewInvoker(command.Options{Emitters: deliver.Source(delive
 // for the same names are skipped from then on.
 func (s *Server) registerCommands() {
 	s.registered = map[string]bool{}
+	if s.writeTools == nil {
+		s.writeTools = map[string]bool{}
+	}
 	wrap := func(ctx context.Context, m command.Meta, call func(context.Context, *app.App, command.Origin) (any, error)) *mcp.CallToolResult {
 		return s.callTool(ctx, m.Tool, func(ctx context.Context, a *app.App) (any, error) { return call(ctx, a, mcpOrigin(a)) })
 	}
 	for _, c := range command.Default.Commands() {
-		if tool := c.Meta().Tool; tool != "" {
+		m := c.Meta()
+		if tool := m.Tool; tool != "" {
 			c.AddMCP(s.mcp, wrap, invoker)
 			s.registered[tool] = true
+			s.writeTools[tool] = m.Class != policy.Read && !m.PrepareOnly
 		}
 	}
 }
@@ -609,6 +701,7 @@ func newUIOnly(ctx context.Context, dir string) (*Server, error) {
 		return nil, err
 	}
 	s := &Server{}
+	s.initAuditFromEnv()
 	s.mcp = mcp.NewServer(&mcp.Implementation{Name: "agentflow", Version: version.Version}, &mcp.ServerOptions{
 		InitializedHandler: s.initialized, Instructions: "When the user asks to open agentflow, open the requested local console screen for this worktree.",
 	})

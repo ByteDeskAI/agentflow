@@ -1,3 +1,5 @@
+github.com/Helms-AI/mcp-kit-go v0.1.0 h1:R+UItfsXVBdIyhiiTEs3URGPgE6KKM4P2wN02bjL0ts=
+github.com/Helms-AI/mcp-kit-go v0.1.0/go.mod h1:cWB46v1zOM+1k63VsC9CECktcOby564RW9DBIRIhlGo=
 github.com/danieljoos/wincred v1.2.3 h1:v7dZC2x32Ut3nEfRH+vhoZGvN72+dQ/snVXo/vMFLdQ=
 github.com/danieljoos/wincred v1.2.3/go.mod h1:6qqX0WNrS4RzPZ1tnroDzq9kY3fu1KwE7MRLQK4X0bs=
 github.com/davecgh/go-spew v1.1.1 h1:vj9j/u1bqnvCEfJOwUhtlOARqs3+rkHYY13jYWTU97c=

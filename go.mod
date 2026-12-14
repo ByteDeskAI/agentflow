@@ -3,6 +3,7 @@ module github.com/Helms-AI/agentflow
 go 1.26.0
 
 require (
+	github.com/Helms-AI/mcp-kit-go v0.1.0
 	github.com/fsnotify/fsnotify v1.10.1
 	github.com/google/jsonschema-go v0.4.3
 	github.com/modelcontextprotocol/go-sdk v1.8.0
