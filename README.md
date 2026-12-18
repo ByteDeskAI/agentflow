@@ -1,3 +1,5 @@
+[ByteDeskAI · Agentflow](https://bytedesk.ai/open-source/agentflow) · [Edition overview](.github/README.md)
+
 # agentflow
 
 [![ci](https://github.com/Helms-AI/agentflow/actions/workflows/ci.yml/badge.svg)](https://github.com/Helms-AI/agentflow/actions/workflows/ci.yml)

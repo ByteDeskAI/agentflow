@@ -7,12 +7,12 @@
     {
       "name": "agentflow",
       "source": "./",
-      "description": "Agentflow project tools and installation manager"
+      "description": "ByteDeskAI · Agentflow project tools and installation manager"
     },
     {
       "name": "design-system",
       "source": "./plugins/design-system",
-      "description": "Agentflow design system: tokens, React components and page templates, with a skill for building interfaces that use them"
+      "description": "ByteDeskAI · Agentflow design system: tokens, React components and page templates, with a skill for building interfaces that use them"
     }
   ]
 }

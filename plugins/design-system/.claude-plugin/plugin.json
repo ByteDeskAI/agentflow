@@ -1,12 +1,12 @@
 {
   "name": "design-system",
   "version": "0.1.1",
-  "description": "Agentflow design system: tokens, React components and page templates, with a skill for building interfaces that use them.",
+  "description": "ByteDeskAI · Agentflow Design System — Agentflow design system: tokens, React components and page templates, with a skill for building interfaces that use them.",
   "author": {
     "name": "Ryan Helms"
   },
-  "homepage": "https://github.com/Helms-AI/agentflow",
-  "repository": "https://github.com/Helms-AI/agentflow",
+  "homepage": "https://bytedesk.ai/open-source/agentflow",
+  "repository": "https://github.com/ByteDeskAI/agentflow",
   "license": "MIT",
   "keywords": [
     "design-system",
