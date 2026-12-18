@@ -1,12 +1,12 @@
 {
   "name": "agentflow",
   "version": "0.74.2",
-  "description": "Agentflow delivery loop: Jira-linked Conventional Commits, ticket context, flow-map previews, PRs, reviews and Confluence from Claude Code.",
+  "description": "ByteDeskAI · Agentflow — Connect GitHub changes with Jira tickets and Confluence release notes.",
   "author": {
     "name": "Ryan Helms"
   },
-  "homepage": "https://github.com/Helms-AI/agentflow",
-  "repository": "https://github.com/Helms-AI/agentflow",
+  "homepage": "https://bytedesk.ai/open-source/agentflow",
+  "repository": "https://github.com/ByteDeskAI/agentflow",
   "license": "MIT",
   "keywords": [
     "jira",

@@ -1,7 +1,7 @@
 {
   "name": "agentflow",
   "version": "0.74.2",
-  "description": "Manage Agentflow in a project and use its delivery workflow tools.",
+  "description": "ByteDeskAI · Agentflow — Connect GitHub changes with Jira tickets and Confluence release notes.",
   "author": {
     "name": "Ryan Helms"
   },

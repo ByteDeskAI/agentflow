@@ -1,12 +1,12 @@
 {
   "name": "agentflow",
   "version": "0.74.2",
-  "description": "Manage Agentflow in a project and use its delivery workflow tools.",
+  "description": "ByteDeskAI · Agentflow — Connect GitHub changes with Jira tickets and Confluence release notes.",
   "skills": "./skills/",
   "mcpServers": "./adapters/codex/plugin-mcp.json",
   "onboardingSkill": "./skills/manager/SKILL.md",
   "interface": {
-    "displayName": "Agentflow",
-    "shortDescription": "Manage Agentflow and use the project’s workflow tools"
+    "displayName": "ByteDeskAI · Agentflow",
+    "shortDescription": "Connect GitHub changes with Jira tickets and Confluence release notes."
   }
 }
